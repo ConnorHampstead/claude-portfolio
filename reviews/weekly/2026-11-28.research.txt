@@ -1,0 +1,47 @@
+46 lookups in 47 turns, 599 s
+WebSearch: Microsoft stock October 29 2026 earnings reaction shares
+WebSearch: Alphabet stock October 29 2026 earnings plunge search
+WebSearch: Oracle $10 billion stock offering November 2 2026 shares
+WebSearch: Apple shares November 3 2026 gross margin guidance memory costs
+WebSearch: Nvidia stock November 6 2026 chip selloff midterms data center
+WebFetch: https://www.windowscentral.com/microsoft/microsoft-stock-price-rips-on-earnings-jumping-a-record-breaking-18-percent-in-a-week-wall-street-really-liked-microsofts-earnings?.tsrc=rss
+WebSearch: Microsoft shares close October 29 2026 reverse lower after earnings pop
+WebFetch: https://www.tipranks.com/news/microsoft-shares-slip-despite-strong-cloud-growth-hit-by-rising-ai-spending
+WebFetch: https://www.fxleaders.com/news/2026/10/29/msft-stock-reverses-to-525-as-investors-fear-lower-capex-might-signal-the-end-of-ai-bubble-despite-microsoft-beats-quarterly-earnings-and-revenue-expectations/
+WebFetch: https://www.fxleaders.com/news/2026/11/03/msft-stock-rebounds-above-520-as-microsofts-anthropic-commitment-reaches-44-9-billion/
+WebSearch: Alphabet GOOGL shares rebound November 2026 after record drop
+WebSearch: Amazon earnings October 29 2026 capex free cash flow shares
+WebSearch: Meta stock November 3 2026 shares rise
+WebSearch: Why Meta stock up November 4 2026
+WebSearch: Oracle stock November 4 2026 data center moratorium shares
+WebSearch: Apple stock November 4 2026 shares rally rebound
+WebFetch: https://www.heygotrade.com/en/news/apple-aapl-stock-news-november-5-2026/
+WebFetch: https://fool.com/investing/2026/11/05/why-oracle-stock-is-sinking-today
+WebSearch: stock market November 4 2026 midterms Democrats win tech rally S&P 500
+WebSearch: Tesla stock October 30 2026 shares fall
+WebSearch: Brent crude November 2 2026 oil falls Iran talks
+WebSearch: Eli Lilly third quarter 2026 earnings stock October 30
+WebSearch: homebuilder stocks rally November 2026 mortgage rates yields fall
+WebSearch: Eli Lilly stock November 2 2026 shares fall
+WebSearch: health care stocks defensive rotation late October 2026 XLV AI selloff
+WebSearch: Nvidia stock November 9 2026 falls why
+WebSearch: Intel fourth quarter guidance October 29 2026 shares plunge PC inventory
+WebFetch: https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-6-2026/
+WebFetch: https://www.trefis.com/stock/nvda/articles/624393/what-just-happened-to-nvidia-stock/2026-11-11
+WebSearch: chip stocks November 2 2026 semiconductor index falls AI rout Oracle
+WebSearch: AMD earnings November 3 2026 stock falls despite beat chip stocks Micron November 4
+WebSearch: Alphabet stock November 2 2026 close GOOGL heygotrade
+WebSearch: Meta Platforms stock October 30 2026 close falls
+WebFetch: https://www.advisorperspectives.com/articles/2026/10/27/healthcare-stocks-anti-ai-bet-investors-defensive
+WebSearch: health care stocks November 5 2026 drug pricing Democrats Congress pharma shares fall
+WebSearch: October jobs report November 6 2026 payrolls stocks consumer staples
+WebSearch: regional bank stocks KRE November 2026 midterms rally financials record
+WebSearch: homebuilders D.R. Horton Lennar shares November 4 2026 Democrats sweep housing
+WebSearch: consumer staples stocks rally November 2026 Walmart Procter Coca-Cola record AI selloff rotation
+WebSearch: Treasury yields November 2 2026 ISM manufacturing oil plunge bonds rally
+WebSearch: homebuilder stocks XHB early November 2026 rally yields oil
+WebSearch: regional banks KRE late October 2026 earnings net interest margin steep yield curve shares
+WebFetch: https://www.benzinga.com/markets/equities/26/11/62796438/homebuilders-miners-regional-banks-soar-oil-drops-hormuz-peace-trade-xhb-gdx-kre
+WebFetch: https://seekingalpha.com/article/4963372-homebuilders-make-up-ground-quickly
+WebSearch: "Homebuilders, Miners, Banks Soar as Oil Drops" Hormuz
+WebSearch: homebuilder ETF ITB jumps 7% November 2026 biggest five-day gain since July 2024
