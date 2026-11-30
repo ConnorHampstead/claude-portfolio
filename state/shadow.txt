@@ -1,7 +1,4 @@
-  KDP    long  expired      +0.06R  (passed 2026-11-12)
-  CRM    short stop         -1.00R  (passed 2026-11-18)
-  CRM    short stop         -1.00R  (passed 2026-11-19)
-  QQQ    short never filled   (passed 2026-11-19)
-  CRWD   long  stop         -1.08R  (passed 2026-11-23)
 
-  5 idea(s) resolved, 26 still pending.
+  0 idea(s) resolved, 28 still pending.
+
+  0 trade bracket(s) replayed.

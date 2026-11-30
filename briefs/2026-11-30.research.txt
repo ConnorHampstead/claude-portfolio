@@ -1,0 +1,41 @@
+40 lookups in 41 turns, 371 s
+WebSearch: stock market today November 30 2026 futures
+WebSearch: economic calendar week of November 30 2026 ISM payrolls
+WebSearch: Seagate Western Digital stock premarket November 30
+WebFetch: https://tradingeconomics.com/united-states/stock-market/news/505586
+WebFetch: https://tradingeconomics.com/united-states/stock-market
+WebSearch: VIX close Friday November 27 2026 stocks close half-day
+WebSearch: Nvidia Huang congressional hearing this week shares premarket Monday
+WebSearch: CME FedWatch December hike odds November 29 2026
+WebSearch: "November 30, 2026" stocks premarket movers
+WebSearch: Wall Street Friday close November 27 2026 S&P 500 Black Friday session Nasdaq weekly gain
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/11/63692718/why-sk-hynix-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket
+WebFetch: https://benzinga.com/markets/tech/26/11/63697620/why-western-digital-stock-is-surging-today-as-wall-street-sees-big-upside-ahead
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/premarket-movers-microchip-circle-globus-125153065.html
+WebSearch: Tesla SpaceX all-stock merger report shares
+WebSearch: week ahead jobs report December 4 2026 ISM manufacturing JOLTS Fed blackout Powell
+WebFetch: https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk
+WebFetch: https://mlq.ai/news/week-ahead-us-jobs-report-rbi-decision-huang-hearing-marvell-earnings/
+WebFetch: https://jbiznews.com/week-ahead-jobs-report-and-fed-meeting-test-wall-streets-rally/
+WebSearch: Cboe Volatility Index VIX fell Friday Nov 27 2026 shortened session S&P 500 7,297
+WebSearch: Microchip PMC Solutions spin-off data center raises fiscal third quarter outlook press release
+WebSearch: Microchip Technology spin off data center business PMC Solutions November 30 2026
+WebSearch: Merck stock falls premarket November 30 2026
+WebFetch: https://chartmill.com/news/COHR/Chartmill-59311-SP-500-Premarket-Movers-on-Nov-30-2026-Chip-Stocks-Rise-as-Healthcare-and-Casino-Names-Fall
+WebFetch: https://www.rttnews.com/3718816/microchip-to-spin-off-data-center-solutions-unit-lifts-q3-sales-outlook.aspx
+WebSearch: Las Vegas Sands casino stocks fall Macau November gaming revenue November 30 2026
+WebSearch: WSJ Tesla SpaceX merger talks year-end Tesla annual meeting December 3
+WebSearch: Nvidia shares fall Monday Huang House Energy and Commerce December 1 Senate Banking December 3
+WebSearch: Micron fiscal first quarter 2027 earnings date December 2026
+WebSearch: healthcare stocks drug pricing news November 30 2026 Merck AT&T shares lower
+WebSearch: Microchip Technology next earnings date fiscal Q3 2027 February 2027
+WebFetch: https://stocktwits.com/news-articles/markets/equity/wdc-stx-stocks-rebound-premarket-as-analysts-downplay-toshiba-capacity-expansion-fears/cZDpqppRBSN
+WebSearch: Seagate Western Digital shares jump Monday analyst upgrade AI storage November 30 2026
+WebFetch: https://cryptonews.net/news/finance/33826106/
+WebSearch: Tesla stock premarket November 30 2026 price 412 SpaceX shares fall lockup December 8
+WebSearch: OPEC+ meeting November 29 2026 decision oil prices Monday
+WebSearch: Morgan Stanley upgrades Seagate overweight HAMR November 30 2026
+WebSearch: AT&T stock down Monday November 30 2026
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html
+WebFetch: https://www.quiverquant.com/news/Microchip+Technology+Announces+Plan+to+Spin+Off+Data+Center+Solutions+Business+as+PMC+Solutions+Inc.+and+Pursue+IPO
+WebFetch: https://dataconomy.com/2026/11/30/microchip-to-spin-off-data-center-unit-plans-pmc-solutions/
