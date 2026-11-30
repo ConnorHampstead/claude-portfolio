@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-11-30   equity $103,130.54   day P&L +0.05%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . STX    long  market 561.23  stop 505.00  target 650.00  P 34%
+      . WMT    short market 129.54  stop 134.20  target 122.75  P 34%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

@@ -1,6 +1,9 @@
-  UNH    short stop         -1.11R  (passed 2026-11-23)
-  GLD    short stop         -1.27R  (passed 2026-11-25)
+  QQQ    short stop         -0.88R  (passed 2026-11-24)
+  CRWD   short stop         -1.16R  (passed 2026-11-23)
+  ORCL   short stop         -1.00R  (passed 2026-11-25)
+  MO     short stop         -0.78R  (passed 2026-11-27)
+  PANW   short stop         -1.55R  (passed 2026-11-27)
 
-  2 idea(s) resolved, 31 still pending.
+  5 idea(s) resolved, 27 still pending.
 
   0 trade bracket(s) replayed.
