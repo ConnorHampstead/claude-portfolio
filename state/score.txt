@@ -36,43 +36,43 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   210 ideas passed on or dropped, 177 resolved
+  SHADOW BOOK   211 ideas passed on or dropped, 178 resolved
 ====================================================================
   Never filled    32
   Target first    49
-  Stop first      84
+  Stop first      85
   Expired         12   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.00R over 145 filled ideas   (trades actually taken: +0.03R)
+  Avg R if taken  -0.01R over 146 filled ideas   (trades actually taken: +0.03R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   133 passed ideas with a stated probability
+  CALIBRATION   134 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           1        28%      100%
   30%-35%         52        33%       44%
-  35%-40%         65        36%       26%
+  35%-40%         66        36%       26%
   40%-45%         13        40%       62%
   45%-50%          2        45%        0%  <-- overconfident
 
-  Brier score     0.236   (lower is better; always saying the 37% base rate scores 0.233)
+  Brier score     0.235   (lower is better; always saying the 37% base rate scores 0.232)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   183 trades and passed ideas together with a stated probability
+  CALIBRATION   184 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           1        28%      100%
   30%-35%         58        33%       43%
-  35%-40%         91        36%       30%
+  35%-40%         92        36%       29%
   40%-45%         27        41%       48%
   45%-50%          5        46%       20%  <-- overconfident
   50%-60%          1        52%      100%
 
-  Brier score     0.235   (lower is better; always saying the 37% base rate scores 0.234)
+  Brier score     0.235   (lower is better; always saying the 37% base rate scores 0.233)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 

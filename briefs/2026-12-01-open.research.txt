@@ -1,0 +1,17 @@
+16 lookups in 17 turns, 108 s
+WebSearch: ISM manufacturing November 2026 prices paid
+WebSearch: JOLTS October job openings December 1 2026
+WebSearch: stock market today December 1 2026 10-year yield ISM
+WebFetch: https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html
+WebFetch: https://www.bls.gov/news.release/jolts.nr0.htm
+WebSearch: Treasury yields ISM manufacturing 55.4 stocks December 1
+WebSearch: HCA Centene shares fall December 1 2026
+WebSearch: Accenture stock falls today December 1 2026
+WebSearch: AppLovin Palantir stock rises December 1 2026
+WebSearch: hospital stocks HCA Tenet drop today
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-palantir-technologies-stock-climbing-today-93CH-5058941
+WebSearch: Wall Street stocks after ISM JOLTS data Tuesday Nasdaq Treasury yields
+WebSearch: Centene HCA shares Tuesday ACA enrollment subsidies news
+WebSearch: Bitcoin price MicroStrategy Coinbase shares Tuesday December 1 2026 morning
+WebSearch: S&P Global US Manufacturing PMI final November 2026
+WebSearch: "JOLTS" job openings 7.7 million October 2026 Treasury yields reaction
