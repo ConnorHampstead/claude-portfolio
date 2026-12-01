@@ -1,4 +1,5 @@
+  QQQ    short never filled   (passed 2026-11-23)
 
-  0 idea(s) resolved, 28 still pending.
+  1 idea(s) resolved, 28 still pending.
 
   0 trade bracket(s) replayed.

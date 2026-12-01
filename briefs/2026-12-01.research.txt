@@ -1,0 +1,33 @@
+32 lookups in 33 turns, 335 s
+WebSearch: stock futures premarket December 1 2026
+WebSearch: ISM manufacturing December 1 2026 forecast economic calendar this week
+WebSearch: earnings this week December 1 2026 CrowdStrike Marvell Salesforce report date
+WebFetch: https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-futures-rise-ahead-of-ism-manufacturing-pmi-and-jolts-1648788
+WebFetch: https://mlq.ai/news/us-futures-edge-up-after-novembers-loss-rubrik-sinks-16-premarket/
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/63738886/rubrik-reformation-and-other-big-stocks-moving-lower-in-tuesdays-pre-market-session
+WebFetch: https://cnbc.com/2026/11/30/stock-market-today-live-updates.html
+WebSearch: cybersecurity stocks fall premarket Palo Alto CrowdStrike Zscaler Rubrik December 1
+WebSearch: bitcoin price today Coinbase MicroStrategy shares rise premarket
+WebFetch: https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html
+WebFetch: https://www.newsquawk.com/headlines/daily-us-equity-opening-news-nvda-ceo-faces-the-house-be-to-power-spcx-ai-data-centre
+WebFetch: https://za.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-4603303
+WebSearch: CrowdStrike CEO Kurtz cybersecurity industry "maxed out" capacity
+WebSearch: Amazon $13 billion convertible senior notes offering due 2030 press release
+WebSearch: VIX close November 30 2026 stocks close S&P 500 Monday
+WebFetch: https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes
+WebSearch: CrowdStrike fiscal third quarter 2027 earnings date December 2026
+WebSearch: Robinhood weekend trading stocks ETFs January WSJ report
+WebSearch: Zscaler stock surge last week November 2026 earnings results
+WebSearch: Nvidia Semafor government stake Trump Jensen Huang House testimony December 1 2026
+WebSearch: oil prices Saudi Houthi Strait of Hormuz December 1 2026 Brent
+WebFetch: https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci
+WebSearch: Copart first quarter fiscal 2027 results EPS $0.35 shares fall
+WebSearch: Nvidia stock November 2026 Huang resignation espionage new CEO
+WebSearch: Hut 8 $7.2 billion 18-year lease frontier AI developer shares premarket
+WebSearch: Tesla stock record high SpaceX merger news November 30 2026
+WebSearch: Treasury 10-year yield 5% December 1 2026 bonds sell off
+WebSearch: Amazon convertible notes pricing shares fall premarket December 1 2026 capex analysts
+WebSearch: Zscaler first quarter fiscal 2027 results date November 2026 stock jumps
+WebSearch: Rubrik Q3 fiscal 2027 results guidance stock plunges analyst downgrades December 1 2026
+WebSearch: Zscaler to announce first quarter fiscal 2027 financial results conference call date
+WebSearch: Strategy MSTR next earnings date Q4 2026 February 2027; Amazon Q4 2026 earnings date

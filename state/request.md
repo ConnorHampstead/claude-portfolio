@@ -74,150 +74,141 @@ and "Your record" in the book state has the current figures.*
   trades and took slots, while the ideas you passed on averaged +0.10R over 80.
   Low-conviction ideas are now scored in the shadow book instead of traded.
 
-## Your last post-open review (2026-11-27)
+## Your last post-open review (2026-11-30)
 
 *For continuity: what you were watching and why. The book state below is
 current and overrides anything here.*
 
-# Post-open review: Friday 2026-11-27, 10:05 ET (16:05 Stockholm)
+# Post-open review: Monday 2026-11-30, 10:05 ET (16:05 Stockholm)
 
-I'm keeping the SPY long with its bracket unchanged and adding nothing new. SPY's 722 limit filled at 721.96 as the gap faded. Neither of the exit conditions I set this morning has happened.
+No changes and no new plays. The SPY long keeps its original bracket because neither invalidation has happened. None of the morning's conditions triggered, and nothing new since the open has a dated catalyst at a price worth paying.
 
-## 1. Since the open
+### 1. Since the open
 
-**The data.** No economic data has come out since the morning brief. The 08:30 trade and inventory figures were already in it, and there was no 10:00 ET release today.
+- **Chicago PMI (09:45 ET / 15:45 Stockholm) came in hot:** 57.4 against 55.3 in October.
+  - Consensus was 55.0 per Trading Economics and Tokenpost. The morning brief had 56.4.
+  - Only two sources carry the 57.4 so far, Trading Economics and InstaForex. I couldn't verify the components.
+- **Rates moved up and the market faded its opening high.** The 10-year yield is about 4.965% (+3bp, Yahoo). SPY opened at 731.85, reached 733.47 and is back at 730.89. QQQ is +0.7%.
+- **VIX is 23.00, down 0.81** (Yahoo, 09:36 snapshot).
+- **Rotation inside the market:**
+  - Memory and storage are up: STX +10.1%, WDC +9.5%, MU +5.8%, SMH +1.9%.
+  - Defensives are down: XLP −1.3%, WMT −2.7%, COST −1.0%.
+- **TSLA faded.** It touched 417 and is now 408, so the morning's passed 416 buy stop would have filled near the high and is already about 8 points under water.
+- **What changed against the morning:** a firmer growth print with higher yields. It doesn't change any thesis or invalidation on the book.
 
-**The open.** The gap faded quickly:
-- **SPY** opened at 725.86 and is now 720.15 (low 719.91), +0.5% on the day.
-- **QQQ** went from 645.73 to 637.46.
-- **SMH** went from 435.31 to 423.66, almost back to Thursday's close of 422.46.
-- **NVDA** turned red, down 2.4% at 145.78. Yahoo's live page says it "fell 2% in early trading after opening higher" but gives no cause.
-- **VIX** is about 27.2, up 1.4%. It was about 25.3 before the open.
+### 2. Fills, positions and resting entries
 
-**What changed from the morning.** I found no new headline behind the fade. The NVDA-specific background is already known:
-- S&P put Nvidia's AA rating on watch for a downgrade over governance, after Huang's Nov 12 resignation and Nov 23 reinstatement.
-- There were reports that sellers of Nvidia chips warned neoclouds they could lose chip access if they rent capacity to Chinese firms.
+**SPY long, 17 @ 721.96, session 2 of 10: hold, bracket unchanged (692 / 760).**
+- **Invalidation 1, a daily VIX close above 32:** not met. VIX is about 23.0 intraday, and the test is on the close.
+- **Invalidation 2, FedWatch above 50% for a 50bp December hike:** not met.
+  - The latest snapshots put about 97.8–99.8% on 25bp (Longbridge, Gate, Nov 25–27).
+  - The January odds of a *cumulative* 50bp are 58–66%. That is a different test from the one I recorded at entry, so it doesn't trigger a close.
+- **Binary event:** none (it's an ETF).
+- **Live orders:** both legs are live.
 
-## 2. Fills, positions and resting entries
+**Resting entries:** none. No fills since the morning.
 
-**SPY long, filled 721.96, session 1 of 10. Keep the 692 stop and the 760 target.**
-- **VIX test.** The first invalidation is a *daily close* above 32. VIX is about 27.2 intraday (Yahoo ticker, about 10:02 ET). Not met.
-- **Fed test.** The second is FedWatch above 50% for a 50bp December hike. The latest readings I found (Nov 25, second-hand) show about 98% for 25bp and about 0% for 50bp; other reports put 50bp at 3–10%. Not met.
-- **The limit fill.** The fill came from the open fading, not a gap down, so it sits 0.04 below the planned entry and risks $509 as sized.
-- **The bear case.** This morning's bear case said a fill at 722 "may itself signal the bounce failing". That was named as an argument against the trade, not as the invalidation, so it is not grounds to close.
-- **No binary event.** SPY is an ETF.
+### 3. The morning's plans
 
-**Resting entries:** none.
+- **SPY, leave the bracket:** done. Neither invalidation is met, as above.
+- **TSLA, act only on a company-confirmed exchange ratio or premium:** not triggered. I found no 8-K or company statement, and the stock spiked to 417 then faded. I'm not chasing it.
+- **MCHP:** no action, as planned. No new information.
+- **NVDA, short only if it loses 140 with SMH red:** not triggered. NVDA is at 148.59 (low 146.88) and SMH is +1.9%.
+- **QQQ short, only with SPY flat or lower:** not triggered. SPY is +0.4%.
 
-## 3. The morning's plans
+### 4. New plays
 
-- **SPY, "if filled, leave the bracket alone":** done. No manage entry.
-- **SPY, "unfilled with VIX above 28" / "unfilled with SPY above 735":** moot, since the order filled.
-- **VRTX, re-score the long if it reclaims 525 by 10:05:** not triggered. The high was 522.28 and it is at 517.26, down 8.3%. A short below 513.80 was ruled a chase this morning; it has already traded down to 502.90. Dropped.
-- **QQQ short at 660–668 next week:** not triggered. QQQ is at 637. The level carries forward.
+None. What I checked since the open:
 
-## 4. New plays
+- **STX and WDC.**
+  - The catalyst is now better sourced than this morning: Investing.com (Nov 30, 09:22 ET) reports a Morgan Stanley upgrade on HAMR. 24/7 Wall St (09:18 ET) cites a KB Securities note that AI memory demand is underestimated, plus Omdia's forecast of a roughly $970B memory market.
+  - But STX is already +10.1% (1.07 ATR) and WDC +9.5%, and both are trading at their session highs.
+  - Value on a chase is about −0.10R (levels in `passed`).
+- **PANW +6.9%: no dated reason found for today.** Every result traces back to the Nov 18–19 earnings and DHS-testimony moves, plus a Phillip Securities upgrade I couldn't date. An unexplained mover is not a trade.
+- **WMT and the staples rotation short.** I found no dated catalyst. StreetInsider and Fool point to valuation (about 50x earnings) and rotation, which is commentary, not an event.
 
-None. Nothing I looked at had a positive value on my own numbers:
-- **Fading the fade (QQQ or NVDA short).** It would be entered at the market, mid-range, on a half-day. It works against the SPY long, and its value comes out negative (section 5).
-- **Today's movers.**
-  - SNDK and DELL have ATRs of 13–17%, which makes chasing them a bet on noise.
-  - NU was already passed on this morning.
-  - For CHTR (+4.9%) and SHOP (+5.3%), I couldn't find a dated catalyst. A move I can't explain is not a trade.
+### 5. Passing on
 
-## 5. Passing on
+- **STX long, market 561.23 / stop 505 / target 650, P 0.34.**
+  - The catalyst is real (MS upgrade plus the KB note), but the stock is already 1.07 ATR up on the day.
+  - The stop has to sit below Friday's 509.66 close (a full gap-fill), which makes the target only 1.58R.
+  - Value ≈ −0.12R.
+- **WMT short, market 129.54 / stop 134.20 / target 122.75, P 0.34.**
+  - It is the best short I found: rotation out of defensives from just under the 20-day high of 133.19.
+  - No dated catalyst. Value ≈ −0.16R.
+- **PANW long: no levels.** I found no dated cause for today's +6.9%.
+- **TSLA long:** the morning's 416 buy-stop pass stands as scored. Nothing new.
+- **GIS −4.4%, HPQ −4.2%, SHOP −4.4%, LVS −4.6%: no levels.** No Nov 30 cause found. GIS's latest dated news is the Nov 12 Piper downgrade.
 
-- **QQQ short, at market about 637.46 / stop 668 / target 607 (about 1.0R), P 0.44.**
-  - It shorts in the middle of the 20-day range (606–718), with the stop just above the 20-day average of about 666.6.
-  - On a 1:1 bracket a random walk gives 0.50. I trim that for drift after Wednesday's washout.
-  - Value ≈ −0.12R, and it directly offsets the SPY long.
-- **NVDA short, at market about 145.78 / stop 162 / target 125 (1.28R), P 0.40.**
-  - Background: the S&P downgrade watch, the gap reversal, and the Huang House and Senate appearances next week.
-  - Against it: an ATR of 10.6% and Monday's record +31% show the squeeze risk, and the hearings could go either way.
-  - Next earnings: I couldn't verify the date. Wall Street Horizon infers about 2027-02-24, which Nvidia has not confirmed, so it falls outside rule 8 either way.
-  - Value ≈ −0.09R.
-- **VRTX:** no levels taken. The long trigger didn't happen and a short now would be a chase.
-- **CHTR, SHOP, DELL:** no levels taken. I found no dated catalyst today.
+### 6. For tomorrow
 
-## 6. For tomorrow (Monday 2026-11-30 brief)
-
-**SPY.**
-- Check Friday's **VIX close**. A close above 32 meets the SPY invalidation, so close the position.
-- Check FedWatch odds for a 50bp hike. Above 50% also closes it.
-- Otherwise the bracket stands at 692 / 760.
-
-**QQQ.** The short gets another look only at 660–668, and only if SPY is flat or lower by then. Otherwise it contradicts the open long.
-
-**Calendar dates to re-check.** This morning's calendar has the weekdays wrong. Since today is Friday Nov 27:
-- **Dec 1 is a Tuesday.** That is JOLTS, the Huang House interview and MRVL after the close.
-- **Dec 3 is a Thursday.** That is the Senate Banking hearing with Huang.
-- **Dec 4 (payrolls) and Dec 9 (FOMC) are correct.**
-
-Re-verify each date at its source.
-
-## Book state
-
-- **Exposure:** gross 12% and net +12% (caps 150% and ±100%). No sector exposure beyond the index.
-- **Risk at stake:** 0.49% of 4.0% ($509). Slots 1 of 8.
+- **SPY:**
+  - Check Monday's VIX *close* against 32.
+  - Check the December 50bp odds against 50%, since a hot ISM Manufacturing on Tuesday (10:00 ET / 16:00 Stockholm; about 54.8–55 against a prior of 55.5) could push them up.
+  - Otherwise leave the bracket.
+- **STX:** I'd reconsider a long only on a pullback that fills toward the 537–543 opening range and holds, with a stop under 505. That is a new idea, not a chase.
+- **NVDA:** the short condition stays: below 140 on volume with SMH red, before the Dec 3 Senate hearing.
 
 ```json
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "no_trade": true,
-  "session_note": "Half-day gap faded from the open (SPY 725.86 -> 720, QQQ 645.7 -> 637.5, NVDA red, VIX ~27.2); SPY 722 limit filled at 721.96 and its bracket stands since neither invalidation (VIX daily close >32, >50% odds of 50bp Dec hike) is met. No new plays: shorts into the fade are mid-range market entries with negative value and offset the open long; would act on a QQQ short only at 660-668 next week with SPY flat or lower.",
+  "session_note": "Chicago PMI hot (57.4 vs 55.0), 10y ~4.97%, SPY faded opening high, memory/storage leading and staples lagging; SPY long held with original bracket (VIX ~23, Dec 50bp odds far below 50%). No new plays: STX/WDC catalyst (MS upgrade, KB note) is real but already ~1 ATR in, PANW move undated, WMT rotation short has no catalyst. Would act on STX only on a hold of 537-543, or NVDA short below 140 with SMH red.",
   "plays": [],
   "manage": [],
   "passed": [
     {
-      "ticker": "QQQ",
-      "direction": "short",
+      "ticker": "STX",
+      "direction": "long",
       "entry_type": "market",
-      "entry": 637.46,
-      "stop": 668.00,
-      "targets": [607.00],
-      "p_target_first": 0.44,
-      "reason": "Fade of the failed half-day gap (open 645.73 -> 637.46), but a mid-range market entry with the stop above the ~666.6 20-day average gives only ~1.0R, about -0.12R, and it directly offsets the open SPY long."
+      "entry": 561.23,
+      "stop": 505.00,
+      "targets": [650.00],
+      "p_target_first": 0.34,
+      "reason": "Morgan Stanley upgrade (Investing.com, Nov 30 09:22 ET) and KB Securities AI-memory note (24/7 Wall St, Nov 30 09:18 ET) are real catalysts, but stock is +10.1% (1.07 ATR) at session highs; stop must sit below Friday's 509.66 close, target only 1.58R; ~-0.12R."
     },
     {
-      "ticker": "NVDA",
+      "ticker": "WMT",
       "direction": "short",
       "entry_type": "market",
-      "entry": 145.78,
-      "stop": 162.00,
-      "targets": [125.00],
-      "p_target_first": 0.40,
-      "reason": "Gap reversal to -2.4% with an S&P downgrade watch over governance (Nov 25-26) and the Huang House/Senate appearances ahead, but the 10.6% ATR and Monday's record +31% day make it a squeeze-prone binary on the hearings; about -0.09R. Next earnings only inferred (~2027-02-24, unconfirmed)."
+      "entry": 129.54,
+      "stop": 134.20,
+      "targets": [122.75],
+      "p_target_first": 0.34,
+      "reason": "Best short seen: -2.7% on rotation out of defensives just below the 133.19 20d high, ~50x earnings, but no dated company catalyst found; 1.46R at P 0.34 is ~-0.16R."
     }
   ]
 }
 ```
 
 Sources:
-- [Yahoo Finance live, Nov 27 (index levels, VIX 27.16, NVDA turned lower)](https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html)
-- [Yahoo Finance / Zacks: Stock Market News for Nov 27, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-27-075400531.html)
-- [Seeking Alpha via TradingView: chip stocks rebound to cap a volatile week](https://www.tradingview.com/news/seekingalpha:bf3438e6e094b:0-chip-stocks-rebound-to-cap-a-volatile-week/)
-- [Bank of Vol: chips rebound into a half session (403, headline only)](https://bankofvol.substack.com/p/chips-rebound-into-a-half-session-0ba)
-- [Moneyweb: Nvidia at risk of rating cut by S&P](https://www.moneyweb.co.za/news-fast-news/nvidia-at-risk-of-rating-cut-by-sp-over-governance-concerns/)
-- [Boston Report: S&P puts Nvidia on downgrade watch (Nov 26)](https://thebostonreport.com/2026/11/26/sp-nvidia-creditwatch-negative-governance)
-- [Nvidia 8-K, Nov 23 press release (SEC)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
-- [Chip Dispatch: S&P downgrade watch](https://chipdispatch.com/articles/s-p-puts-nvidia-on-downgrade-watch-over-huang-saga)
-- [Wall Street Horizon: Nvidia earnings calendar (inferred 2027-02-24)](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
-- [Nvidia IR: Q3 FY2027 results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/)
-- [MarketSpeaker: December hike odds near 98% (CME FedWatch)](https://marketspeaker.com/briefs/december-fed-rate-hike-odds-98-percent-cme-fedwatch/)
-- [MarketIntelLabs: December hike odds 94–97%](https://marketintellabs.com/research/december-fed-rate-hike-odds)
+- [Trading Economics: Chicago PMI Nov 2026, 57.4 vs 55.0 forecast](https://tradingeconomics.com/united-states/chicago-pmi)
+- [InstaForex: Chicago PMI rises to 57.4 in November](https://www.instaforex.com/forex-news/3314384)
+- [Tokenpost: Chicago PMI scheduled 9:45 ET, 55.0 forecast](https://www.tokenpost.com/news/investing/64783)
+- [Yahoo Finance live blog, Nov 30 (indices, VIX 23.00, 10y 4.965%, Fed pricing)](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html)
+- [Business Upturn: US stocks rise at Monday open](https://businessupturn.com/usa/money/us-markets/us-stocks-rise-at-monday-open-as-nasdaq-leads-gains-2/)
+- [24/7 Wall St: SanDisk, Seagate, WDC rally on KB note (Nov 30)](https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/)
+- [Investing.com: Why is Seagate stock surging today (Nov 30, Morgan Stanley upgrade)](https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-surging-today-93CH-5056211)
+- [Investing.com: Premarket movers Nov 19 (PANW earnings and Applied Compute deal, older context)](https://za.investing.com/news/stock-market-news/premarket-movers-palo-alto-soars-chip-stocks-rally-ahead-of-anthropic-debut-4586190)
+- [TIKR: Palo Alto soars 7% as DHS chief warns (dated Nov 18)](https://www.tikr.com/blog/palo-alto-soars-7-okta-up-11-as-dhs-chief-warns-of-a-severe-cyber-threat)
+- [Archyde: PANW Phillip Securities upgrade (undated)](https://www.archyde.com/palo-alto-networks-stock-rises-after-phillip-securities-upgrade-to-buy-on-ai-security-demand/)
+- [StreetInsider: Walmart shares fall amid sector rotation and valuation worries](https://www.streetinsider.com/Investing/Walmart+shares+fall+amid+sector+rotation+and+valuation+worries/27305334.html)
+- [Motley Fool: Walmart great business, great stock for 2027? (Nov 29, quote 11/30)](https://fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027)
+- [Defense World: GIS cut to Neutral at Piper Sandler (Nov 13)](https://www.defenseworld.net/2026/11/13/general-mills-nysegis-stock-rating-cut-to-neutral-at-piper-sandler.html)
+- [Longbridge: 98.9% probability of 25bp December hike](https://longbridge.com/en/news/307064618)
+- [Gate: CME FedWatch 97.8% for 25bp December](https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188)
+- [Yahoo/Investing.com: December hike odds 88% after hot CPI (older 50bp reading)](https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-odds-december-035134676.html)
 - [Motley Fool: 100% chance of a December hike (Nov 16)](https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/)
-- [ABC News: Wednesday close, Nvidia −4%](https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070)
-- [BNN Bloomberg: Nov 24, Nvidia and AI stocks fall](https://www.bnnbloomberg.ca/investing/market-outlook/2026/11/24/tech-stocks-wane-a-day-after-a-huang-rally-as-anthropic-tumbles-below-its-initial-offering-price/)
 
 ## Current book state
 *Auto-generated. These are live figures - use them, do not estimate.*
 
-- Time now: **09:05 ET** (14:05 UTC, 15:05 Stockholm), Monday 2026-11-30. The cash session opens at 09:30 ET (15:30 Stockholm), in 25 min, and closes at 16:00 ET (22:00 Stockholm). Anything scheduled before 09:05 ET today has already been released: look up the actual figure and the market's reaction, not the consensus.
-- Equity: **$103,118.98**
+- Time now: **09:05 ET** (14:05 UTC, 15:05 Stockholm), Tuesday 2026-12-01. The cash session opens at 09:30 ET (15:30 Stockholm), in 25 min, and closes at 16:00 ET (22:00 Stockholm). Anything scheduled before 09:05 ET today has already been released: look up the actual figure and the market's reaction, not the consensus.
+- Equity: **$103,216.22**
 - Cash: $90,700.48
-- Session P&L so far: +0.04% (new entries are blocked at -3.0%)
-- Gross exposure: $12,418 (12% of equity, cap 150%)
-- Net exposure: $+12,418 (+12%, cap +/-100%)
+- Session P&L so far: +0.05% (new entries are blocked at -3.0%)
+- Gross exposure: $12,516 (12% of equity, cap 150%)
+- Net exposure: $+12,516 (+12%, cap +/-100%)
 - Risk at stake (entry to stop): $509 (0.49% of equity, cap 4.0%) — 3.51% left for new plays
 - Slots: 1 open + 0 resting entries of 8 — you may add at most 7 more
 - *Gross, net, risk and slots count resting entries as if filled.*
@@ -230,11 +221,11 @@ Sources:
 
 | Symbol | Side | Qty | Avg entry | Last | Unreal. P&L | Share of equity | Stop | Target |
 |---|---|---|---|---|---|---|---|---|
-| SPY | long | 17 | 721.96 | 730.50 | +145 (+1.2%) | +12% | 692.00 | 760.00 |
+| SPY | long | 17 | 721.96 | 736.22 | +242 (+2.0%) | +12% | 692.00 | 760.00 |
 
 *What you wrote when you opened each one. The invalidation is the test for closing it early.*
 
-- **SPY**, opened 2026-11-27 (session 2 of at most 10), submitted with stop 692 and target 760, P 46%. Thesis: A 3% intraday reversal with positive breadth plus a global follow-through gap makes ~695.5 (inferred SPY equivalent of SPX 6,970) a candidate capitulation low. Bear-market rallies from such lows usually reach the 50-day average (~757.6) before being tested. Buying a partial gap fill rather than the open. Invalidation: A daily VIX close above 32, or CME FedWatch showing above 50% probability of a 50bp December hike.
+- **SPY**, opened 2026-11-27 (session 3 of at most 10), submitted with stop 692 and target 760, P 46%. Thesis: A 3% intraday reversal with positive breadth plus a global follow-through gap makes ~695.5 (inferred SPY equivalent of SPX 6,970) a candidate capitulation low. Bear-market rallies from such lows usually reach the 50-day average (~757.6) before being tested. Buying a partial gap fill rather than the open. Invalidation: A daily VIX close above 32, or CME FedWatch showing above 50% probability of a 50bp December hike.
 
 ### Your record
 
@@ -246,20 +237,20 @@ Sources:
 |---|---|---|---|---|
 | Trades taken, as managed | 53 | 19 | 31 | +0.03R |
 | The same trades, bracket left alone | 53 | | | +0.05R |
-| Ideas you passed on, or the caps dropped | 140 | 49 | 79 | +0.03R |
+| Ideas you passed on, or the caps dropped | 145 | 49 | 84 | -0.00R |
 
 What you said against what happened, trades and passes together:
 
 | You said | Ideas | Reached target first |
 |---|---|---|
 | 0%-30% | 1 | 100% |
-| 30%-35% | 55 | 45% |
-| 35%-40% | 89 | 30% |
+| 30%-35% | 58 | 43% |
+| 35%-40% | 91 | 30% |
 | 40%-45% | 27 | 48% |
 | 45%-50% | 5 | 20% |
 | 50%-60% | 1 | 100% |
 
-Base rate: 38% of 178 brackets reached target first. Your Brier score is 0.239; saying 38% every time scores 0.236. Your probabilities are not yet telling the better ideas from the worse ones: start from the base rate and move off it only for a reason you can name.
+Base rate: 37% of 183 brackets reached target first. Your Brier score is 0.235; saying 37% every time scores 0.234. Your probabilities are not yet telling the better ideas from the worse ones: start from the base rate and move off it only for a reason you can name.
 
 ### Last 5 closed trades
 
@@ -279,65 +270,65 @@ Base rate: 38% of 178 brackets reached target first. Your Brier score is 0.239; 
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| SPY | 730.07 (08:55 iex) | +0.2% | 728.32 | 17.11 (2.3%) | 686.75-775.64 | -1.3% / -3.8% | +1.7% | 65.2M |
+| SPY | 736.30 (08:49 sip) | +0.5% | 732.92 | 16.20 (2.2%) | 686.75-775.64 | -0.6% / -3.1% | +6.2% | 64.3M |
 
 #### Indices, rates, commodities and sectors
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| SPY | 730.07 (08:55 iex) | +0.2% | 728.32 | 17.11 (2.3%) | 686.75-775.64 | -1.3% / -3.8% | +1.7% | 65.2M |
-| QQQ | 654.77 (08:49 sip) | +0.6% | 650.99 | 23.32 (3.6%) | 606.23-701.45 | -1.9% / -7.8% | +0.9% | 63.8M |
-| IWM | 274.30 (08:49 sip) | +0.2% | 273.79 | 6.29 (2.3%) | 256.32-286.17 | -0.0% / -1.1% | +3.6% | 28.1M |
-| DIA | 508.10 (08:59 iex) | +0.1% | 507.60 | 9.51 (1.9%) | 479.40-536.00 | -0.7% / -1.3% | +3.5% | 4.3M |
-| TLT | 81.51 (08:49 sip) | +0.3% | 81.27 | 0.82 (1.0%) | 79.11-82.81 | +0.3% / +1.8% | +1.1% | 39.8M |
-| GLD | 332.43 (08:49 sip) | -0.6% | 334.40 | 8.93 (2.7%) | 313.96-380.18 | -5.1% / -9.6% | -0.2% | 11.1M |
-| USO | 140.26 (08:49 sip) | +1.8% | 137.77 | 4.76 (3.5%) | 132.28-171.82 | -4.4% / -8.2% | -0.2% | 4.5M |
-| SMH | 445.11 (08:49 sip) | +1.1% | 440.06 | 31.62 (7.2%) | 393.88-535.32 | -6.5% / -18.3% | -1.7% | 13.9M |
-| XLK | 161.05 (08:49 sip) | +0.6% | 160.15 | 7.56 (4.7%) | 148.09-182.29 | -3.8% / -12.2% | -0.3% | 17.1M |
-| XLF | 57.07 (08:49 sip) | -0.2% | 57.16 | 1.00 (1.8%) | 54.42-60.04 | -0.1% / +2.3% | +2.8% | 42.1M |
-| XLE | 62.17 (08:49 sip) | +0.8% | 61.67 | 1.39 (2.3%) | 59.55-70.15 | -2.1% / -4.2% | +1.3% | 36.8M |
-| XLV | 184.05 (08:49 sip) | -0.1% | 184.20 | 3.40 (1.8%) | 176.71-192.32 | -0.3% / +3.7% | +3.8% | 13.4M |
-| XLI | 166.00 (08:35 sip) | +0.3% | 165.56 | 4.02 (2.4%) | 155.70-172.40 | -0.1% / -1.1% | +2.6% | 9.7M |
-| XLY | 120.42 (08:49 sip) | +0.4% | 119.97 | 2.92 (2.4%) | 112.03-122.92 | +1.4% / +4.6% | +3.5% | 10.1M |
-| XLP | 92.38 (08:40 sip) | -0.3% | 92.68 | 1.33 (1.4%) | 88.87-93.48 | +1.7% / +6.5% | +3.1% | 22.4M |
-| XLU | 43.68 (08:40 sip) | -0.1% | 43.73 | 0.56 (1.3%) | 42.63-44.40 | +0.5% / +3.9% | +1.7% | 25.6M |
-| XLB | 52.17 (08:35 sip) | +0.0% | 52.15 | 1.11 (2.1%) | 48.21-54.63 | +0.8% / +2.6% | +5.5% | 13.1M |
-| XLRE | 44.00 (06:05 sip) | -0.3% | 44.14 | 0.65 (1.5%) | 42.40-45.34 | +0.6% / +3.6% | +2.9% | 7.8M |
-| XLC | 107.67 (08:45 sip) | +0.2% | 107.48 | 2.58 (2.4%) | 99.33-109.26 | +2.5% / -0.4% | +4.6% | 7.8M |
-| KRE | 70.35 (08:45 sip) | +0.0% | 70.35 | 1.30 (1.8%) | 68.14-75.80 | -1.8% / -1.0% | +1.6% | 15.6M |
-| XHB | 104.61 (07:10 sip) | +0.1% | 104.52 | 3.02 (2.9%) | 96.34-108.78 | +2.4% / +5.8% | +6.8% | 2.2M |
+| SPY | 736.30 (08:49 sip) | +0.5% | 732.92 | 16.20 (2.2%) | 686.75-775.64 | -0.6% / -3.1% | +6.2% | 64.3M |
+| QQQ | 662.32 (08:49 sip) | +0.6% | 658.15 | 22.20 (3.4%) | 606.23-701.45 | -0.6% / -6.6% | +8.2% | 62.0M |
+| IWM | 274.64 (08:49 sip) | +0.4% | 273.60 | 5.78 (2.1%) | 256.32-286.17 | +0.0% / -1.1% | +6.6% | 27.9M |
+| DIA | 508.49 (08:49 sip) | +0.2% | 507.43 | 8.81 (1.7%) | 479.40-536.00 | -0.6% / -1.3% | +5.5% | 4.1M |
+| TLT | 80.37 (09:05 iex) | -1.0% | 81.18 | 0.83 (1.0%) | 78.80-82.48 | +0.6% / +2.0% | +0.1% | 39.5M |
+| GLD | 334.10 (08:49 sip) | +0.6% | 332.15 | 8.69 (2.6%) | 313.96-380.18 | -5.4% / -9.8% | +2.9% | 10.8M |
+| USO | 141.22 (08:49 sip) | +2.7% | 137.47 | 4.41 (3.2%) | 132.28-159.86 | -3.6% / -8.2% | -1.5% | 4.4M |
+| SMH | 460.00 (08:49 sip) | +2.4% | 449.22 | 30.69 (6.8%) | 393.88-532.76 | -3.8% / -16.2% | +12.3% | 13.6M |
+| XLK | 163.63 (08:49 sip) | +1.1% | 161.85 | 7.29 (4.5%) | 148.09-180.89 | -2.2% / -11.0% | +8.6% | 16.8M |
+| XLF | 57.07 (08:45 sip) | +0.4% | 56.87 | 0.96 (1.7%) | 54.42-60.04 | -0.6% / +1.8% | +4.2% | 42.2M |
+| XLE | 63.09 (08:49 sip) | +1.4% | 62.22 | 1.36 (2.2%) | 59.55-69.14 | -0.6% / -3.3% | +2.8% | 36.6M |
+| XLV | 182.73 (08:40 sip) | -0.3% | 183.30 | 3.31 (1.8%) | 176.71-192.32 | -0.8% / +3.0% | +3.4% | 13.0M |
+| XLI | 168.07 (08:45 sip) | +0.7% | 166.95 | 3.64 (2.2%) | 155.70-172.40 | +0.7% / -0.3% | +6.8% | 9.6M |
+| XLY | 119.98 (07:05 sip) | -0.3% | 120.29 | 2.71 (2.3%) | 112.03-122.92 | +1.4% / +4.7% | +7.0% | 9.9M |
+| XLP | 90.73 (08:49 sip) | -0.5% | 91.21 | 1.38 (1.5%) | 88.87-93.48 | +0.0% / +4.6% | +0.8% | 21.9M |
+| XLU | 43.52 (08:49 sip) | -0.1% | 43.56 | 0.53 (1.2%) | 42.63-44.40 | +0.1% / +3.3% | +2.0% | 24.9M |
+| XLB | 52.06 (08:00 sip) | +0.4% | 51.84 | 1.04 (2.0%) | 48.21-54.63 | +0.3% / +2.0% | +7.2% | 13.1M |
+| XLRE | 43.74 (08:40 sip) | +0.1% | 43.69 | 0.62 (1.4%) | 42.40-45.34 | -0.5% / +2.4% | +2.9% | 7.8M |
+| XLC | 109.84 (07:00 sip) | +0.5% | 109.26 | 2.53 (2.3%) | 99.75-109.55 | +3.7% / +1.2% | +9.2% | 7.6M |
+| KRE | 69.55 (08:49 sip) | +0.2% | 69.42 | 1.26 (1.8%) | 68.14-75.80 | -2.9% / -2.2% | +1.6% | 15.5M |
+| XHB | 102.75 (08:15 sip) | +0.0% | 102.75 | 2.81 (2.7%) | 96.34-108.78 | +0.6% / +3.8% | +6.4% | 2.2M |
 
 #### Large caps
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| AAPL | 358.31 (08:59 iex) | -0.1% | 358.54 | 7.77 (2.2%) | 325.08-360.83 | +2.7% / +4.4% | +2.7% | 50.7M |
-| MSFT | 491.99 (08:51 iex) | -0.2% | 492.85 | 16.88 (3.4%) | 477.39-558.07 | -4.2% / -5.0% | -1.1% | 29.5M |
-| NVDA | 147.04 (08:49 sip) | -2.3% | 150.49 | 15.35 (10.2%) | 124.50-209.98 | -11.1% / -25.6% | +3.1% | 357.2M |
-| AMZN | 256.71 (08:49 sip) | +1.0% | 254.12 | 10.83 (4.3%) | 229.36-275.34 | -1.4% / -0.4% | -1.3% | 52.5M |
-| GOOGL | 279.11 (08:49 sip) | +1.5% | 274.96 | 11.74 (4.3%) | 262.73-304.97 | -2.7% / -13.2% | +0.8% | 39.8M |
-| META | 633.04 (08:49 sip) | +0.6% | 628.96 | 24.76 (3.9%) | 558.68-648.45 | +2.2% / -6.3% | +5.5% | 17.3M |
-| TSLA | 412.84 (09:03 iex) | +3.2% | 400.00 | 20.11 (5.0%) | 338.15-414.23 | +4.7% / +5.9% | +6.8% | 36.0M |
-| AVGO | 319.17 (08:49 sip) | +2.2% | 312.34 | 22.46 (7.2%) | 278.00-369.82 | -4.0% / -8.1% | -9.9% | 32.4M |
-| AMD | 433.10 (08:58 iex) | +2.0% | 424.54 | 50.53 (11.9%) | 370.40-594.00 | -11.9% / -22.2% | -13.2% | 47.5M |
-| ORCL | 107.88 (08:49 sip) | +0.7% | 107.13 | 7.83 (7.3%) | 99.34-135.20 | -8.6% / -17.0% | -3.1% | 39.4M |
-| NFLX | 60.49 (08:49 sip) | -0.7% | 60.93 | 1.91 (3.1%) | 56.56-67.49 | -1.1% / -7.6% | +4.2% | 39.3M |
-| CRM | 197.70 (08:49 sip) | -0.3% | 198.21 | 8.12 (4.1%) | 179.91-234.62 | -4.7% / -11.9% | +8.1% | 7.1M |
-| JPM | 323.77 (08:49 sip) | +0.3% | 322.96 | 7.69 (2.4%) | 309.18-359.80 | -2.9% / -3.4% | +0.9% | 7.3M |
-| GS | 823.85 (08:49 sip) | +1.4% | 812.87 | 31.56 (3.9%) | 772.74-934.00 | -6.8% / -8.9% | -4.1% | 2.5M |
-| BAC | 49.00 (08:49 sip) | -0.1% | 49.07 | 1.12 (2.3%) | 46.88-53.02 | -1.1% / -5.4% | +1.0% | 36.1M |
-| XOM | 161.61 (08:49 sip) | +0.9% | 160.18 | 3.47 (2.2%) | 156.67-187.32 | -3.4% / -4.6% | +0.8% | 15.4M |
-| CVX | 213.77 (08:40 sip) | +0.6% | 212.45 | 4.31 (2.0%) | 204.31-234.53 | -0.5% / -0.5% | +2.9% | 8.7M |
-| LLY | 1,393.50 (08:49 sip) | +0.1% | 1,392.38 | 38.39 (2.8%) | 1,331.60-1,475.25 | -0.5% / +8.3% | +3.1% | 3.2M |
-| UNH | 351.95 (08:49 sip) | +0.2% | 351.41 | 15.80 (4.5%) | 319.13-416.11 | -7.8% / -9.0% | +6.3% | 7.6M |
-| JNJ | 275.07 (08:49 sip) | -0.2% | 275.51 | 5.99 (2.2%) | 263.37-288.81 | +0.3% / +3.3% | +3.6% | 8.2M |
-| WMT | 132.75 (08:49 sip) | -0.3% | 133.13 | 2.58 (1.9%) | 122.75-133.19 | +4.3% / +12.3% | +5.6% | 24.8M |
-| COST | 1,094.49 (08:49 sip) | -0.3% | 1,097.81 | 17.45 (1.6%) | 979.06-1,101.30 | +4.3% / +12.5% | +3.2% | 2.7M |
-| HD | 360.10 (08:40 sip) | -0.6% | 362.15 | 8.92 (2.5%) | 328.54-363.65 | +4.5% / +13.5% | +7.6% | 5.3M |
-| CAT | 568.78 (08:49 sip) | +1.3% | 561.74 | 29.16 (5.2%) | 508.11-637.70 | -2.3% / -19.1% | +4.5% | 3.9M |
-| BA | 167.00 (08:40 sip) | -0.1% | 167.24 | 5.12 (3.1%) | 155.56-179.19 | -0.8% / -7.5% | +4.2% | 7.3M |
-| DAL | 84.58 (08:49 sip) | -0.3% | 84.82 | 3.09 (3.6%) | 78.66-92.52 | -0.9% / +2.6% | +2.0% | 5.8M |
-| UAL | 107.45 (08:49 sip) | -0.6% | 108.09 | 5.13 (4.7%) | 100.28-122.08 | -1.7% / +0.2% | +2.4% | 5.3M |
+| AAPL | 352.37 (08:49 sip) | -0.5% | 354.00 | 7.58 (2.1%) | 325.08-360.83 | +1.3% / +3.0% | +3.3% | 50.4M |
+| MSFT | 484.73 (08:52 iex) | -0.5% | 487.20 | 16.34 (3.4%) | 477.39-558.07 | -5.0% / -6.0% | +0.6% | 29.6M |
+| NVDA | 159.03 (09:04 iex) | +4.2% | 152.55 | 14.65 (9.6%) | 124.50-209.98 | -8.5% / -24.1% | +21.5% | 363.0M |
+| AMZN | 254.31 (09:04 iex) | -1.7% | 258.74 | 10.19 (3.9%) | 235.96-275.34 | +0.0% / +1.4% | +4.8% | 49.6M |
+| GOOGL | 294.83 (08:55 iex) | -0.1% | 295.16 | 12.42 (4.2%) | 262.73-304.97 | +4.2% / -6.5% | +11.3% | 40.0M |
+| META | 636.65 (08:54 iex) | +0.5% | 633.47 | 23.54 (3.7%) | 558.68-648.45 | +2.8% / -5.6% | +13.0% | 17.0M |
+| TSLA | 416.31 (08:59 iex) | +0.6% | 413.73 | 19.61 (4.7%) | 338.15-417.00 | +8.1% / +9.2% | +19.6% | 36.3M |
+| AVGO | 332.52 (08:49 sip) | +2.5% | 324.30 | 21.61 (6.7%) | 278.00-369.82 | -0.3% / -4.4% | +6.5% | 32.4M |
+| AMD | 439.40 (08:53 iex) | +2.7% | 427.78 | 46.72 (10.9%) | 370.40-594.00 | -10.6% / -21.3% | +0.8% | 46.9M |
+| ORCL | 112.26 (08:49 sip) | +1.6% | 110.44 | 7.78 (7.0%) | 99.34-130.77 | -4.9% / -14.0% | +9.1% | 39.2M |
+| NFLX | 61.46 (08:49 sip) | -0.2% | 61.58 | 1.96 (3.2%) | 56.56-67.49 | -0.0% / -6.3% | +8.5% | 39.0M |
+| CRM | 193.35 (08:49 sip) | -0.1% | 193.56 | 8.19 (4.2%) | 179.91-234.36 | -6.1% / -13.6% | +7.2% | 7.3M |
+| JPM | 324.55 (08:49 sip) | +0.7% | 322.31 | 7.38 (2.3%) | 309.18-359.80 | -2.9% / -3.5% | +3.8% | 7.4M |
+| GS | 842.00 (08:49 sip) | +1.4% | 830.53 | 29.71 (3.6%) | 772.74-934.00 | -4.5% / -6.7% | +5.0% | 2.5M |
+| BAC | 49.01 (08:45 sip) | +0.8% | 48.64 | 1.04 (2.1%) | 46.88-53.02 | -1.8% / -5.9% | +3.4% | 36.2M |
+| XOM | 164.45 (08:49 sip) | +1.8% | 161.50 | 3.50 (2.2%) | 156.67-183.43 | -1.9% / -3.8% | +0.9% | 15.6M |
+| CVX | 214.68 (08:49 sip) | +1.3% | 211.99 | 4.30 (2.0%) | 204.31-231.33 | -0.2% / -0.8% | +1.7% | 8.8M |
+| LLY | 1,390.00 (08:49 sip) | -0.3% | 1,394.32 | 36.27 (2.6%) | 1,331.60-1,475.25 | -0.3% / +8.1% | +3.5% | 3.2M |
+| UNH | 354.50 (08:40 sip) | -0.2% | 355.13 | 15.79 (4.4%) | 319.13-416.02 | -6.2% / -7.9% | +4.5% | 7.7M |
+| JNJ | 270.00 (08:49 sip) | -0.4% | 270.96 | 5.95 (2.2%) | 263.37-288.81 | -1.3% / +1.6% | +0.7% | 8.4M |
+| WMT | 129.03 (08:49 sip) | -0.8% | 130.03 | 2.72 (2.1%) | 123.03-133.19 | +1.6% / +9.2% | +1.6% | 25.5M |
+| COST | 1,075.00 (08:49 sip) | -0.4% | 1,079.73 | 17.27 (1.6%) | 986.62-1,101.30 | +2.1% / +10.2% | +0.7% | 2.7M |
+| HD | 353.55 (08:45 sip) | -0.5% | 355.29 | 8.51 (2.4%) | 330.31-363.65 | +2.2% / +11.0% | +4.8% | 5.5M |
+| CAT | 583.74 (08:49 sip) | +2.0% | 572.28 | 27.68 (4.8%) | 508.11-632.00 | +0.0% / -17.0% | +12.1% | 4.0M |
+| BA | 171.35 (08:49 sip) | +0.2% | 171.02 | 4.91 (2.9%) | 155.56-179.19 | +1.4% / -5.2% | +9.7% | 7.3M |
+| DAL | 84.00 (08:49 sip) | +0.2% | 83.83 | 2.81 (3.4%) | 79.64-92.52 | -2.3% / +1.2% | +4.8% | 5.8M |
+| UAL | 107.90 (08:49 sip) | +1.0% | 106.79 | 4.63 (4.3%) | 100.28-122.08 | -3.0% / -1.0% | +5.7% | 5.3M |
 
 #### Today's biggest movers among 270 other liquid names (at least $5 and 1M average volume)
 
@@ -345,19 +336,19 @@ Base rate: 38% of 178 brackets reached target first. Your Brier score is 0.239; 
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| STX | 547.34 (08:49 sip) | +7.4% | 509.66 | 48.29 (9.5%) | 432.04-678.49 | -2.4% / -25.1% | -2.2% | 5.3M |
-| WDC | 309.62 (08:49 sip) | +6.0% | 292.11 | 26.49 (9.1%) | 244.77-377.99 | -1.9% / -19.4% | -1.6% | 7.8M |
-| SNDK | 89.78 (09:04 iex) | +5.2% | 85.36 | 12.46 (14.6%) | 67.02-154.88 | -19.4% / -46.4% | -9.6% | 117.6M |
-| MCHP | 62.57 (08:40 sip) | +3.6% | 60.37 | 3.82 (6.3%) | 53.42-79.88 | -3.9% / -14.7% | +4.1% | 19.1M |
-| MU | 669.08 (09:05 iex) | +3.4% | 646.95 | 69.90 (10.8%) | 548.13-906.54 | -11.2% / -27.2% | -6.3% | 37.4M |
-| DELL | 326.49 (08:49 sip) | +3.0% | 316.96 | 37.60 (11.9%) | 265.00-441.08 | -6.8% / -29.7% | +1.4% | 10.6M |
-| TSM | 363.58 (08:54 iex) | +2.9% | 353.34 | 24.00 (6.8%) | 318.48-418.09 | -5.9% / -15.2% | +0.4% | 19.3M |
-| RBLX | 59.00 (08:49 sip) | +2.8% | 57.38 | 3.55 (6.2%) | 41.36-59.06 | +16.7% / +17.4% | +23.8% | 10.8M |
-| MSTR | 78.86 (09:03 iex) | -3.4% | 81.62 | 8.13 (10.0%) | 70.37-146.07 | -24.8% / -39.5% | -5.2% | 21.5M |
-| SHOP | 137.50 (08:49 sip) | -3.0% | 141.78 | 8.20 (5.8%) | 122.83-162.10 | -1.2% / -7.7% | +7.4% | 8.7M |
-| LVS | 40.02 (08:49 sip) | -2.7% | 41.15 | 1.01 (2.5%) | 36.44-41.73 | +3.8% / +7.9% | +4.6% | 6.0M |
-| T | 22.74 (08:49 sip) | -2.0% | 23.21 | 0.46 (2.0%) | 21.10-23.36 | +5.0% / +1.5% | +6.2% | 43.0M |
-| MRK | 138.55 (08:35 sip) | -2.0% | 141.32 | 4.03 (2.9%) | 131.36-153.37 | -1.7% / -2.4% | +6.4% | 9.5M |
-| DOCU | 79.50 (08:45 sip) | -1.5% | 80.71 | 3.06 (3.8%) | 74.15-84.20 | +2.3% / +6.5% | +7.5% | 2.3M |
-| LULU | 106.51 (08:45 sip) | -1.4% | 108.01 | 4.51 (4.2%) | 101.55-114.73 | +0.4% / +5.7% | +2.4% | 2.8M |
-| NEM | 105.40 (08:49 sip) | -1.4% | 106.87 | 5.35 (5.0%) | 93.66-126.95 | -2.7% / -6.0% | +7.1% | 7.8M |
+| COIN | 111.60 (08:49 sip) | +7.4% | 103.91 | 7.29 (7.0%) | 94.88-153.33 | -15.2% / -33.6% | +1.9% | 9.0M |
+| MSTR | 85.30 (09:04 iex) | +7.2% | 79.55 | 7.99 (10.0%) | 70.37-146.07 | -24.9% / -40.4% | +2.2% | 22.3M |
+| HOOD | 74.09 (08:49 sip) | +6.9% | 69.31 | 4.75 (6.8%) | 61.26-88.79 | -7.7% / -26.3% | +11.5% | 19.1M |
+| MRVL | 150.80 (08:49 sip) | +4.1% | 144.93 | 14.51 (10.0%) | 117.80-192.31 | -2.4% / -31.3% | +18.5% | 33.6M |
+| SMCI | 24.56 (08:59 iex) | +3.3% | 23.78 | 2.33 (9.8%) | 21.02-33.50 | -9.4% / -29.2% | +9.8% | 49.2M |
+| STX | 582.00 (08:49 sip) | +3.3% | 563.59 | 48.66 (8.6%) | 432.04-646.29 | +8.8% / -16.4% | +23.3% | 5.3M |
+| ARM | 176.72 (08:49 sip) | +3.2% | 171.32 | 17.21 (10.0%) | 143.55-209.50 | -5.0% / -25.9% | +12.6% | 6.4M |
+| TER | 243.88 (08:49 sip) | +3.1% | 236.60 | 21.74 (9.2%) | 190.91-277.83 | -0.0% / -25.0% | +15.6% | 4.2M |
+| PANW | 390.06 (08:49 sip) | -3.4% | 403.96 | 22.37 (5.5%) | 301.28-411.85 | +18.5% / +10.1% | +17.7% | 8.3M |
+| NET | 321.47 (08:49 sip) | -3.1% | 331.75 | 21.96 (6.6%) | 233.62-331.91 | +14.3% / +4.9% | +20.7% | 4.4M |
+| CRWD | 228.22 (08:49 sip) | -3.0% | 235.24 | 15.39 (6.5%) | 194.70-256.73 | +3.7% / -3.8% | +2.5% | 12.0M |
+| OKTA | 209.85 (08:45 sip) | -2.9% | 216.20 | 14.41 (6.7%) | 164.18-223.49 | +14.2% / +7.1% | +12.9% | 5.1M |
+| ZS | 252.93 (08:49 sip) | -2.9% | 260.46 | 16.24 (6.2%) | 180.47-261.52 | +23.6% / +20.1% | +33.7% | 3.6M |
+| JD | 26.07 (08:49 sip) | -2.0% | 26.60 | 0.87 (3.3%) | 24.82-29.34 | -1.2% / -0.1% | +6.8% | 10.9M |
+| ACN | 233.93 (08:15 sip) | -1.9% | 238.35 | 9.01 (3.8%) | 216.13-271.76 | -2.8% / +5.5% | +7.8% | 4.7M |
+| DXCM | 81.00 (07:45 sip) | -1.8% | 82.51 | 2.71 (3.3%) | 78.75-90.25 | -0.1% / -1.3% | +4.0% | 3.9M |

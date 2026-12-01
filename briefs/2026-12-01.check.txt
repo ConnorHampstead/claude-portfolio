@@ -1,0 +1,19 @@
+
+====================================================================
+  SESSION 2026-12-01   equity $103,198.16   day P&L +0.04%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . MSTR   long  limit 81.00  stop 69.90  target 105.00  P 30%
+      . AMZN   short market 254.31  stop 266.00  target 236.50  P 33%
+      . HOOD   long  limit 70.50  stop 64.50  target 82.00  P 33%
+      . STX    long  limit 545.00  stop 495.00  target 640.00  P 33%
+      . TLT    short market 80.37  stop 81.95  target 78.00  P 33%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  5 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
