@@ -1,5 +1,7 @@
-  QQQ    short stop         -0.90R  (passed 2026-11-20)
+  NEM    short stop         -1.05R  (passed 2026-11-19)
+  DELL   long  target       +2.15R  (passed 2026-11-25)
+  AMZN   short stop         -1.01R  (passed 2026-12-01)
 
-  1 idea(s) resolved, 32 still pending.
+  3 idea(s) resolved, 33 still pending.
 
   0 trade bracket(s) replayed.

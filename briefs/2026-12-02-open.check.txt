@@ -1,0 +1,28 @@
+
+====================================================================
+  SESSION 2026-12-02   equity $103,278.78   day P&L +0.01%
+====================================================================
+
+  [OK] AMGN LONG
+      entry 482.00 (limit)  stop 468.00  target 507.00  [1.79R]
+      qty 36  notional $17,352  risk $504.00 (0.49% of equity, tier 0.5%)
+      P(target first) 39%   conviction 3
+      stated EV +0.09R   (breakeven P at 1.79R is 36%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 1 positions/resting entries, gross 12%, net +12%, risk at stake 0.49%
+      + AMGN   admitted  -> gross 29%, net +29%, risk 0.98%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . MDB    short already logged or traded today - not counted twice
+      . GTLB   short market 51.87  stop 56.00  target 45.00  P 33%
+      . PWR    long  market 686.37  stop 641.00  target 768.00  P 33%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $504.00 (0.49% of equity)
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

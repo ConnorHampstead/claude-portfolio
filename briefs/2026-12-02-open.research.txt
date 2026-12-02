@@ -1,0 +1,21 @@
+20 lookups in 21 turns, 201 s
+WebSearch: GitLab stock GTLB shares today December 2 2026
+WebSearch: Moderna stock jumps December 2 2026
+WebSearch: Quanta Services PWR stock rises December 2 2026
+WebFetch: https://robinhood.com/us/en/stocks/GTLB/
+WebSearch: GitLab shares open trading after earnings Wednesday analysts price target raised
+WebSearch: stock market today December 2 2026 Dow Nasdaq open
+WebFetch: https://www.google.com/finance/quote/GTLB:NASDAQ
+WebSearch: Amgen stock upgrade December 2 2026
+WebSearch: Moderna shares rise Wednesday news
+WebFetch: https://stockanalysis.com/stocks/gtlb/
+WebSearch: GitLab stock reverses gains pares rally
+WebSearch: MongoDB stock falls extends losses December 2 2026 analysts downgrade
+WebSearch: Wells Fargo upgrades Amgen overweight $550 price target
+WebSearch: Quanta Services news this week December 2026
+WebSearch: oil prices Brent Wednesday December 2 2026 Hormuz
+WebSearch: Amgen next earnings date Q4 2026 results February 2027
+WebFetch: https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html
+WebSearch: CME FedWatch December hike probability 50 basis points VIX today December 2
+WebSearch: Amgen December 2026 upcoming catalysts MariTide data FDA decision ASH
+WebFetch: https://stockanalysis.com/stocks/amgn/
