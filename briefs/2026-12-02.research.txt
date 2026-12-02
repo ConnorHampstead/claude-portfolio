@@ -1,0 +1,40 @@
+39 lookups in 40 turns, 423 s
+WebSearch: stock futures December 2 2026 premarket
+WebSearch: ADP employment report November 2026 private payrolls
+WebSearch: CrowdStrike earnings results December 1 2026 shares
+WebSearch: Marvell earnings December 2026 stock falls guidance
+WebSearch: stock market today December 2 2026 futures ADP Marvell CrowdStrike
+WebSearch: MongoDB stock falls after earnings December 2026
+WebFetch: https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026
+WebFetch: https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html
+WebFetch: https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/
+WebSearch: ADP private payrolls November report released December 2 jobs added
+WebSearch: Okta stock earnings guidance December 2026
+WebSearch: Warren Buffett dies Berkshire Hathaway shares
+WebSearch: CrowdStrike third quarter fiscal 2027 results ARR shares after hours
+WebSearch: CME FedWatch December hike probability 50 basis points December 2026
+WebSearch: ISM services PMI November 2026 forecast consensus December 2
+WebSearch: economic calendar week December 1-5 2026 ISM services Beige Book jobless claims payrolls
+WebSearch: Strait of Hormuz tankers hit mines oil prices December 2 2026
+WebSearch: Nvidia subpoena DOJ chip smuggling Huang hearing shares premarket December 2
+WebFetch: https://thecompanychronicle.com/story/before-the-bell-december-2-2026
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02
+WebSearch: GitLab stock soars earnings net ARR premarket December 2 2026
+WebSearch: Amgen Wells Fargo upgrade overweight $550 December 2026
+WebSearch: Credo Technology CRDO earnings guidance shares fall December 2026
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/63784020/why-is-mongodb-stock-falling-wednesday
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-gitlab-stock-surging-today-93CH-5060677
+WebFetch: https://247wallst.com/investing/2026/12/02/mongodb-added-its-fewest-atlas-customers-in-2-years-and-the-stock-is-falling/
+WebSearch: 10-year Treasury yield December 2 2026 ADP reaction
+WebSearch: Pinterest stock jumps why December 2026
+WebSearch: Take-Two stock rises December 2 2026 GTA VI sales
+WebFetch: https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records
+WebFetch: https://wisevoter.com/world/us/2026/12/01/take-two-gta-vi-launch-stock-targets
+WebSearch: Brent crude November 2026 price fell from highs Hormuz Iran talks ceasefire
+WebSearch: MongoDB Reports Third Quarter Fiscal 2027 Financial Results press release
+WebSearch: GTLB GitLab stock price premarket today average volume 52-week high
+WebFetch: https://www.tipranks.com/news/why-is-gitlab-stock-rallying-over-25-today-and-why-are-analysts-raising-price-targets
+WebSearch: Trump Iran "no longer" agreement attack on table December 2 2026 oil
+WebSearch: OPEC+ meeting December 2026 date 2027 quotas
+WebSearch: GitLab next earnings date March 2027 GTLB average daily volume shares
+WebFetch: https://www.investing.com/news/stock-market-news/gitlab-stock-time-for-profittaking-after-a-27-postearnings-rally-93CH-5061588

@@ -1,5 +1,7 @@
-  QQQ    short never filled   (passed 2026-11-23)
+  ADI    short stop         -1.43R  (passed 2026-11-24)
+  HPE    short stop         -0.87R  (passed 2026-11-24)
+  WMT    long  stop         -1.00R  (passed 2026-11-25)
 
-  1 idea(s) resolved, 28 still pending.
+  3 idea(s) resolved, 30 still pending.
 
   0 trade bracket(s) replayed.

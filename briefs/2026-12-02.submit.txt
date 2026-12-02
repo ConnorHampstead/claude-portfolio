@@ -1,0 +1,21 @@
+
+====================================================================
+  SESSION 2026-12-02   equity $103,272.15   day P&L +0.01%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . XLE    long  limit 63.10  stop 61.20  target 67.40  P 31%
+      . MDB    short limit 318.00  stop 338.00  target 282.00  P 33%
+      . TLT    short market 79.94  stop 81.25  target 77.85  P 32%
+      . GTLB   long  market 60.44  stop 53.90  target 71.00  P 36%
+      . TTWO   long  market 247.35  stop 229.00  target 280.00  P 32%
+      . SMH    short limit 467.00  stop 500.00  target 405.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  6 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+
