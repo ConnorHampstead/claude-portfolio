@@ -1,0 +1,46 @@
+45 lookups in 46 turns, 480 s
+WebSearch: stock futures December 3 2026 premarket
+WebSearch: jobless claims December 3 2026
+WebSearch: Salesforce earnings stock falls guidance December 2026
+WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey
+WebFetch: https://stockinvest.us/digest/digest-us-premarket-2026-12-03
+WebSearch: initial jobless claims week ending November 28 2026
+WebSearch: CrowdStrike earnings results December 2026 stock
+WebSearch: bank stocks fall premarket Bank of America JPMorgan December 3 2026
+WebFetch: https://longbridge.com/en/news/307624625
+WebSearch: bank stocks slide Thursday Bank of America shares down why
+WebFetch: https://longbridge.com/en/news/307617792
+WebFetch: https://www.techflowpost.com/en-US/newsletter/148053/us-premarket-index-futures-drop-1-2-nvidia-down-3-6-crypto-stocks-plunge
+WebSearch: Anthropic Claude cryptography weakness post-quantum Bitcoin plunge cybersecurity stocks
+WebSearch: Cloudflare Palo Alto Zscaler shares jump December 3 2026
+WebFetch: https://finance.yahoo.com/technology/ai/articles/anthropic-finds-cryptography-weaknesses-no-002436891.html
+WebFetch: https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html
+WebFetch: https://www.businesstoday.in/personal-finance/news/story/bitcoin-crashes-13-below-52000-can-ai-and-quantum-computing-threaten-cryptocurrency-security-571108-2026-12-03
+WebSearch: NSA CISA warning cryptography December 2 2026 tech companies stronger encryption
+WebSearch: financial stocks premarket lower JPMorgan Goldman "December 3" 2026
+WebFetch: https://analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing
+WebFetch: https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html
+WebFetch: https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html
+WebSearch: VIX volatility index December 2 2026 close
+WebSearch: Amgen stock news December 3 2026
+WebSearch: DexCom stock plunges premarket December 3
+WebSearch: Biogen shares rise premarket December 3 2026
+WebFetch: https://www.stockopedia.com/share-prices/dex-com-NSQ:DXCM/news/diabetes-device-makers-fall-after-cms-proposes-bidding-program-changes-019e69cf-f861-7a7c-9149-b67add78a378/
+WebSearch: DexCom Abbott shares fall CMS competitive bidding continuous glucose monitors
+WebSearch: Medicare CGM coverage non-insulin type 2 decision Dexcom shares
+WebSearch: Salesforce third quarter fiscal 2027 results guidance RPO analysts price target cut
+WebSearch: Salesforce shares tumble fourth-quarter outlook Benioff December 2, 2026 results
+WebSearch: "Dexcom" shares Thursday premarket drop reason
+WebFetch: https://www.chartmill.com/news/NEM/Chartmill-59466-SP-500-Premarket-Movers-Cybersecurity-and-Software-Stocks-Gain-Crypto-and-Payments-Fall
+WebFetch: https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/
+WebSearch: Salesforce price target cut analysts December 3 2026 downgrade
+WebSearch: CrowdStrike fiscal third quarter 2027 earnings date December 2026
+WebSearch: Salesforce CRM stock 52-week low premarket December 3 2026
+WebSearch: MongoDB MDB stock premarket December 3 Snowflake earnings reaction
+WebSearch: Snowflake third quarter fiscal 2027 results product revenue guidance raised December 2 2026
+WebSearch: Salesforce implied move options earnings December 2026 expected move
+WebSearch: CrowdStrike to acquire Zscaler all-stock deal December 1 2026 cybersecurity stocks Palo Alto reaction
+WebSearch: 10-year Treasury yield December 3 2026 jobless claims dollar
+WebSearch: Salesforce fourth quarter fiscal 2026 results announced February 2026 date
+WebSearch: ISM services PMI November 2026 forecast consensus December 3
+WebSearch: earnings this week December 3 2026 after the bell Dollar General before open reports
