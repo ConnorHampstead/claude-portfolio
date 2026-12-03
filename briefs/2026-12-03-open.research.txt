@@ -1,0 +1,20 @@
+19 lookups in 20 turns, 163 s
+WebSearch: ISM services PMI November 2026 actual
+WebSearch: stock market today December 3 2026 open Dow S&P Nasdaq
+WebSearch: DexCom stock plunges December 3 2026
+WebSearch: Biogen shares jump December 3 2026
+WebSearch: VIX volatility index today December 3 2026
+WebSearch: Salesforce stock analyst price target cut December 3 2026
+WebSearch: Amgen news December 3 2026
+WebSearch: FedWatch December hike 50 basis points odds ISM services jobless claims December 3
+WebSearch: ServiceNow HubSpot shares fall December 3 2026 Salesforce
+WebSearch: Moderna stock falls December 3 2026
+WebSearch: Meta shares fall December 3 2026
+WebSearch: AMD stock rises December 3 2026
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html
+WebSearch: Biogen litifilimab Phase 3 AMETHYST TOPAZ results press release
+WebSearch: Jensen Huang Senate Banking testimony Nvidia DOJ subpoena smuggling December 3
+WebFetch: https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html
+WebFetch: https://biospace.com/drug-development/biogens-lupus-bet-offers-mixed-results-but-could-still-secure-1b-market-opportunity
+WebSearch: ServiceNow stock December 3 2026 software selloff 20-day low
+WebSearch: Biogen next earnings date Q4 2026 February 2027

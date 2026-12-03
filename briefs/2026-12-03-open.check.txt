@@ -1,0 +1,17 @@
+
+====================================================================
+  SESSION 2026-12-03   equity $103,189.53   day P&L -0.08%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . BIIB   long  limit 284.00  stop 270.00  target 310.00  P 33%
+      . NOW    short stop 83.80  stop 89.50  target 74.00  P 33%
+      . MRNA   short stop 234.50  stop 253.50  target 205.00  P 32%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  3 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

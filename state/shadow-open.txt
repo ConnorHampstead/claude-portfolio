@@ -1,7 +1,5 @@
-  NEM    short stop         -1.05R  (passed 2026-11-19)
-  DELL   long  target       +2.15R  (passed 2026-11-25)
-  AMZN   short stop         -1.01R  (passed 2026-12-01)
+  WMT    long  stop         -1.04R  (passed 2026-11-27)
 
-  3 idea(s) resolved, 33 still pending.
+  1 idea(s) resolved, 35 still pending.
 
   0 trade bracket(s) replayed.
