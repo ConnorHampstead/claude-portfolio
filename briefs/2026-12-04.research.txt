@@ -1,0 +1,39 @@
+38 lookups in 39 turns, 357 s
+WebSearch: November jobs report nonfarm payrolls December 4 2026
+WebSearch: stock futures today December 4 2026 Nvidia semiconductors
+WebSearch: premarket movers December 4 2026
+WebFetch: https://www.bls.gov/news.release/archives/empsit_12042026.htm
+WebSearch: Nvidia shares fall premarket Friday December 4
+WebSearch: stock market today Friday December 4 2026 futures jobs report reaction
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html
+WebFetch: https://invezz.com/news/2026/12/04/why-nvidia-amd-intel-stocks-are-falling-premarket-today/
+WebSearch: Fed rate hike odds December 9 meeting after jobs report CME FedWatch
+WebSearch: DocuSign earnings third quarter results December 3 2026 guidance shares
+WebSearch: Trade Desk stock jumps December 4 2026
+WebFetch: https://marketspeaker.com/briefs/dollar-rises-december-fed-hike-fully-priced-dec4/
+WebSearch: DocuSign third quarter fiscal 2027 results
+WebSearch: Treasury yields futures after November payrolls drop 6,000 Fed hike
+WebFetch: https://www.tokenpost.com/news/investing/68550
+WebFetch: https://www.fxstreet.com/analysis/stocks-slump-and-the-dollar-jumps-employment-report-ahead-202612041206
+WebSearch: WSJ OpenAI annualized revenue $50 billion below target chip stocks
+WebSearch: "Trade Desk" shares premarket December 4
+WebSearch: earnings this week December 7 2026 Oracle Adobe Broadcom earnings date
+WebSearch: economic calendar Friday December 4 2026 consumer credit factory orders Fed speakers
+WebSearch: Amgen stock news December 3 2026
+WebSearch: Salesforce stock reverses closes higher December 3 2026
+WebSearch: DocuSign stock premarket analyst price target raised December 4
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-trade-desk-stock-surging-today-93CH-5067445
+WebSearch: OpenAI revenue run rate flat November internal target Wall Street Journal December 4 2026
+WebSearch: Eli Lilly stock rises premarket December 4 2026
+WebSearch: Broadcom fiscal fourth quarter 2026 earnings date December
+WebSearch: Nvidia Huang Senate hearing subpoena board December 3 2026 stock
+WebSearch: Oracle fiscal Q2 2027 earnings date December 2026 announce
+WebSearch: YouTube talks outside ad platforms Trade Desk Yahoo NBCUniversal report
+WebSearch: DocuSign next earnings date March 2027
+WebSearch: S&P 500 futures Nasdaq after jobs report December 4 2026 yields fall stocks
+WebFetch: https://stockanalysis.com/news/huang-senate-banking-hearing-geopolitics/
+WebFetch: https://blockonomi.com/docusign-docu-stock-pops-pre-market-after-q3-beat-and-record-profit-margin/
+WebFetch: https://www.investing.com/news/analyst-ratings/docusign-stock-price-target-raised-to-110-by-citizens-on-strong-f3q27-results-93CH-5067003
+WebSearch: November 2026 CPI release date December BLS schedule FOMC December 8-9
+WebSearch: Amgen AMGN downgrade OR "price target" December 2026
+WebSearch: FedWatch odds after November jobs report December 4 2026 50 basis point hike pared

@@ -1,7 +1,6 @@
-  TGT    long  expired      +1.37R  (passed 2026-11-18)
-  UNH    short stop         -1.00R  (passed 2026-11-19)
-  GTLB   long  stop         -0.70R  (passed 2026-12-02)
+  MSTR   long  stop         -0.30R  (passed 2026-12-01)
+  TTWO   long  stop         -0.85R  (passed 2026-12-02)
 
-  3 idea(s) resolved, 32 still pending.
+  2 idea(s) resolved, 36 still pending.
 
   0 trade bracket(s) replayed.
