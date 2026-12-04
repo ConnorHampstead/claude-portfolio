@@ -1,0 +1,23 @@
+22 lookups in 23 turns, 184 s
+WebSearch: stocks open Friday December 4 2026 Nasdaq Nvidia OpenAI jobs report
+WebSearch: VIX today December 4 2026
+WebSearch: Fortinet stock FTNT December 4 2026
+WebSearch: software stocks rally Workday Autodesk Salesforce OpenAI revenue stall December 4
+WebSearch: Fortinet shares jump upgrade
+WebSearch: Amgen news December 2026
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-salesforce-stock-rallying-today-93CH-5067581
+WebFetch: https://unusualwhales.com/news/why-fortinet-stock-is-up-today-ubs-conference-2026-12-03
+WebSearch: Amgen AMGN stock analyst downgrade OR upgrade December 3 2026
+WebSearch: Scotiabank upgrades Fortinet $240 target
+WebSearch: Workday stock rises December 4 2026
+WebSearch: Accenture stock up December 4 2026
+WebSearch: "December 4, 2026" stock market software semiconductors OpenAI
+WebSearch: Microsoft stock falls OpenAI revenue report WSJ
+WebSearch: Oracle fiscal second quarter 2027 earnings date announcement
+WebFetch: https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+WebFetch: https://tickeron.com/blogs/why-is-arm-holdings-arm-stock-down-9-94-today-53631/
+WebFetch: https://www.marketbeat.com/instant-alerts/analyst-fortinet-nasdaq-ftnt-stock-rating-raised-to-sector-outperform-at-scotiabank-2026-12-04/
+WebSearch: Microsoft shares new low November December 2026 why
+WebSearch: Zoetis stock rises December 4 2026
+WebSearch: Microsoft stock today OpenAI exposure December 4
+WebFetch: https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html

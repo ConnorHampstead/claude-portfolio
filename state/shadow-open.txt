@@ -1,5 +1,6 @@
-  WMT    long  stop         -1.04R  (passed 2026-11-27)
+  NVDA   long  stop         -1.07R  (passed 2026-11-23)
+  GTLB   short stop         -1.21R  (passed 2026-12-02)
 
-  1 idea(s) resolved, 35 still pending.
+  2 idea(s) resolved, 39 still pending.
 
   0 trade bracket(s) replayed.

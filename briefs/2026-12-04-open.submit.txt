@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-04   equity $103,321.96   day P&L +0.21%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . FTNT   long  stop 177.00  stop 167.50  target 196.00  P 32%
+      . MSFT   short stop 452.50  stop 470.00  target 417.50  P 32%
+      . ARM    short limit 168.00  stop 185.00  target 134.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  3 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+
