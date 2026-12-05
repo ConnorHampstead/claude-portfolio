@@ -1,0 +1,30 @@
+29 lookups in 30 turns, 336 s
+WebSearch: Broadcom stock November 6 2026 chip stocks AI selloff
+WebSearch: Brent oil November 11 2026 Hormuz mines prices jump
+WebSearch: Lowe's stock November 18 2026 earnings shares rise
+WebSearch: Home Depot stock November 2026 shares rebound after earnings CEO McPhail
+WebSearch: Broadcom shares Anthropic S-1 filing November 9 2026
+WebSearch: oil prices Wednesday November 11 2026 Brent settles
+WebSearch: Home Depot stock rises November 23 2026 OR November 24 2026
+WebSearch: gold price falls November 20 2026 dollar Fed hike
+WebSearch: Delta Air Lines stock November 2026 airline shares fall oil
+WebSearch: Amazon stock falls November 2026 week AMZN shares slide
+WebSearch: Russell 2000 small caps fall November 2026 rate hike CPI
+WebFetch: https://tradingeconomics.com/commodity/brent-crude-oil/news/600509
+WebSearch: Broadcom stock Monday November 9 2026 rises
+WebSearch: stock market November 6 2026 Friday chip stocks rebound Nvidia Broadcom close
+WebFetch: https://www.tradingkey.com/news/market-movers/262315623-market-movers-hd-20261120
+WebFetch: https://journalarta.com/en/2026/11/26/home-depot-shares-gain-over-2-to-extend-four-day-rally/
+WebFetch: https://stockanalysis.com/stocks/hd/history/
+WebFetch: https://www.trefis.com/stock/avgo/articles/624088/what-sent-broadcom-stock-higher/2026-11-10
+WebFetch: https://stockanalysis.com/stocks/amzn/history/
+WebFetch: https://stockanalysis.com/etf/qqq/history/
+WebFetch: https://stockanalysis.com/etf/iwm/history/
+WebFetch: https://stockanalysis.com/stocks/dal/history/
+WebFetch: https://stockanalysis.com/stocks/low/history/
+WebFetch: https://stockanalysis.com/stocks/avgo/history/
+WebFetch: https://stockanalysis.com/etf/smh/history/
+WebFetch: https://stockanalysis.com/etf/gld/history/
+WebSearch: small caps Russell 2000 slide Treasury yields Fed hike bets November 16 2026 OR November 17 2026
+WebFetch: https://www.roic.ai/news/russell-2000-slides-to-fresh-multi-month-lows-as-small-cap-pressure-builds-11-17-2026
+WebFetch: https://www.investingcube.com/shares/russell-2000-index-more-losses-on-fed-hike-fears/
