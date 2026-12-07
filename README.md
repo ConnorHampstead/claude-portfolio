@@ -8,7 +8,7 @@
 |---|---|---|
 | Return | +3.20% | -5.34% |
 | Max drawdown | -2.83% | -11.35% |
-| Avg. gross exposure | 32% | 100% |
+| Avg. gross exposure | 31% | 100% |
 
 *88 sessions, 53 closed trades, updated 2026-12-05.*
 

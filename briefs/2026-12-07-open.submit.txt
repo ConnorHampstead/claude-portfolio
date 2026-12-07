@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-12-07   equity $103,046.69   day P&L -0.15%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . SHOP   long  limit 150.00  stop 141.00  target 168.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

@@ -1,6 +1,10 @@
-  NVDA   long  stop         -1.07R  (passed 2026-11-23)
-  GTLB   short stop         -1.21R  (passed 2026-12-02)
+  DKS    long  stop         -0.78R  (passed 2026-11-24)
+  NVDA   short target       +1.57R  (passed 2026-11-24)
+  NVDA   long  stop         -0.93R  (passed 2026-11-25)
+  TSLA   long  stop         -1.97R  (passed 2026-11-30)
+  STX    long  stop         -1.02R  (passed 2026-11-30)
+  PWR    long  stop         -1.14R  (passed 2026-12-02)
 
-  2 idea(s) resolved, 39 still pending.
+  6 idea(s) resolved, 39 still pending.
 
   0 trade bracket(s) replayed.
