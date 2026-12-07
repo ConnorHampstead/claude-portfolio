@@ -1,0 +1,40 @@
+
+====================================================================
+  SESSION 2026-12-07   equity $103,299.11   day P&L +0.10%
+====================================================================
+
+  [OK] DOCU LONG
+      entry 87.00 (limit)  stop 81.80  target 97.40  [2.00R]
+      qty 99  notional $8,613  risk $514.80 (0.50% of equity, tier 0.5%)
+      P(target first) 37%   conviction 3
+      stated EV +0.11R   (breakeven P at 2.00R is 33%)
+      ! entry 87.0 is 3.2% from last price 89.86
+
+  [OK] RBLX LONG
+      entry 62.00 (limit)  stop 57.80  target 70.40  [2.00R]
+      qty 122  notional $7,564  risk $512.40 (0.50% of equity, tier 0.5%)
+      P(target first) 36%   conviction 3
+      stated EV +0.08R   (breakeven P at 2.00R is 33%)
+      ! entry 62.0 is 3.4% from last price 64.19
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 2 positions/resting entries, gross 29%, net +29%, risk at stake 0.98%
+      + DOCU   admitted  -> gross 37%, net +37%, risk 1.48%
+      + RBLX   admitted  -> gross 45%, net +45%, risk 1.98%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . GEV    short limit 768.00  stop 818.00  target 668.00  P 30%
+      . TSLA   short limit 386.00  stop 413.00  target 345.00  P 34%
+      . NVDA   short stop 123.50  stop 139.50  target 99.50  P 30%
+      . MU     short limit 720.00  stop 775.00  target 610.00  P 30%
+      . SMH    short limit 440.00  stop 472.00  target 376.00  P 30%
+      . LLY    long  limit 1435.00  stop 1375.00  target 1525.00  P 38%
+
+  ----------------------------------------------------------------
+  2 approved, 0 rejected.  Total new risk $1,027.20 (0.99% of equity)
+  6 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

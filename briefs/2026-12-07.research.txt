@@ -1,0 +1,46 @@
+45 lookups in 46 turns, 492 s
+WebSearch: stock market futures today December 7 2026
+WebSearch: Tesla stock falls premarket December 7
+WebSearch: Nvidia shares drop premarket Monday chip stocks
+WebSearch: stocks premarket Monday Nvidia Tesla Micron fall AI selloff December 7, 2026
+WebSearch: Tesla shares tumble news today
+WebFetch: https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html
+WebFetch: https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html
+WebSearch: Nvidia delays 10-Q material weakness internal control filing
+WebSearch: VIX close Friday December 4 2026
+WebSearch: economic calendar week of December 7 2026 FOMC CPI Treasury auction schedule
+WebFetch: https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings
+WebFetch: https://tradingeconomics.com/articles/12042026175734.htm
+WebSearch: Lilly retatrutide head-to-head Zepbound tirzepatide Phase 3 results press release December 2026
+WebSearch: Roblox Bank of America upgrade buy price target $80
+WebSearch: GE Vernova JPMorgan downgrade neutral price target $950
+WebFetch: https://www.benzinga.com/markets/tech/26/12/63905020/why-micron-stock-is-falling-monday-2
+WebSearch: Micron fiscal first quarter 2027 earnings date December 2026 announcement
+WebSearch: Roblox upgraded buy BofA December 7 2026
+WebFetch: https://www.investing.com/news/stock-market-news/roblox-stock-jumps-on-bofa-upgrade-to-buy-5070447
+WebSearch: Roblox stock rally November 2026 why shares up
+WebSearch: GE Vernova downgraded JPMorgan December 7 2026
+WebSearch: Cheniere Energy LNG stock up premarket December 7 2026
+WebSearch: DocuSign stock December 2026 earnings results guidance shares
+WebSearch: Amgen news December 7 2026
+WebSearch: DocuSign third quarter fiscal 2027 results stock jumps
+WebSearch: Oracle fiscal second quarter 2027 earnings date announcement
+WebSearch: Tesla SpaceX merger talks terminated SEC filing December 7 2026 analysts
+WebFetch: https://nai500.com/blog/2026/12/roblox-rallies-on-bofa-buy-as-ai-story-gets-louder/
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-ge-vernova-stock-sliding-today-93CH-5070464
+WebSearch: CME FedWatch December 2026 hike probability 50 basis points 25 basis points
+WebSearch: "VIX" closed Friday stocks fall jobs report OpenAI December 4 2026 market close
+WebSearch: Eli Lilly fourth quarter 2026 earnings date February 2027
+WebFetch: https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html
+WebFetch: https://schwabnetwork.com/articles/closing-bell-vix-spikes-on-ai-software-rotation-defensive-stocks-rally-openai-ipo-delayed
+WebSearch: Roblox stock plunges 18% October 30 2026 bookings guidance shares price
+WebSearch: Tesla stock SpaceX merger ends analyst reaction Wedbush price target December 7
+WebSearch: Shopify stock premarket December 7 2026 upgrade
+WebFetch: https://www.tipranks.com/news/the-fly/roblox-upgraded-to-buy-at-bofa-ahead-of-supply-side-boom-thefly-news
+WebSearch: Tesla Q4 2026 earnings date January 2027
+WebSearch: Lilly stock retatrutide TRIUMPH-5 analysts reaction shares premarket dysesthesia
+WebSearch: Amgen AMGN downgrade OR "price target" December 2026 analyst
+WebSearch: DocuSign next earnings date fourth quarter fiscal 2027 March 2027
+WebSearch: Roblox next earnings date Q4 2026 February 2027
+WebSearch: Roblox shares fall third quarter results October 29 2026 holiday bookings outlook stock price
+WebFetch: https://unusualwhales.com/news/docusign-stock-jumps-q3-results-raised-outlook-2026-12-04

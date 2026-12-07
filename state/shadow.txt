@@ -1,6 +1,4 @@
-  MSTR   long  stop         -0.30R  (passed 2026-12-01)
-  TTWO   long  stop         -0.85R  (passed 2026-12-02)
 
-  2 idea(s) resolved, 36 still pending.
+  0 idea(s) resolved, 39 still pending.
 
   0 trade bracket(s) replayed.
