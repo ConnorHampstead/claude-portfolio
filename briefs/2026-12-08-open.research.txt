@@ -1,0 +1,24 @@
+23 lookups in 24 turns, 213 s
+WebSearch: stock market today December 8 2026
+WebSearch: Charter CHTR stock jumps December 8 2026
+WebSearch: Datadog Okta Snowflake software stocks rally December 8 2026
+WebFetch: https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html
+WebSearch: stocks moving cybersecurity software Okta Fortinet Zscaler CrowdStrike Datadog surge today
+WebSearch: JOLTS October job openings December 8 2026
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
+WebSearch: DoorDash stock falls December 8
+WebSearch: Charter Communications shares rise Comcast spinoff Cox December 8 2026
+WebSearch: Datadog stock jumps today analyst upgrade December 2026
+WebSearch: Okta stock rises today December 8 2026
+WebSearch: Uber stock price today Lyft MoffettNathanson downgrade shares
+WebFetch: https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63952101/uber-technologies-stock-is-falling-tuesday-whats-going-on
+WebFetch: https://stockanalysis.com/stocks/uber/
+WebFetch: https://stockanalysis.com/stocks/lyft/
+WebSearch: Lyft next earnings date Q4 2026 February 2027
+WebSearch: Roblox RBLX stock news December 8 2026
+WebSearch: Amgen AMGN news December 8 2026
+WebFetch: https://www.tipranks.com/news/the-fly/moffettnathanson-sees-more-pressure-on-u-s-rideshare-downgrades-uber-and-lyft-thefly-news
+WebSearch: Lyft UBS robotaxi risk priced in December 8 2026
+WebSearch: CME FedWatch December 2026 hike odds 50 basis points
+WebSearch: Wayfair stock falls today December 8 2026
+WebFetch: https://unusualwhales.com/news/charter-communications-stock-jumps-after-ceo-cox-starlink-comments-2026-12-08

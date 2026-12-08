@@ -1,0 +1,28 @@
+
+====================================================================
+  SESSION 2026-12-08   equity $103,568.11   day P&L +0.32%
+====================================================================
+
+  [OK] LYFT SHORT
+      entry 15.78 (market)  stop 16.70  target 13.25  [2.73R]
+      qty 559  notional $8,818  risk $517.07 (0.50% of equity, tier 0.5%)
+      P(target first) 33%   conviction 3
+      stated EV +0.23R   (breakeven P at 2.73R is 27%)
+      ! market entry sized from the last price 15.78, not the stated 15.64
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 4 positions/resting entries, gross 45%, net +45%, risk at stake 1.97%
+      + LYFT   admitted  -> gross 53%, net +36%, risk 2.47%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . CHTR   long  limit 168.00  stop 159.80  target 184.40  P 28%
+      . UBER   short stop 62.00  stop 64.40  target 57.20  P 30%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $517.07 (0.50% of equity)
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
