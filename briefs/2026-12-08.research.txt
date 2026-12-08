@@ -1,0 +1,42 @@
+41 lookups in 42 turns, 382 s
+WebSearch: stock market today futures December 8 2026
+WebSearch: stocks making biggest moves premarket December 8, 2026
+WebSearch: AT&T stock falls premarket December 8 2026
+WebFetch: https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html
+WebSearch: Wall Street futures Tuesday Fed meeting begins hike stocks
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
+WebFetch: https://investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098
+WebSearch: AT&T shares down Tuesday guidance investor day 2027 outlook
+WebSearch: Entegris stock jumps premarket December 8
+WebSearch: Lyft Uber DoorDash shares fall premarket Tuesday December 8 2026
+WebFetch: https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/63944997/att-targets-4-million-customer-additions-in-2026
+WebSearch: DocuSign shares fall Wells Fargo conference CFO December 7 2026
+WebSearch: Johnson & Johnson 2027 guidance EPS $10.90 $11.10 December 8 2026
+WebSearch: Amgen news December 2026
+WebFetch: https://www.gurufocus.com/news/9242884/docusign-inc-wells-fargo-technology-conference-transcript
+WebSearch: DocuSign stock DOCU December 7 2026 close reversal
+WebSearch: Roblox RBLX stock news December 8 2026
+WebSearch: "Docusign at Wells Fargo" conference 2026 Grayson
+WebSearch: KKR stock rises premarket December 8 2026
+WebSearch: Meta stock rises December 8 2026 premarket
+WebFetch: https://www.investing.com/news/transcripts/docusign-at-wells-fargo-tmt-summit-iam-drives-growth-93CH-5071629
+WebSearch: Toll Brothers stock falls fourth quarter results December 2026 guidance fiscal 2027
+WebSearch: MoffettNathanson downgrade Lyft sell $13 target December 8 2026
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-lyft-stock-sliding-today-93CH-5073551
+WebSearch: Nvidia delays 10-Q filing secret agreement shareholder lawsuit December 2026
+WebSearch: Toll Brothers fourth quarter fiscal 2026 results December 7 2026 shares
+WebSearch: Wolfe Research upgrades Comcast outperform NBCUniversal spinoff December 2026
+WebSearch: KKR Apollo shares rise Tuesday private equity news December 8 2026
+WebSearch: Lyft earnings date February 2027 next quarterly report
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-comcast-stock-climbing-today-93CH-5072975
+WebSearch: Toll Brothers TOL stock premarket price December 8 2026 fiscal 2027 outlook deliveries
+WebSearch: Meta Platforms shares Tuesday December 8 2026 analyst upgrade Muse
+WebFetch: https://www.gurufocus.com/news/9244573/toll-brothers-tol-stock-falls-96-premarket-q4-miss-weak-2027-guidance
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/63947667/toll-brothers-posts-mixed-q4-results-joins-att-and-other-big-stocks-moving-lower-in-tuesdays-pre-market-session
+WebFetch: https://coincentral.com/toll-brothers-tol-stock-falls-9-after-q4-profit-miss-and-weaker-2027-outlook/
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-toll-brothers-autozone-2026-12-08
+WebFetch: https://www.benzinga.com/markets/equities/26/12/63943636/stock-market-today-dow-jones-sp-500-futures-rise-as-iran-signals-hormuz-offer-bessent-flags-zero-iran-oil-revenue-tol-bkv-lulu-in-focus
+WebFetch: https://stockanalysis.com/stocks/tol/
+WebSearch: Lyft stock 52-week low high LYFT price December 2026
+WebSearch: Comcast fourth quarter 2026 earnings date January 2027
