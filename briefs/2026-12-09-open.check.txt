@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-12-09   equity $104,266.79   day P&L +0.29%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . MU     long  limit 700.00  stop 652.00  target 796.00  P 32%
+      . MSFT   short limit 470.00  stop 486.00  target 440.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

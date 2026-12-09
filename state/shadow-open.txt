@@ -1,5 +1,5 @@
-  MSFT   short stop         -1.00R  (passed 2026-12-04)
+  COIN   short stop         -1.00R  (passed 2026-12-03)
 
-  1 idea(s) resolved, 41 still pending.
+  1 idea(s) resolved, 40 still pending.
 
   0 trade bracket(s) replayed.
