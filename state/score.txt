@@ -36,14 +36,14 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   247 ideas passed on or dropped, 205 resolved
+  SHADOW BOOK   249 ideas passed on or dropped, 208 resolved
 ====================================================================
-  Never filled    33
+  Never filled    34
   Target first    53
   Stop first      106
-  Expired         13   (neither level inside the window)
+  Expired         15   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.09R over 172 filled ideas   (trades actually taken: +0.03R)
+  Avg R if taken  -0.08R over 174 filled ideas   (trades actually taken: +0.03R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 

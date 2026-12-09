@@ -1,5 +1,6 @@
 
-  3 resting exit order(s) left alone (protecting an open position):
+  4 resting exit order(s) left alone (protecting an open position):
+    LYFT   buy   x559    bracket @13.25
     RBLX   sell  x122    bracket @70.4
     AMGN   sell  x36     bracket @507
     SPY    sell  x17     bracket @760

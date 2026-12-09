@@ -1,0 +1,38 @@
+37 lookups in 38 turns, 368 s
+WebSearch: stock market today December 9 2026 futures Fed decision
+WebSearch: stocks moving premarket December 9 2026
+WebSearch: Microsoft stock falls premarket December 9
+WebSearch: Microsoft shares drop Wednesday December 9 2026
+WebSearch: Lululemon stock falls December 9 2026
+WebSearch: Wall Street futures Wednesday Fed hike Warsh December 9
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html
+WebFetch: https://wtbx.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/
+WebFetch: https://newsletter.marketreader.com/microsoft-slumps-on-ai-safety-push-synopsys-rallies-on-beat-and-raise-marketreader-minute/
+WebSearch: Lululemon third quarter 2026 results exit footwear guidance cut same-store sales
+WebSearch: Synopsys fiscal fourth quarter 2026 results guidance stock
+WebSearch: Chewy third quarter results December 2026 stock jumps
+WebSearch: Lululemon shares footwear exit revenue forecast cut Q3 results December 8
+WebSearch: Synopsys SNPS Q4 earnings backlog $14 billion Q1 fiscal 2027 guidance December 2026
+WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262341264-synopsys-stock-14b-backlog-q1-guidance-snps-438-10-december-9-2026-tradingkey
+WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262340750-lululemon-slides-post-earnings-retailer-exits-footwear-2027-strategic-reset-tradingkey
+WebFetch: https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693
+WebSearch: Amgen news December 2026
+WebSearch: Roblox RBLX stock analyst December 9 2026
+WebSearch: Lyft stock news December 9 2026
+WebSearch: CME FedWatch 50 basis point hike probability December 9 2026 Waller
+WebFetch: https://finance.yahoo.com/economy/policy/articles/wednesday-fed-rate-hike-could-120228701.html
+WebSearch: Microsoft Brad Smith AI safety legislation shares fall China
+WebSearch: DocuSign stock December 2026 earnings results guidance
+WebSearch: Lululemon analyst price target cut December 9 2026 downgrade
+WebSearch: Synopsys price target raised December 9 2026 analysts after Q4
+WebFetch: https://stockanalysis.com/stocks/snps/
+WebFetch: https://stockanalysis.com/stocks/lulu/
+WebFetch: https://api.finexus.net/api/news/earnings/135151/html
+WebSearch: Synopsys shares after hours December 8 2026 IP segment China guidance reaction
+WebSearch: Lululemon Elliott activist takeover speculation stake 2026
+WebSearch: Chewy shares surge premarket December 9 2026 results
+WebFetch: https://qz.com/stock-futures-slip-fed-rate-hike-expected-120926
+WebSearch: Synopsys next earnings date Q1 fiscal 2027 February 2027
+WebSearch: Roblox downgrade OR Amgen downgrade December 8 2026
+WebSearch: Lululemon stock premarket December 9 Burry new CEO lengthy turnaround Reuters
+WebSearch: Comcast CMCSA stock close December 8 2026 rally reason

@@ -1,7 +1,7 @@
-  PLTR   long  never filled   (passed 2026-12-01)
-  XLU    long  stop         -1.00R  (passed 2026-12-04)
-  FTNT   long  stop         -1.00R  (passed 2026-12-04)
+  BBY    long  expired      +0.45R  (passed 2026-11-24)
+  DLTR   long  expired      -0.01R  (passed 2026-11-24)
+  MDB    short never filled   (passed 2026-12-02)
 
-  3 idea(s) resolved, 37 still pending.
+  3 idea(s) resolved, 39 still pending.
 
   0 trade bracket(s) replayed.
