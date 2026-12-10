@@ -1,0 +1,36 @@
+
+====================================================================
+  SESSION 2026-12-10   equity $103,282.00   day P&L -0.44%
+====================================================================
+
+  POSITION MANAGEMENT
+
+  [OK] SPY CLOSE x17
+      Condition 3: tenth session of ten; neither the 692 stop nor the 760 target has traded.
+
+  ----------------------------------------------------------------
+
+  [OK] TGT SHORT
+      entry 169.00 (limit)  stop 174.60  target 157.80  [2.00R]
+      qty 92  notional $15,548  risk $515.20 (0.50% of equity, tier 0.5%)
+      P(target first) 35%   conviction 3
+      stated EV +0.05R   (breakeven P at 2.00R is 33%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 6 positions/resting entries, gross 64%, net +47%, risk at stake 2.98%
+      + TGT    admitted  -> gross 79%, net +32%, risk 3.48%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . AVGO   long  limit 314.00  stop 294.00  target 354.00  P 32%
+      . ADBE   short limit 201.00  stop 210.00  target 183.00  P 30%
+      . QQQ    short limit 652.00  stop 674.00  target 612.00  P 31%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $515.20 (0.50% of equity)
+  1 position update(s) pending.
+  3 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

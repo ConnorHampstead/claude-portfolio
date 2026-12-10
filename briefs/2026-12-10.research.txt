@@ -1,0 +1,40 @@
+39 lookups in 40 turns, 344 s
+WebSearch: stock market today December 10 2026 futures CPI
+WebSearch: Fed decision December 9 2026 FOMC rate
+WebSearch: Fed raises rates Warsh December 9 stocks
+WebSearch: November CPI report released December 10 inflation
+WebFetch: https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
+WebSearch: stock futures Thursday Broadcom Adobe earnings CPI December 10
+WebFetch: https://www.tipranks.com/news/stock-futures-under-pressure-as-investors-digest-november-cpi-data
+WebFetch: https://www.benzinga.com/markets/equities/26/12/64023892/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus
+WebSearch: initial jobless claims week ended December 5 2026
+WebSearch: Adobe fiscal 2027 guidance shares fall December 2026
+WebSearch: Goldman Sachs downgrades Target to Sell
+WebFetch: https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html
+WebFetch: https://seekingalpha.com/news/4680931-adobe-falls-after-fiscal-2027-revenue-guidance-misses-by-1b
+WebFetch: https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook
+WebSearch: Adobe analyst downgrade price target cut December 10 2026
+WebSearch: Entegris stock falls December 10 2026
+WebSearch: Nscale West Virginia data center scaling back Bloomberg
+WebSearch: Broadcom fiscal Q4 2026 results guidance AI revenue shares premarket
+WebSearch: Amgen stock news December 9 2026
+WebSearch: Roblox stock downgrade December 2026
+WebSearch: Lyft stock news December 9 2026
+WebSearch: Amgen AMGN downgrade OR "price target" December 2026
+WebSearch: DocuSign DOCU stock analyst December 9 2026
+WebSearch: Synopsys SNPS downgrade December 10 2026
+WebFetch: https://www.investing.com/news/stock-market-news/goldman-sachs-cuts-target-to-sell-on-tough-comparisons-competition-5078980
+WebSearch: Target Corporation fourth quarter 2026 earnings date March 2027
+WebSearch: Adobe next earnings date March 2027 Q1 fiscal 2027
+WebSearch: Target stock premarket Goldman sell TGT shares Thursday
+WebSearch: HCA Healthcare stock rises December 10 2026
+WebSearch: Biogen stock December 2026 rally news
+WebSearch: Target third quarter 2026 earnings November stock jumps comparable sales
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10
+WebSearch: Broadcom fourth quarter fiscal 2026 results December 9 2026 revenue guidance stock
+WebSearch: VIX volatility index December 9 2026 close Fed hike
+WebFetch: https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+WebSearch: Nscale scales back data center funding Microsoft Alphabet Amazon shares premarket December 10
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html
+WebSearch: Target TGT stock price December 9 2026 close all-time high
+WebFetch: https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026

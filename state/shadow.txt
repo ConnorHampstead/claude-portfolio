@@ -1,7 +1,12 @@
-  BBY    long  expired      +0.45R  (passed 2026-11-24)
-  DLTR   long  expired      -0.01R  (passed 2026-11-24)
-  MDB    short never filled   (passed 2026-12-02)
+  DE     long  expired      +1.22R  (passed 2026-11-25)
+  AAPL   short expired      -0.20R  (passed 2026-11-25)
+  TLT    short stop         -1.15R  (passed 2026-12-02)
+  PANW   long  never filled   (passed 2026-12-03)
+  KRE    long  stop         -1.00R  (passed 2026-12-03)
+  BIIB   long  never filled   (passed 2026-12-03)
+  MRNA   short never filled   (passed 2026-12-03)
+  LULU   short stop         -1.00R  (passed 2026-12-09)
 
-  3 idea(s) resolved, 39 still pending.
+  8 idea(s) resolved, 34 still pending.
 
   0 trade bracket(s) replayed.
