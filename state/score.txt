@@ -1,73 +1,73 @@
 
-  Entry fill rate  64%  (53 filled / 83 proposed, 30 never reached)
+  Entry fill rate  65%  (55 filled / 85 proposed, 30 never reached)
 
 ====================================================================
-  PERFORMANCE   53 closed trades
+  PERFORMANCE   55 closed trades
 ====================================================================
-  Net P&L         $+2,990.55
-  Win rate        32.1%  (17W / 36L)
-  Avg win         +1.63R
-  Avg loss        -0.73R
-  Expectancy      +0.03R per trade
-  Total R         +1.50R
+  Net P&L         $+4,050.35
+  Win rate        32.7%  (18W / 37L)
+  Avg win         +1.65R
+  Avg loss        -0.71R
+  Expectancy      +0.06R per trade
+  Total R         +3.57R
   Best / worst    +2.63R / -1.74R
   Max drawdown    -6.29R
 
-  Brackets left alone  +2.77R over 53 of these trades (as managed: +1.50R)
+  Brackets left alone  +4.77R over 54 of these trades (as managed: +3.62R)
   What was done after entry - stops moved, closes by hand, stops that
-  filled early - has cost 1.27R.
+  filled early - has cost 1.15R.
 
-  3 closed trade(s) not in calibration yet: `manage` moved their levels
+  4 closed trade(s) not in calibration yet: `manage` moved their levels
   and the bracket replay has not resolved them (or neither level came
   within its window).
 
   ----------------------------------------------------------------
-  CALIBRATION   50 trades with a stated probability
+  CALIBRATION   51 trades with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   30%-35%          6        33%       33%
-  35%-40%         26        37%       38%
+  35%-40%         27        37%       41%
   40%-45%         14        41%       36%
   45%-50%          3        46%       33%
   50%-60%          1        52%      100%
 
-  Brier score     0.232   (lower is better; always saying the 38% base rate scores 0.236)
+  Brier score     0.236   (lower is better; always saying the 39% base rate scores 0.238)
 
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   254 ideas passed on or dropped, 217 resolved
+  SHADOW BOOK   255 ideas passed on or dropped, 218 resolved
 ====================================================================
   Never filled    37
   Target first    53
-  Stop first      110
+  Stop first      111
   Expired         17   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.10R over 180 filled ideas   (trades actually taken: +0.03R)
+  Avg R if taken  -0.10R over 181 filled ideas   (trades actually taken: +0.06R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   163 passed ideas with a stated probability
+  CALIBRATION   164 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           2        28%      100%
-  30%-35%         71        32%       34%
+  30%-35%         72        32%       33%
   35%-40%         75        36%       25%
   40%-45%         13        40%       62%
   45%-50%          2        45%        0%  <-- overconfident
 
-  Brier score     0.221   (lower is better; always saying the 33% base rate scores 0.219)
+  Brier score     0.220   (lower is better; always saying the 32% base rate scores 0.219)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   213 trades and passed ideas together with a stated probability
+  CALIBRATION   215 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           2        28%      100%
-  30%-35%         77        32%       34%
-  35%-40%        101        36%       29%
+  30%-35%         78        32%       33%
+  35%-40%        102        36%       29%
   40%-45%         27        41%       48%
   45%-50%          5        46%       20%  <-- overconfident
   50%-60%          1        52%      100%

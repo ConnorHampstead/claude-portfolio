@@ -1,0 +1,24 @@
+23 lookups in 24 turns, 186 s
+WebSearch: stock market today December 10 2026
+WebSearch: Caterpillar stock falls December 10 2026
+WebSearch: Broadcom shares rise AVGO December 10
+WebSearch: Caterpillar CAT shares drop downgrade today
+WebSearch: stocks open lower Thursday CPI Nscale Adobe Broadcom Dow
+WebFetch: https://invezz.com/news/2026/12/10/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat/
+WebFetch: https://uk.investing.com/news/stock-market-news/why-is-caterpillar-stock-sliding-today-93CH-5030388
+WebSearch: Target TGT stock Goldman sell rating shares today December 10 2026
+WebSearch: Amgen AMGN news December 10 2026
+WebSearch: DocuSign DOCU stock news December 2026 downgrade
+WebSearch: Lyft stock news December 10 2026
+WebSearch: Synopsys SNPS stock news analyst December 2026
+WebSearch: Blackstone BX shares fall December 10 2026 private credit
+WebSearch: stocks making biggest moves December 10 2026 Caterpillar Lululemon Snowflake Meta
+WebSearch: Lululemon earnings date December 2026 third quarter
+WebSearch: economic calendar Thursday December 10 2026 10:00 ET wholesale inventories Treasury 30-year auction
+WebSearch: Target shares Goldman Sachs sell McShane stock reaction
+WebFetch: https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html
+WebSearch: Nscale data center pause power generation stocks Caterpillar Vertiv GE Vernova fall
+WebFetch: https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf
+WebSearch: Broadcom price target raised analysts after Q4 fiscal 2026 results AI revenue $125 billion
+WebSearch: Amgen downgrade OR "price target" Amgen stock December 9 OR December 10 2026
+WebFetch: https://investing.com/news/stock-market-news/why-is-lululemon-stock-tumbling-today-93CH-5075683

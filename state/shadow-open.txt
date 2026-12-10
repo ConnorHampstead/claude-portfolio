@@ -1,5 +1,6 @@
-  COIN   short stop         -1.00R  (passed 2026-12-03)
+  MU     short stop         -1.00R  (passed 2026-12-07)
 
-  1 idea(s) resolved, 40 still pending.
+  1 idea(s) resolved, 36 still pending.
+  RBLX   bracket as submitted: target     +2.00R   (as managed: +2.12R)
 
-  0 trade bracket(s) replayed.
+  1 trade bracket(s) replayed.

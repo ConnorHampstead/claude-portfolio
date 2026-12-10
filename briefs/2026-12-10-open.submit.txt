@@ -1,0 +1,17 @@
+
+====================================================================
+  SESSION 2026-12-10   equity $103,629.71   day P&L -0.11%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . AVGO   long  already logged or traded today - not counted twice
+      . CAT    short limit 551.00  stop 576.00  target 509.00  P 32%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+
