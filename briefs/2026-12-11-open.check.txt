@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-12-11   equity $103,771.31   day P&L +0.17%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . META   long  stop 678.50  stop 648.00  target 745.00  P 31%
+      . GOOGL  short stop 261.50  stop 274.50  target 235.50  P 29%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

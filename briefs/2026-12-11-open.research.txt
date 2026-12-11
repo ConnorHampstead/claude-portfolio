@@ -1,0 +1,24 @@
+23 lookups in 24 turns, 185 s
+WebSearch: stock market today December 11 2026 open Dow S&P
+WebSearch: Meta stock rises December 11 2026
+WebSearch: Alphabet Google stock falls December 11 2026
+WebSearch: Wall Street opens Friday oil slides airlines Dell AI rate hike stocks
+WebSearch: Airbnb stock JPMorgan upgrade shares Friday
+WebFetch: https://www.cnbc.com/2026/12/11/stock-market-today-live-updates.html
+WebFetch: https://swingfolio.com/daily/us/2026-12-11/morning
+WebSearch: Meta Platforms shares news today upgrade Dec 11
+WebSearch: Alphabet shares lower Friday Gemini Google news Dec 11 2026
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-rallying-today-93CH-5082267
+WebSearch: Broadcom AVGO stock Friday December 11 2026
+WebSearch: Amgen AMGN news December 2026
+WebSearch: Lyft stock news December 11 2026
+WebSearch: Meta Platforms next earnings date Q4 2026 January 2027
+WebFetch: https://www.newsminimalist.com/articles/alphabet-shares-fall-26percent-as-us-lawsuits-and-antitrust-probes-target-googles-ai-in-schools-e693ced2
+WebSearch: Stifel initiates Meta Platforms Buy $765 price target
+WebSearch: Lululemon stock jumps third quarter results December 2026
+WebSearch: Alphabet lawsuit Gemini classrooms Texas FTC shares fall
+WebSearch: Airbnb stock rallying today JPMorgan top pick 2027 price
+WebFetch: https://www.investing.com/news/stock-market-news/these-are-jpmorgans-top-internet-picks-for-2027-5081839
+WebSearch: "Alphabet" OR "Google" stock down today December 11 analyst downgrade antitrust
+WebSearch: Synopsys SNPS stock news this week December 2026
+WebSearch: Fed Waller Cook Goolsbee speak Friday December 11 2026

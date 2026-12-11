@@ -1,6 +1,5 @@
-  closed SPY    close   -0.05R  $-25.36  (levels were moved - the bracket replay scores it)
-  closed RBLX   target  +2.12R  $+1,085.16
+  closed DOCU   stop    -0.99R  $-511.41
 
-  2 trade(s) closed out.
+  1 trade(s) closed out.
   Fill in `thesis_verdict` by hand: right/wrong thesis vs right/wrong outcome.
 
