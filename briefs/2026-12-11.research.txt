@@ -1,0 +1,39 @@
+38 lookups in 39 turns, 338 s
+WebSearch: stock futures December 11 2026 oil prices
+WebSearch: stocks making biggest moves premarket December 11 2026
+WebSearch: Costco earnings December 10 2026 shares
+WebSearch: Wall Street futures Friday oil slides airlines rally Dell
+WebSearch: Costco first quarter fiscal 2027 results comparable sales
+WebFetch: https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520
+WebFetch: https://www.investing.com/news/stock-market-news/airline-stocks-rise-as-oil-prices-slide-on-easing-middle-east-tensions-5081849
+WebSearch: economic calendar December 11 2026 PPI University of Michigan sentiment
+WebSearch: producer price index November 2026 released
+WebFetch: https://bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil
+WebFetch: https://www.financecalendar.com/events/category/economic-indicators/day/2026-12-11/
+WebSearch: Dell stock falls December 11 2026
+WebSearch: Cloudflare Jefferies upgrade buy $500 price target
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64066434/why-is-dell-technologies-stock-falling-friday
+WebSearch: Cloudflare upgraded Jefferies December 11
+WebSearch: Airbnb JPMorgan upgrade overweight December 11 2026
+WebSearch: Alphabet shares fall premarket December 11 2026
+WebSearch: stock market close December 10 2026 Nasdaq 3% VIX
+WebFetch: https://kalkine.com/news/artificial-intelligence/behind-the-alphabet-nasdaqgoogl-slide-rate-fears-ai-funding-jitters-and-a-huge-spending-bill
+WebFetch: https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html
+WebSearch: Amgen stock news December 10 2026
+WebSearch: DocuSign stock news downgrade December 2026
+WebSearch: Lyft stock news December 10 11 2026
+WebSearch: Target stock TGT news December 11 2026
+WebFetch: https://seekingalpha.com/news/4681566-airbnb-rallies-after-jpmorgan-turns-bullish-on-the-2027-setup
+WebFetch: https://www.investing.com/news/stock-market-news/these-are-jpmorgans-top-internet-picks-for-2027-5081839
+WebSearch: bank stocks fall JPMorgan Bank of America shares December 10 2026 credit
+WebSearch: Airbnb ABNB stock 52-week high next earnings date February 2027
+WebSearch: House resolution Iran war powers vote oil Eisenkot Netanyahu ousted December 2026
+WebSearch: RH third quarter results December 2026 shares fall guidance
+WebSearch: Eisenkot government Knesset approval prime minister
+WebSearch: oil prices Friday Brent WTI fall weekly decline Iran
+WebSearch: Airbnb stock premarket JPMorgan upgrade shares rise $225 target Anmuth
+WebFetch: https://www.investing.com/news/analyst-ratings/airbnb-stock-rating-upgraded-by-jpmorgan-on-ai-growth-2027-outlook-93CH-5081374
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-airbnb-stock-rallying-today-93CH-5081941
+WebSearch: Piper Sandler upgrades Airbnb overweight $215 December 11
+WebSearch: AppLovin JPMorgan upgrade overweight price target December 11 2026
+WebSearch: Cloudflare next earnings date February 2027 Q4 2026 results

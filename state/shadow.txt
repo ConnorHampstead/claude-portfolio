@@ -1,12 +1,14 @@
-  DE     long  expired      +1.22R  (passed 2026-11-25)
-  AAPL   short expired      -0.20R  (passed 2026-11-25)
-  TLT    short stop         -1.15R  (passed 2026-12-02)
-  PANW   long  never filled   (passed 2026-12-03)
-  KRE    long  stop         -1.00R  (passed 2026-12-03)
-  BIIB   long  never filled   (passed 2026-12-03)
-  MRNA   short never filled   (passed 2026-12-03)
-  LULU   short stop         -1.00R  (passed 2026-12-09)
+  QQQ    short expired      +1.22R  (passed 2026-11-27)
+  META   long  expired      +0.60R  (passed 2026-11-27)
+  NVDA   short expired      +1.28R  (passed 2026-11-27)
+  NVDA   short never filled   (passed 2026-12-04)
+  MCHP   long  stop         -1.00R  (passed 2026-11-30)
+  SMH    short never filled   (passed 2026-12-04)
+  ORCL   short never filled   (passed 2026-12-04)
+  ARM    short never filled   (passed 2026-12-04)
+  LLY    long  stop         -1.00R  (passed 2026-12-07)
 
-  8 idea(s) resolved, 34 still pending.
+  9 idea(s) resolved, 28 still pending.
+  SPY    bracket as submitted: expired    -0.62R   (as managed: -0.05R)
 
-  0 trade bracket(s) replayed.
+  1 trade bracket(s) replayed.

@@ -1,18 +1,18 @@
 
 ====================================================================
-  BOOK STATE   market OPEN
+  BOOK STATE   market closed
 ====================================================================
-  Equity          $103,623.14
-  Cash            $86,883.62
-  Day P&L         $-115.92  (-0.11%)
-  Gross exposure  $33,777.84  (32.6% of equity)
-  Net exposure    $+16,739.52  (+16.2%)
+  Equity          $103,702.17
+  Cash            $86,883.17
+  Day P&L         $+103.13  (+0.10%)
+  Gross exposure  $33,477.20  (32.3% of equity)
+  Net exposure    $+16,819.00  (+16.2%)
   Positions       3 / 8
-  Loss-limit room 2.89% before the 3.0% kill switch
+  Loss-limit room 3.10% before the 3.0% kill switch
 
   SYM    SIDE      QTY        AVG       LAST       P&L $    P&L %
   ---------------------------------------------------------------
-  AMGN   long       36     482.00     472.75     -333.09   -1.92%
-  LYFT   short     559      15.76      15.24     +290.12   +3.29%
-  DOCU   long       99      86.94      83.23     -367.29   -4.27%
+  AMGN   long       36     482.00     471.67     -371.88   -2.14%
+  LYFT   short     559      15.76      14.90     +480.18   +5.45%
+  DOCU   long       99      86.94      82.50     -439.08   -5.10%
 

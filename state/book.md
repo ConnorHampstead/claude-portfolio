@@ -1,14 +1,14 @@
 ## Current book state
 *Auto-generated. These are live figures - use them, do not estimate.*
 
-- Time now: **09:05 ET** (14:05 UTC, 15:05 Stockholm), Thursday 2026-12-10. The cash session opens at 09:30 ET (15:30 Stockholm), in 25 min, and closes at 16:00 ET (22:00 Stockholm). Anything scheduled before 09:05 ET today has already been released: look up the actual figure and the market's reaction, not the consensus.
-- Equity: **$103,286.06**
-- Cash: $65,986.47
-- Session P&L so far: -0.44% (new entries are blocked at -3.0%)
-- Gross exposure: $65,842 (64% of equity, cap 150%)
-- Net exposure: $+48,402 (+47%, cap +/-100%)
-- Risk at stake (entry to stop): $3,081 (2.98% of equity, cap 4.0%) — 1.02% left for new plays
-- Slots: 5 open + 1 resting entries of 8 — you may add at most 2 more
+- Time now: **09:05 ET** (14:05 UTC, 15:05 Stockholm), Friday 2026-12-11. The cash session opens at 09:30 ET (15:30 Stockholm), in 25 min, and closes at 16:00 ET (22:00 Stockholm). Anything scheduled before 09:05 ET today has already been released: look up the actual figure and the market's reaction, not the consensus.
+- Equity: **$103,696.05**
+- Cash: $86,883.17
+- Session P&L so far: +0.09% (new entries are blocked at -3.0%)
+- Gross exposure: $60,121 (58% of equity, cap 150%)
+- Net exposure: $+12,367 (+12%, cap +/-100%)
+- Risk at stake (entry to stop): $2,574 (2.48% of equity, cap 4.0%) — 1.52% left for new plays
+- Slots: 3 open + 2 resting entries of 8 — you may add at most 3 more
 - *Gross, net, risk and slots count resting entries as if filled.*
 - A new long can be up to 50% of equity in notional: at 1% risk its stop must be at least 2.0% from entry (half that at 0.5%).
 - A new short can be up to 50% of equity in notional: at 1% risk its stop must be at least 2.0% from entry (half that at 0.5%).
@@ -19,19 +19,15 @@
 
 | Symbol | Side | Qty | Avg entry | Last | Unreal. P&L | Share of equity | Stop | Target |
 |---|---|---|---|---|---|---|---|---|
-| AMGN | long | 36 | 482.00 | 476.30 | -205 (-1.2%) | +17% | 468.00 | 507.00 |
-| DOCU | long | 99 | 86.94 | 83.06 | -384 (-4.5%) | +8% | 81.80 | 97.40 |
-| LYFT | short | 559 | 15.76 | 15.60 | +89 (+1.0%) | -8% | 16.70 | 13.25 |
-| RBLX | long | 122 | 62.00 | 69.20 | +878 (+11.6%) | +8% | 57.80 | 70.40 |
-| SPY | long | 17 | 721.96 | 718.11 | -65 (-0.5%) | +12% | 692.00 | 760.00 |
+| AMGN | long | 36 | 482.00 | 471.50 | -378 (-2.2%) | +16% | 468.00 | 507.00 |
+| DOCU | long | 99 | 86.94 | 82.50 | -439 (-5.1%) | +8% | 81.80 | 97.40 |
+| LYFT | short | 559 | 15.76 | 14.90 | +480 (+5.5%) | -8% | 16.70 | 13.25 |
 
 *What you wrote when you opened each one. The invalidation is the test for closing it early.*
 
-- **AMGN**, opened 2026-12-02 (session 7 of at most 10), submitted with stop 468 and target 507, P 39%. Thesis: Contrarian upgrade (13 of 37 analysts at buy; Wells models 8% revenue CAGR vs Street 4.5%) drove a breakout above the 481.21 20-day high to a 52-week high that held through the open, with healthcare leading today's rotation. Buy a small pullback toward the breakout level and let the bracket run. Invalidation: Amgen announces a failed Phase 3 or an FDA setback (dazodalibep OASIZ, Uplizna gMG, MariTide); a broker downgrade of AMGN dated after Dec 2; or Wells Fargo withdraws or reverses the upgrade.
-- **DOCU**, opened 2026-12-09 (session 2 of at most 10), submitted with stop 81.8 and target 97.4, P 37%. Thesis: Post-earnings drift after a beat-and-raise gap to a 52-week high, in a tape rotating out of AI hardware into application software. Buy a pullback toward Friday's 86.21 low instead of the extension. Invalidation: DocuSign cuts or withdraws the FY27 guidance raised Dec 3; a broker downgrade of DOCU dated after Dec 4; or a CEO/CFO departure announcement.
-- **LYFT**, opened 2026-12-08 (session 3 of at most 10), submitted with stop 16.7 and target 13.25, P 33%. Thesis: A rare Sell rating from a top transport analyst, confirmed across the sector at the open, with LYFT pinned at its session low below the 20-day low. Downgrade drift plus weak small-cap breadth into a Fed hike favours continuation toward the $13 PT. Invalidation: Lyft announces a takeover approach/strategic deal, a new or expanded AV partnership, or raised Q4/FY27 guidance after Dec 8; another broker upgrades LYFT after Dec 8; or MoffettNathanson reverses the call.
-- **RBLX**, opened 2026-12-07 (session 4 of at most 10), submitted with stop 57.8 and target 70.4, P 36%. Thesis: Big-bank upgrade with a 67% PT raise on a stock up ~35% in a month while the Nasdaq fell, breaking above its 59.91 20-day high and well above the $52.46 pre-Q3 close. Buy a fade toward the breakout rather than the gap. Invalidation: A broker downgrade of RBLX dated after Dec 7; BofA withdraws the call; or Roblox announces a negative bookings/DAU update or a new federal/state enforcement action after Dec 7.
-- **SPY**, opened 2026-11-27 (session 10 of at most 10), submitted with stop 692 and target 760, P 46%. Thesis: A 3% intraday reversal with positive breadth plus a global follow-through gap makes ~695.5 (inferred SPY equivalent of SPX 6,970) a candidate capitulation low. Bear-market rallies from such lows usually reach the 50-day average (~757.6) before being tested. Buying a partial gap fill rather than the open. Invalidation: A daily VIX close above 32, or CME FedWatch showing above 50% probability of a 50bp December hike.
+- **AMGN**, opened 2026-12-02 (session 8 of at most 10), submitted with stop 468 and target 507, P 39%. Thesis: Contrarian upgrade (13 of 37 analysts at buy; Wells models 8% revenue CAGR vs Street 4.5%) drove a breakout above the 481.21 20-day high to a 52-week high that held through the open, with healthcare leading today's rotation. Buy a small pullback toward the breakout level and let the bracket run. Invalidation: Amgen announces a failed Phase 3 or an FDA setback (dazodalibep OASIZ, Uplizna gMG, MariTide); a broker downgrade of AMGN dated after Dec 2; or Wells Fargo withdraws or reverses the upgrade.
+- **DOCU**, opened 2026-12-09 (session 3 of at most 10), submitted with stop 81.8 and target 97.4, P 37%. Thesis: Post-earnings drift after a beat-and-raise gap to a 52-week high, in a tape rotating out of AI hardware into application software. Buy a pullback toward Friday's 86.21 low instead of the extension. Invalidation: DocuSign cuts or withdraws the FY27 guidance raised Dec 3; a broker downgrade of DOCU dated after Dec 4; or a CEO/CFO departure announcement.
+- **LYFT**, opened 2026-12-08 (session 4 of at most 10), submitted with stop 16.7 and target 13.25, P 33%. Thesis: A rare Sell rating from a top transport analyst, confirmed across the sector at the open, with LYFT pinned at its session low below the 20-day low. Downgrade drift plus weak small-cap breadth into a Fed hike favours continuation toward the $13 PT. Invalidation: Lyft announces a takeover approach/strategic deal, a new or expanded AV partnership, or raised Q4/FY27 guidance after Dec 8; another broker upgrades LYFT after Dec 8; or MoffettNathanson reverses the call.
 
 ### Resting entries (unfilled, carried from earlier sessions)
 
@@ -39,42 +35,43 @@
 
 | Symbol | Side | Qty | Entry | Type | Stop | Target | Submitted |
 |---|---|---|---|---|---|---|---|
+| TGT | short | 92 | 169.00 | limit | 174.60 | 157.80 | 2026-12-10 |
 | SNPS | long | 26 | 427.00 | limit | 407.00 | 470.00 | 2026-12-09 |
 
 ### Your record
 
-53 closed trades: 17W / 36L, total +1.50R, net $+2,991 realized.
+55 closed trades: 18W / 37L, total +3.57R, net $+4,050 realized.
 
 *Every idea is scored on the bracket as you submitted it: which of the initial target and the initial stop came first, within 10 sessions. R is profit over the risk budgeted.*
 
 | | Ideas | Target first | Stop first | Average R |
 |---|---|---|---|---|
-| Trades taken, as managed | 53 | 19 | 31 | +0.03R |
-| The same trades, bracket left alone | 53 | | | +0.05R |
-| Ideas you passed on, or the caps dropped | 180 | 53 | 110 | -0.10R |
+| Trades taken, as managed | 55 | 20 | 31 | +0.06R |
+| The same trades, bracket left alone | 55 | | | +0.08R |
+| Ideas you passed on, or the caps dropped | 186 | 53 | 113 | -0.09R |
 
 What you said against what happened, trades and passes together:
 
 | You said | Ideas | Reached target first |
 |---|---|---|
 | 0%-30% | 2 | 100% |
-| 30%-35% | 77 | 34% |
-| 35%-40% | 101 | 29% |
+| 30%-35% | 79 | 33% |
+| 35%-40% | 103 | 29% |
 | 40%-45% | 27 | 48% |
 | 45%-50% | 5 | 20% |
 | 50%-60% | 1 | 100% |
 
-Base rate: 34% of 213 brackets reached target first. Your Brier score is 0.224; saying 34% every time scores 0.224.
+Base rate: 34% of 217 brackets reached target first. Your Brier score is 0.223; saying 34% every time scores 0.223.
 
 ### Last 5 closed trades
 
 | Symbol | Direction | Exit | R | P&L | You said |
 |---|---|---|---|---|---|
+| RBLX | long | target | +2.12R | $+1,085 | 36% |
+| SPY | long | close | -0.05R | $-25 | 46% |
 | HD | short | stop | -1.01R | $-516 | 36% |
 | GLD | short | target | +2.15R | $+1,097 | 36% |
 | LOW | short | stop | -0.67R | $-343 | 37% |
-| IWM | short | target | +1.67R | $+853 | 36% |
-| AMZN | long | stop | -1.20R | $-303 | 36% |
 
 ### Market data
 
@@ -84,70 +81,69 @@ Base rate: 34% of 213 brackets reached target first. Your Brier score is 0.224; 
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| AMGN | 475.19 (08:45 sip) | -1.4% | 481.92 | 12.51 (2.6%) | 432.75-488.53 | +3.5% / +7.8% | -0.1% | 2.7M |
-| DOCU | 83.06 (08:30 sip) | -1.5% | 84.32 | 4.88 (5.8%) | 74.15-93.34 | +5.1% / +7.9% | +4.0% | 3.1M |
-| LYFT | 15.60 (07:20 sip) | -1.0% | 15.76 | 0.86 (5.5%) | 14.96-18.25 | -6.3% / -5.4% | -9.5% | 11.0M |
-| RBLX | 69.35 (08:45 sip) | -1.0% | 70.04 | 3.84 (5.5%) | 43.43-70.12 | +27.9% / +36.8% | +20.8% | 10.3M |
-| SPY | 717.95 (08:58 iex) | -0.9% | 724.75 | 14.94 (2.1%) | 686.75-763.04 | -0.8% / -3.5% | -1.9% | 57.6M |
-| SNPS | 452.80 (08:45 sip) | -1.0% | 457.33 | 22.43 (4.9%) | 388.69-470.21 | +6.5% / +0.8% | +7.0% | 1.9M |
+| AMGN | 471.50 (08:40 sip) | -0.0% | 471.67 | 12.74 (2.7%) | 432.75-488.53 | +1.3% / +5.3% | -1.2% | 2.7M |
+| DOCU | 82.50 (07:55 sip) | -0.9% | 83.27 | 4.74 (5.7%) | 74.15-93.34 | +3.6% / +6.1% | +8.5% | 3.2M |
+| LYFT | 14.90 (08:49 sip) | -2.1% | 15.22 | 0.86 (5.6%) | 14.96-18.25 | -8.9% / -8.7% | -10.6% | 11.1M |
+| TGT | 165.00 (08:05 sip) | +0.0% | 164.99 | 5.30 (3.2%) | 156.14-180.86 | -2.7% / +2.9% | -6.2% | 4.7M |
+| SNPS | 447.76 (07:15 sip) | +1.2% | 442.37 | 22.26 (5.0%) | 388.69-469.07 | +3.3% / -2.5% | +3.9% | 1.9M |
 
 #### Indices, rates, commodities and sectors
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| SPY | 717.95 (08:58 iex) | -0.9% | 724.75 | 14.94 (2.1%) | 686.75-763.04 | -0.8% / -3.5% | -1.9% | 57.6M |
-| QQQ | 645.17 (08:49 sip) | -1.3% | 653.69 | 20.49 (3.1%) | 606.23-695.57 | -0.4% / -5.7% | -1.9% | 54.4M |
-| IWM | 269.69 (09:05 iex) | -1.0% | 272.44 | 5.37 (2.0%) | 256.32-283.72 | +0.2% / -1.1% | -1.6% | 25.0M |
-| DIA | 501.25 (08:49 sip) | -1.3% | 507.60 | 8.48 (1.7%) | 479.40-526.46 | +0.2% / -1.1% | -1.0% | 3.1M |
-| TLT | 81.31 (08:56 iex) | +0.3% | 81.07 | 0.82 (1.0%) | 78.80-82.48 | +0.9% / +1.7% | +1.6% | 37.6M |
-| GLD | 345.72 (08:49 sip) | -2.0% | 352.71 | 8.43 (2.4%) | 313.96-369.38 | +3.3% / -2.5% | +5.2% | 11.3M |
-| USO | 137.69 (08:49 sip) | +0.3% | 137.22 | 4.21 (3.1%) | 132.28-147.02 | -1.6% / -7.6% | -5.7% | 3.1M |
-| SMH | 428.16 (09:01 iex) | -1.7% | 435.76 | 28.79 (6.6%) | 393.88-516.65 | -3.6% / -15.2% | -4.3% | 11.5M |
-| XLK | 158.64 (08:49 sip) | -1.4% | 160.87 | 6.58 (4.1%) | 148.09-176.49 | -1.1% / -9.2% | -2.0% | 15.2M |
-| XLF | 55.76 (08:49 sip) | -0.8% | 56.20 | 0.98 (1.7%) | 54.42-59.08 | -1.0% / +0.1% | -1.8% | 39.0M |
-| XLE | 62.62 (08:49 sip) | -0.3% | 62.82 | 1.13 (1.8%) | 59.55-64.97 | +0.7% / -2.5% | -1.3% | 28.0M |
-| XLV | 182.46 (08:49 sip) | -0.7% | 183.81 | 3.29 (1.8%) | 176.71-191.33 | -0.0% / +2.2% | -0.0% | 12.0M |
-| XLI | 166.97 (08:45 sip) | -1.0% | 168.58 | 3.67 (2.2%) | 155.70-173.03 | +1.3% / +0.7% | -1.3% | 8.7M |
-| XLY | 116.04 (08:49 sip) | -0.6% | 116.71 | 2.68 (2.3%) | 112.03-122.22 | -1.6% / +0.5% | -3.8% | 8.3M |
-| XLP | 90.96 (08:49 sip) | -0.5% | 91.39 | 1.44 (1.6%) | 89.28-93.75 | -0.2% / +3.2% | -0.3% | 19.3M |
-| XLU | 43.60 (08:40 sip) | -0.3% | 43.72 | 0.59 (1.4%) | 42.63-44.91 | -0.1% / +2.3% | -1.8% | 21.6M |
-| XLB | 51.70 (08:25 sip) | -0.2% | 51.78 | 1.06 (2.1%) | 48.21-53.20 | +0.9% / +1.3% | +0.4% | 11.6M |
-| XLRE | 44.09 (08:40 sip) | -0.2% | 44.20 | 0.63 (1.4%) | 42.40-44.78 | +0.9% / +2.9% | +0.9% | 7.1M |
-| XLC | 110.87 (08:45 sip) | -0.4% | 111.34 | 2.83 (2.5%) | 99.75-112.22 | +3.7% / +3.5% | +0.7% | 6.4M |
-| KRE | 64.68 (08:49 sip) | -0.7% | 65.15 | 1.50 (2.3%) | 64.26-73.11 | -6.0% / -7.5% | -4.8% | 19.9M |
-| XHB | 103.64 (08:25 sip) | -0.1% | 103.70 | 2.51 (2.4%) | 96.34-104.66 | +2.1% / +4.1% | +1.4% | 1.9M |
+| SPY | 703.34 (08:49 sip) | -0.0% | 703.50 | 14.84 (2.1%) | 686.75-763.04 | -3.4% / -6.2% | -4.8% | 59.1M |
+| QQQ | 633.42 (08:49 sip) | +0.1% | 632.60 | 20.03 (3.2%) | 606.23-694.56 | -3.2% / -8.4% | -5.9% | 55.1M |
+| IWM | 264.06 (08:49 sip) | -0.0% | 264.13 | 5.41 (2.0%) | 256.32-282.20 | -2.6% / -4.1% | -4.5% | 25.8M |
+| DIA | 491.19 (08:49 sip) | -0.1% | 491.58 | 8.66 (1.8%) | 479.40-526.46 | -2.7% / -4.2% | -3.9% | 3.2M |
+| TLT | 81.59 (08:49 sip) | +0.0% | 81.55 | 0.83 (1.0%) | 78.80-82.48 | +1.4% / +2.1% | +2.1% | 38.7M |
+| GLD | 340.93 (08:49 sip) | +0.8% | 338.14 | 9.04 (2.7%) | 313.96-357.76 | -0.6% / -6.3% | -1.4% | 11.6M |
+| USO | 130.04 (08:49 sip) | -4.6% | 136.33 | 4.14 (3.0%) | 132.28-147.02 | -2.0% / -8.1% | -2.7% | 3.0M |
+| SMH | 415.94 (08:49 sip) | +0.6% | 413.49 | 28.31 (6.8%) | 393.88-509.80 | -7.5% / -19.0% | -11.9% | 11.2M |
+| XLK | 154.31 (08:49 sip) | +0.1% | 154.20 | 6.53 (4.2%) | 148.09-175.46 | -4.6% / -12.5% | -7.7% | 15.3M |
+| XLF | 54.66 (08:45 sip) | -0.0% | 54.67 | 1.00 (1.8%) | 54.42-59.08 | -3.4% / -2.7% | -3.4% | 40.3M |
+| XLE | 59.93 (08:49 sip) | -3.0% | 61.79 | 1.14 (1.8%) | 59.55-64.97 | -0.8% / -4.1% | -1.7% | 28.3M |
+| XLV | 180.00 (08:40 sip) | +0.2% | 179.64 | 3.30 (1.8%) | 176.71-191.33 | -2.0% / -0.3% | -1.6% | 12.1M |
+| XLI | 163.06 (08:45 sip) | +0.4% | 162.46 | 3.75 (2.3%) | 155.70-173.03 | -2.1% / -2.9% | -5.7% | 9.1M |
+| XLY | 115.05 (08:05 sip) | +0.6% | 114.36 | 2.58 (2.3%) | 112.03-122.22 | -3.3% / -1.6% | -5.3% | 8.4M |
+| XLP | 90.10 (08:49 sip) | +0.2% | 89.91 | 1.43 (1.6%) | 89.28-93.75 | -1.7% / +1.3% | -2.0% | 19.6M |
+| XLU | 43.17 (08:49 sip) | +0.7% | 42.88 | 0.59 (1.4%) | 42.63-44.91 | -1.9% / +0.1% | -4.0% | 22.0M |
+| XLB | 49.90 (08:30 sip) | +0.3% | 49.75 | 1.13 (2.3%) | 48.21-53.20 | -2.7% / -2.7% | -4.7% | 12.3M |
+| XLRE | 43.42 (08:49 sip) | +0.1% | 43.37 | 0.64 (1.5%) | 42.40-44.78 | -0.9% / +0.9% | -1.2% | 7.3M |
+| XLC | 109.87 (08:45 sip) | +0.3% | 109.53 | 2.72 (2.5%) | 99.75-112.22 | +2.0% / +1.9% | +0.8% | 6.5M |
+| KRE | 63.17 (08:49 sip) | -0.9% | 63.75 | 1.45 (2.3%) | 63.66-73.11 | -7.4% / -9.3% | -4.9% | 20.6M |
+| XHB | no trade today | - | 99.78 | 2.58 (2.6%) | 96.34-104.66 | -1.6% / +0.1% | -3.2% | 1.9M |
 
 #### Large caps
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| AAPL | 348.58 (09:04 iex) | -1.0% | 352.27 | 7.54 (2.1%) | 340.56-360.83 | +0.1% / +2.0% | +0.4% | 41.5M |
-| MSFT | 452.85 (08:51 iex) | -1.1% | 457.89 | 17.13 (3.7%) | 446.13-533.73 | -6.5% / -10.8% | -3.9% | 27.4M |
-| NVDA | 132.21 (09:05 iex) | -0.5% | 132.82 | 12.76 (9.6%) | 124.30-177.26 | -11.4% / -29.6% | -12.5% | 370.2M |
-| AMZN | 254.04 (08:53 iex) | -1.4% | 257.55 | 9.71 (3.8%) | 235.96-274.87 | -0.2% / +0.5% | -1.9% | 42.9M |
-| GOOGL | 279.95 (08:57 iex) | -0.9% | 282.54 | 11.81 (4.2%) | 262.53-304.73 | -0.8% / -8.2% | -3.0% | 36.7M |
-| META | 654.69 (08:49 sip) | +0.5% | 651.17 | 27.39 (4.2%) | 558.68-669.30 | +4.3% / -0.9% | +0.8% | 14.7M |
-| TSLA | 350.60 (08:49 sip) | +0.5% | 349.02 | 22.86 (6.5%) | 344.33-430.50 | -10.2% / -8.7% | -17.8% | 35.1M |
-| AVGO | 322.49 (09:04 iex) | +1.9% | 316.37 | 18.99 (6.0%) | 278.00-369.82 | -3.7% / -5.6% | -7.0% | 30.4M |
-| AMD | 426.08 (08:49 sip) | -2.7% | 437.85 | 40.51 (9.3%) | 370.40-594.00 | -6.8% / -15.7% | -4.3% | 39.3M |
-| ORCL | 98.26 (08:52 iex) | -1.1% | 99.35 | 7.07 (7.1%) | 92.27-130.77 | -9.6% / -19.2% | -7.3% | 30.4M |
-| NFLX | 59.33 (08:55 iex) | -1.0% | 59.94 | 1.94 (3.2%) | 56.56-64.56 | -0.2% / -6.5% | -0.4% | 36.8M |
-| CRM | 171.97 (08:49 sip) | -1.6% | 174.77 | 9.15 (5.2%) | 167.88-220.00 | -9.8% / -19.5% | -9.1% | 8.7M |
-| JPM | 309.09 (08:49 sip) | -1.2% | 312.69 | 7.56 (2.4%) | 305.38-347.20 | -3.5% / -5.5% | -3.8% | 6.9M |
-| GS | 806.00 (08:49 sip) | -1.3% | 816.21 | 29.04 (3.6%) | 768.19-926.99 | -3.0% / -6.2% | -3.6% | 2.5M |
-| BAC | 46.06 (08:49 sip) | -0.8% | 46.44 | 1.11 (2.4%) | 45.95-50.71 | -3.7% / -7.4% | -3.6% | 36.9M |
-| XOM | 163.00 (08:49 sip) | -0.2% | 163.31 | 2.91 (1.8%) | 156.67-170.63 | +0.5% / -2.9% | +0.2% | 13.6M |
-| CVX | 211.65 (08:40 sip) | -0.3% | 212.37 | 3.74 (1.8%) | 205.34-218.22 | +0.3% / -1.2% | -1.5% | 7.8M |
-| LLY | 1,402.04 (08:49 sip) | -0.4% | 1,407.69 | 37.40 (2.7%) | 1,341.46-1,475.25 | +0.4% / +6.4% | -0.2% | 2.9M |
-| UNH | 355.93 (08:49 sip) | -1.0% | 359.68 | 12.32 (3.4%) | 317.09-412.53 | -0.7% / -5.6% | +0.8% | 7.8M |
-| JNJ | 265.00 (08:40 sip) | -0.6% | 266.58 | 5.92 (2.2%) | 262.61-288.81 | -2.1% / +0.0% | -0.4% | 8.1M |
-| WMT | 124.97 (08:49 sip) | -1.0% | 126.22 | 2.87 (2.3%) | 123.27-133.19 | -1.4% / +3.9% | -0.3% | 23.6M |
-| COST | 1,072.56 (08:49 sip) | -0.8% | 1,081.25 | 18.08 (1.7%) | 1,042.07-1,118.45 | +0.0% / +7.2% | -0.8% | 2.5M |
-| HD | 348.60 (08:40 sip) | -0.6% | 350.62 | 8.12 (2.3%) | 328.15-363.36 | +0.7% / +7.4% | -1.0% | 4.9M |
-| CAT | 560.00 (08:49 sip) | -2.6% | 574.87 | 24.14 (4.2%) | 508.11-613.57 | +1.0% / -12.5% | -1.9% | 3.3M |
-| BA | 161.06 (08:49 sip) | -0.8% | 162.40 | 5.38 (3.3%) | 155.56-177.80 | -2.6% / -8.1% | -6.1% | 6.5M |
-| DAL | 81.03 (08:49 sip) | -1.4% | 82.14 | 2.90 (3.5%) | 78.04-92.10 | -2.2% / -0.6% | -0.7% | 5.0M |
-| UAL | 105.00 (08:49 sip) | -1.2% | 106.32 | 4.56 (4.3%) | 98.68-119.79 | -0.9% / -0.5% | -0.6% | 4.5M |
+| AAPL | 341.20 (09:00 iex) | -0.1% | 341.43 | 7.73 (2.3%) | 340.56-360.83 | -2.8% / -1.2% | -1.6% | 41.7M |
+| MSFT | 438.50 (09:04 iex) | -0.7% | 441.60 | 16.73 (3.8%) | 440.65-528.64 | -9.1% / -13.7% | -5.5% | 27.2M |
+| NVDA | 126.02 (09:04 iex) | +0.4% | 125.57 | 12.43 (9.9%) | 124.30-171.23 | -14.9% / -32.7% | -16.6% | 366.7M |
+| AMZN | 250.70 (09:02 iex) | +0.3% | 249.89 | 9.14 (3.7%) | 235.96-274.00 | -2.9% / -2.5% | -3.4% | 42.8M |
+| GOOGL | 266.11 (08:49 sip) | -2.2% | 271.98 | 11.02 (4.1%) | 262.53-304.73 | -4.2% / -11.2% | -6.7% | 37.2M |
+| META | 657.40 (08:49 sip) | +1.2% | 649.34 | 27.13 (4.2%) | 558.68-673.42 | +3.9% / -0.9% | +3.5% | 14.7M |
+| TSLA | 346.00 (08:59 iex) | -0.5% | 347.87 | 22.42 (6.4%) | 344.33-430.50 | -10.0% / -9.0% | -18.1% | 35.3M |
+| AVGO | 327.12 (09:01 iex) | +1.4% | 322.66 | 19.35 (6.0%) | 278.00-369.82 | -1.5% / -3.5% | -6.2% | 31.6M |
+| AMD | 410.20 (08:49 sip) | +0.7% | 407.45 | 37.50 (9.2%) | 370.40-594.00 | -11.9% / -21.0% | -16.9% | 38.3M |
+| ORCL | 96.77 (08:49 sip) | +0.0% | 96.76 | 7.01 (7.2%) | 92.27-129.06 | -10.7% / -20.8% | -10.1% | 30.2M |
+| NFLX | 59.51 (08:49 sip) | -0.8% | 59.99 | 1.92 (3.2%) | 56.56-64.30 | +0.3% / -6.1% | +0.4% | 37.1M |
+| CRM | 168.76 (08:49 sip) | -0.4% | 169.42 | 8.79 (5.2%) | 166.85-220.00 | -11.4% / -21.6% | -7.4% | 9.0M |
+| JPM | 302.60 (08:45 sip) | -0.2% | 303.18 | 7.66 (2.5%) | 303.02-347.20 | -5.8% / -8.3% | -5.5% | 7.1M |
+| GS | 791.49 (08:49 sip) | +0.1% | 790.64 | 28.15 (3.6%) | 768.19-925.52 | -5.3% / -8.9% | -6.2% | 2.5M |
+| BAC | 45.07 (08:49 sip) | -0.6% | 45.32 | 1.13 (2.5%) | 45.25-50.71 | -5.6% / -9.3% | -3.9% | 38.4M |
+| XOM | 155.83 (08:49 sip) | -3.2% | 161.01 | 2.92 (1.8%) | 156.67-170.63 | -0.8% / -4.3% | -0.2% | 13.5M |
+| CVX | 203.45 (08:49 sip) | -3.2% | 210.08 | 3.82 (1.8%) | 205.34-218.22 | -0.8% / -2.4% | -1.1% | 7.9M |
+| LLY | 1,367.00 (08:49 sip) | -0.2% | 1,369.98 | 38.02 (2.8%) | 1,341.46-1,475.25 | -2.1% / +3.2% | -1.5% | 3.0M |
+| UNH | 346.00 (08:49 sip) | -0.0% | 346.02 | 11.26 (3.3%) | 317.09-412.53 | -3.7% / -9.1% | -4.1% | 8.0M |
+| JNJ | 257.50 (08:45 sip) | +0.1% | 257.19 | 6.05 (2.4%) | 256.70-288.81 | -5.1% / -3.4% | -2.7% | 8.3M |
+| WMT | 124.66 (08:49 sip) | +0.2% | 124.37 | 2.77 (2.2%) | 123.03-132.93 | -2.6% / +2.2% | -1.1% | 23.6M |
+| COST | 1,070.00 (08:49 sip) | +0.3% | 1,066.32 | 18.64 (1.7%) | 1,053.55-1,118.45 | -1.4% / +5.3% | -2.6% | 2.5M |
+| HD | 347.59 (08:49 sip) | +0.7% | 345.15 | 8.20 (2.4%) | 328.15-363.36 | -0.9% / +5.3% | -2.7% | 5.0M |
+| CAT | 532.22 (08:49 sip) | +0.4% | 530.20 | 24.99 (4.7%) | 508.11-613.57 | -6.2% / -18.6% | -11.1% | 3.4M |
+| BA | 158.55 (08:45 sip) | +0.3% | 158.04 | 5.37 (3.4%) | 155.56-177.80 | -4.8% / -10.2% | -8.9% | 6.6M |
+| DAL | 83.28 (08:49 sip) | +3.9% | 80.16 | 2.94 (3.7%) | 78.04-91.04 | -3.9% / -2.9% | -4.6% | 4.9M |
+| UAL | 107.20 (08:49 sip) | +4.9% | 102.15 | 4.71 (4.6%) | 98.68-117.30 | -4.1% / -4.2% | -6.2% | 4.4M |
 
 #### Today's biggest movers among 265 other liquid names (at least $5 and 1M average volume)
 
@@ -155,19 +151,19 @@ Base rate: 34% of 213 brackets reached target first. Your Brier score is 0.224; 
 
 | Symbol | Last (ET) | vs prev | Prev close | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|
-| HCA | 484.90 (08:00 sip) | +1.9% | 476.05 | 15.57 (3.3%) | 448.83-516.35 | -1.3% / +1.1% | +4.2% | 1.3M |
-| RIVN | 11.01 (08:49 sip) | +1.9% | 10.81 | 0.70 (6.4%) | 10.28-13.82 | -9.3% / -14.8% | -12.0% | 29.6M |
-| NET | 356.00 (08:49 sip) | +1.8% | 349.60 | 25.32 (7.2%) | 265.74-389.00 | +9.3% / +10.3% | +5.9% | 4.4M |
-| BIIB | 306.50 (08:20 sip) | +1.4% | 302.15 | 12.39 (4.1%) | 243.58-310.84 | +13.1% / +20.8% | +16.4% | 1.4M |
-| SNOW | 295.00 (08:49 sip) | +0.9% | 292.24 | 18.54 (6.3%) | 251.08-310.19 | +3.0% / -4.9% | -2.2% | 5.7M |
-| JD | 26.79 (08:49 sip) | +0.9% | 26.54 | 0.77 (2.9%) | 24.82-28.05 | +1.4% / +0.2% | +3.8% | 10.0M |
-| OKTA | 210.25 (08:49 sip) | +0.8% | 208.56 | 19.00 (9.1%) | 166.80-244.99 | +3.2% / +2.1% | -0.8% | 4.0M |
-| FTNT | 177.22 (08:49 sip) | +0.8% | 175.81 | 10.12 (5.8%) | 120.50-186.37 | +22.6% / +12.2% | +18.9% | 5.8M |
-| ADBE | 194.33 (09:02 iex) | -6.6% | 208.10 | 8.93 (4.3%) | 206.65-251.34 | -8.4% / -12.7% | -6.6% | 4.4M |
-| ENTG | 140.63 (07:50 sip) | -4.6% | 147.39 | 12.75 (8.7%) | 116.58-170.99 | +1.3% / -0.6% | -4.1% | 3.2M |
-| MSTR | 67.01 (08:49 sip) | -4.4% | 70.10 | 7.80 (11.1%) | 60.95-124.14 | -18.0% / -42.0% | -16.5% | 33.0M |
-| TGT | 166.00 (08:49 sip) | -3.4% | 171.77 | 5.12 (3.0%) | 156.14-180.86 | +1.4% / +7.3% | -2.5% | 4.6M |
-| INTC | 55.65 (08:49 sip) | -3.3% | 57.55 | 4.47 (7.8%) | 49.16-64.06 | -0.3% / -25.2% | -4.9% | 111.4M |
-| SNDK | 90.67 (09:00 iex) | -2.9% | 93.42 | 11.39 (12.2%) | 67.02-126.38 | -1.5% / -32.6% | +3.7% | 119.5M |
-| AMAT | 316.50 (08:49 sip) | -2.9% | 325.98 | 24.72 (7.6%) | 289.47-404.10 | -3.7% / -17.3% | -1.6% | 8.1M |
-| COIN | 104.28 (09:02 iex) | -2.9% | 107.39 | 8.14 (7.6%) | 90.32-138.86 | -1.8% / -24.9% | -0.7% | 10.5M |
+| AAL | 12.40 (08:49 sip) | +4.9% | 11.82 | 0.56 (4.7%) | 11.22-13.96 | -5.8% / -6.7% | -5.8% | 61.4M |
+| NET | 345.00 (08:49 sip) | +4.3% | 330.87 | 25.51 (7.7%) | 265.74-389.00 | +3.2% / +4.5% | -11.4% | 4.4M |
+| BIDU | 64.14 (08:57 iex) | +4.2% | 61.57 | 2.52 (4.1%) | 60.12-78.70 | -7.4% / -18.2% | -6.1% | 3.0M |
+| APP | 456.00 (08:49 sip) | +4.0% | 438.37 | 28.03 (6.4%) | 346.17-454.80 | +9.4% / +31.9% | +9.4% | 4.8M |
+| RCL | 338.99 (08:49 sip) | +3.8% | 326.47 | 10.72 (3.3%) | 295.21-337.29 | +1.9% / +6.7% | -2.0% | 1.5M |
+| NCLH | 19.42 (08:49 sip) | +3.6% | 18.74 | 0.83 (4.4%) | 15.94-19.60 | +4.6% / +10.8% | -2.1% | 15.4M |
+| JD | 27.32 (08:49 sip) | +3.6% | 26.38 | 0.75 (2.8%) | 24.82-27.93 | +1.0% / -0.4% | +4.3% | 9.8M |
+| ABNB | 190.45 (08:30 sip) | +3.5% | 184.07 | 5.61 (3.0%) | 166.00-191.56 | +2.0% / +5.4% | +1.0% | 4.7M |
+| DELL | 308.15 (08:49 sip) | -6.6% | 329.99 | 33.17 (10.1%) | 265.00-387.49 | -0.6% / -20.4% | -12.3% | 10.2M |
+| DVN | 41.28 (08:45 sip) | -4.2% | 43.08 | 1.13 (2.6%) | 40.69-46.76 | -0.6% / -7.1% | -0.8% | 12.3M |
+| OXY | 50.56 (08:49 sip) | -3.8% | 52.58 | 1.21 (2.3%) | 52.28-58.73 | -3.9% / -9.2% | -3.9% | 9.3M |
+| EOG | 142.50 (08:35 sip) | -3.7% | 147.93 | 3.36 (2.3%) | 144.83-158.40 | -1.9% / -2.7% | -1.2% | 3.6M |
+| COP | 130.75 (08:45 sip) | -3.3% | 135.20 | 3.12 (2.3%) | 131.76-143.55 | -1.4% / -2.4% | -1.7% | 6.3M |
+| VLO | 333.70 (08:49 sip) | -3.3% | 345.05 | 11.05 (3.2%) | 314.01-379.28 | -0.7% / -9.9% | -3.3% | 2.5M |
+| MPC | 347.00 (08:40 sip) | -3.1% | 358.23 | 12.56 (3.5%) | 337.98-417.83 | -4.3% / -13.2% | -4.7% | 2.3M |
+| PSX | 238.80 (08:49 sip) | -2.9% | 246.03 | 6.74 (2.7%) | 230.84-265.16 | -0.9% / -6.6% | -2.1% | 3.2M |

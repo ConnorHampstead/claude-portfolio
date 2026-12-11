@@ -1,0 +1,31 @@
+
+====================================================================
+  SESSION 2026-12-11   equity $103,702.17   day P&L +0.10%
+====================================================================
+
+  [OK] ABNB LONG
+      entry 192.40 (stop)  stop 184.90  target 208.00  [2.08R]
+      qty 69  notional $13,276  risk $517.50 (0.50% of equity, tier 0.5%)
+      P(target first) 35%   conviction 3
+      stated EV +0.08R   (breakeven P at 2.08R is 32%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 5 positions/resting entries, gross 58%, net +12%, risk at stake 2.48%
+      + ABNB   admitted  -> gross 71%, net +25%, risk 2.98%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . XLE    short limit 60.70  stop 62.10  target 57.90  P 30%
+      . NET    long  limit 336.00  stop 309.00  target 389.00  P 31%
+      . UAL    long  limit 105.00  stop 100.40  target 114.80  P 31%
+      . DELL   short limit 318.00  stop 352.00  target 268.00  P 30%
+      . JPM    short stop 300.80  stop 309.50  target 282.00  P 29%
+      . APP    long  stop 462.00  stop 430.00  target 526.00  P 30%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $517.50 (0.50% of equity)
+  6 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
