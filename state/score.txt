@@ -36,7 +36,7 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   263 ideas passed on or dropped, 238 resolved
+  SHADOW BOOK   268 ideas passed on or dropped, 238 resolved
 ====================================================================
   Never filled    45
   Target first    54

@@ -1,6 +1,5 @@
 
-  3 resting exit order(s) left alone (protecting an open position):
-    DOCU   sell  x99     bracket @97.4
+  2 resting exit order(s) left alone (protecting an open position):
     LYFT   buy   x559    bracket @13.25
     AMGN   sell  x36     bracket @507
 

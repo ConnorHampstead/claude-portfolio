@@ -1,0 +1,38 @@
+37 lookups in 38 turns, 420 s
+WebSearch: stock futures Monday December 14 2026
+WebSearch: Bristol Myers Squibb shares fall December 14
+WebSearch: Boeing stock premarket December 14 2026
+WebFetch: https://swingfolio.com/daily/us/2026-12-14/morning
+WebFetch: https://kelo.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/
+WebFetch: https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-boeing-stock-sliding-today-93CH-5085171
+WebSearch: Amgen news December 2026
+WebSearch: Amgen AMGN stock downgrade OR analyst December 11 OR December 14 2026
+WebSearch: Lyft stock news December 14 2026
+WebSearch: Roblox upgrade JPMorgan Piper Sandler overweight December 14
+WebSearch: Meta stock record close December 11 2026 rally
+WebSearch: Airbnb ABNB stock close December 11 2026
+WebSearch: Freeport-McMoRan Wells Fargo downgrade copper December 14 2026
+WebSearch: Airbnb ABNB premarket December 14 2026
+WebSearch: November PPI forecast December 15 2026 consensus economic calendar this week retail sales
+WebSearch: Oracle fiscal second quarter earnings December 2026 date after close implied move
+WebFetch: https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13
+WebFetch: https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses
+WebFetch: https://www.heygotrade.com/en/news/meta-meta-stock-news-december-14-2026/
+WebSearch: CrowdStrike Zscaler Palo Alto shares fall premarket December 14
+WebFetch: https://stockanalysis.com/news/bristol-myers-jnj-milvexian-stroke-trial-fails/
+WebFetch: https://za.investing.com/news/stock-market-news/boeing-ge-aerospace-fall-as-777x-engine-fix-fails-testing-4627293
+WebSearch: Boeing 777X GE9X seal fix failed validation testing delivery delay analysts
+WebSearch: Bristol Myers milvexian failure analyst reaction price target peak sales December 14 2026
+WebFetch: https://www.benzinga.com/markets/large-cap/26/12/64108361/boeings-777x-hits-new-snag-as-ge-engine-seal-fix-fails-validation
+WebSearch: Boeing fourth quarter 2026 earnings date January 2027
+WebSearch: Bristol-Myers Squibb fourth quarter 2026 earnings date February 2027
+WebFetch: https://chartmill.com/news/FCX/Chartmill-59845-SP-500-Premarket-Movers-Ahead-of-Mondays-US-Open
+WebFetch: https://www.bloomberg.com/news/articles/2026-12-14/ge-pivots-to-new-boeing-777x-engine-seal-fix-after-durability-test-failure
+WebFetch: https://thecompanychronicle.com/story/boeing-777x-ge9x-seal-fix-fails-december-14-2026
+WebFetch: https://cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html
+WebSearch: Trump Xi meeting December 15 Miami G20 Boeing order trade truce
+WebSearch: Freeport-McMoRan downgraded Wells Fargo underweight copper forecast
+WebSearch: HP Inc JPMorgan downgrade underweight December 14 2026 PC print outlook
+WebSearch: Musalem speech December 14 2026 time ET economic calendar Monday NAHB
+WebSearch: Meta Platforms next earnings date Q4 2026 January 2027

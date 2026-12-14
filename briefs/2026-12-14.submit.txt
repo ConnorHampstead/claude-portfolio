@@ -1,0 +1,20 @@
+
+====================================================================
+  SESSION 2026-12-14   equity $103,562.86   day P&L -0.08%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . BA     short stop 149.80  stop 156.10  target 137.20  P 34%
+      . META   long  stop 689.50  stop 657.90  target 752.70  P 33%
+      . BMY    short stop 53.80  stop 57.00  target 47.40  P 26%
+      . FCX    short stop 48.70  stop 51.80  target 44.05  P 36%
+      . ABNB   long  stop 191.20  stop 184.90  target 203.80  P 31%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  5 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+
