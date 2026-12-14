@@ -1,4 +1,4 @@
-  closed DOCU   stop    -0.99R  $-511.41
+  closed AMGN   stop    -0.94R  $-475.08
 
   1 trade(s) closed out.
   Fill in `thesis_verdict` by hand: right/wrong thesis vs right/wrong outcome.

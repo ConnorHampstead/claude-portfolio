@@ -1,0 +1,21 @@
+
+====================================================================
+  SESSION 2026-12-14   equity $103,281.62   day P&L -0.35%
+====================================================================
+
+  [OK] BA SHORT
+      entry 149.81 (stop)  stop 156.10  target 137.23  [2.00R]
+      qty 82  notional $12,284  risk $515.78 (0.50% of equity, tier 0.5%)
+      P(target first) 35%   conviction 3
+      stated EV +0.05R   (breakeven P at 2.00R is 33%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 1 positions/resting entries, gross 8%, net -8%, risk at stake 0.51%
+      + BA     admitted  -> gross 20%, net -20%, risk 1.01%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $515.78 (0.50% of equity)
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

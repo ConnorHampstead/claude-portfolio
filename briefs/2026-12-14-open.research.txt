@@ -1,0 +1,23 @@
+22 lookups in 23 turns, 162 s
+WebSearch: Boeing stock today 777X December 14 2026
+WebSearch: stock market today December 14 2026 Dow S&P Nasdaq
+WebSearch: Lyft stock December 14 2026
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-boeing-stock-sliding-today-93CH-5085171
+WebSearch: Boeing China order Trump Xi G20 Miami
+WebFetch: https://www.marketscreener.com/news/boeing-777x-risks-facing-further-delays-as-ge-changes-engine-fix-ce7850d9d08dff21
+WebFetch: https://cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html
+WebSearch: Datadog stock jumps December 14 2026
+WebSearch: Chipotle stock falls December 14 2026 downgrade
+WebSearch: NAHB housing market index December 2026
+WebSearch: Chipotle CMG shares down Monday December 14
+WebSearch: Datadog DDOG shares rise Monday upgrade December 14 2026
+WebSearch: stocks open higher Monday tech rebound Oracle earnings Boeing Bristol Myers
+WebSearch: Sandisk Western Digital Micron shares rise December 14 2026 memory
+WebSearch: Musalem speech December 14 2026
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html
+WebFetch: https://mlq.ai/news/nasdaq-rises-13-at-the-open-as-oracle-gains-6-before-results/
+WebFetch: https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey
+WebSearch: Lyft news robotaxi partnership December 2026
+WebSearch: Boeing fourth quarter 2026 results date January 2027
+WebSearch: Netflix stock down today December 14 2026
+WebSearch: Chipotle stock drop today analyst December 2026 Mexican Grill
