@@ -1,0 +1,37 @@
+36 lookups in 37 turns, 340 s
+WebSearch: stock futures December 15 2026 PPI Oracle earnings
+WebSearch: producer price index November 2026 PPI release December 15
+WebSearch: Oracle fiscal Q2 2027 results December 2026 shares
+WebSearch: wholesale prices November PPI rose fell economists expected Tuesday
+WebFetch: https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html
+WebSearch: FOMC December 2026 meeting decision date rate hike expectations this week calendar retail sales
+WebFetch: https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/
+WebSearch: Boeing stock news December 15 2026
+WebSearch: Trump Xi G20 Miami Boeing order China
+WebSearch: Lyft stock news December 2026
+WebFetch: https://www.benzinga.com/markets/equities/26/12/64148644/boeing-shares-rise-overnight-ge-777x-engine-redesign
+WebSearch: G20 summit Miami December 2026 Trump Xi meeting
+WebSearch: GE Aerospace GE9X seal redesign Boeing 777X December 15
+WebSearch: Cloudflare $8.6 billion AI infrastructure deal seven-year
+WebSearch: Pfizer stock down December 15 2026
+WebSearch: Pfizer 2027 guidance revenue outlook
+WebSearch: Cloudflare shares jump AI infrastructure agreement unnamed AI company December 2026
+WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey
+WebFetch: https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932
+WebFetch: https://www.benzinga.com/markets/guidance/26/12/64154310/pfizer-braces-for-5-billion-patent-cliff-as-2027-earnings-set-to-shrink
+WebSearch: oil prices December 15 2026 crude falls
+WebSearch: Oracle shares premarket RPO capex guidance analysts December 15 2026
+WebSearch: Empire State manufacturing survey December 2026
+WebSearch: Comcast stock rises premarket December 15 2026
+WebFetch: https://www.stocktitan.net/news/PFE/pfizer-reaffirms-full-year-2026-guidance-and-provides-full-year-2027-pzeca751bhyh.html
+WebSearch: Pfizer shares fall 2027 guidance below estimates premarket analysts
+WebSearch: Cloudflare next earnings date Q4 2026 February 2027
+WebSearch: Brent WTI crude Tuesday December 15 oil lowest since Hormuz Russia
+WebSearch: Cloudflare $8.6 billion deal analyst price target upgrade reaction
+WebSearch: Pfizer fourth quarter 2026 earnings date February 2027
+WebSearch: Jefferies upgrades Cloudflare buy $500 price target
+WebSearch: Cloudflare stock falls software selloff December 2026 week
+WebSearch: Bowman speech December 15 2026 time Fed
+WebSearch: Tesla EU vote approves FSD Supervised rollout December 2026 shares
+WebSearch: Cloudflare NET premarket price December 15 2026
+WebSearch: Exxon Chevron shares fall energy sector 52-week low December 2026 oil supply glut

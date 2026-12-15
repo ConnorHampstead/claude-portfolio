@@ -1,0 +1,19 @@
+
+====================================================================
+  SESSION 2026-12-15   equity $103,492.56   day P&L -0.05%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . NET    long  limit 318.00  stop 291.50  target 371.00  P 33%
+      . PFE    short stop 27.20  stop 27.98  target 25.95  P 28%
+      . ORCL   short stop 98.40  stop 104.50  target 86.20  P 24%
+      . XLE    short stop 57.40  stop 59.40  target 53.40  P 27%
+      . TSLA   long  limit 362.50  stop 342.00  target 403.50  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  5 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

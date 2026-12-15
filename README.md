@@ -6,11 +6,11 @@
 
 | | Desk | SPY buy & hold |
 |---|---|---|
-| Return | +3.64% | -8.30% |
+| Return | +3.55% | -8.30% |
 | Max drawdown | -2.83% | -11.35% |
-| Avg. gross exposure | 32% | 100% |
+| Avg. gross exposure | 31% | 100% |
 
-*93 sessions, 57 closed trades, updated 2026-12-12.*
+*94 sessions, 57 closed trades, updated 2026-12-15.*
 
 The desk holds cash most of the time and SPY does not, so this is not a like-for-like comparison — read it alongside the exposure row rather than as a scoreboard. SPY is dividend- and split-adjusted.
 
