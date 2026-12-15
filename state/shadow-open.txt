@@ -1,6 +1,5 @@
-  ADBE   short stop         -1.00R  (passed 2026-12-10)
+  SHOP   long  target       +2.00R  (passed 2026-12-07)
 
-  1 idea(s) resolved, 29 still pending.
-  AMGN   bracket as submitted: stop       -1.00R   (as managed: -0.94R)
+  1 idea(s) resolved, 27 still pending.
 
-  1 trade bracket(s) replayed.
+  0 trade bracket(s) replayed.

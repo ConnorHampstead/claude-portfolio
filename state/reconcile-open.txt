@@ -1,5 +1,2 @@
-  closed AMGN   stop    -0.94R  $-475.08
 
-  1 trade(s) closed out.
-  Fill in `thesis_verdict` by hand: right/wrong thesis vs right/wrong outcome.
-
+  0 trade(s) closed out.

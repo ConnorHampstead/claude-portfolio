@@ -1,0 +1,26 @@
+
+====================================================================
+  SESSION 2026-12-15   equity $103,819.58   day P&L +0.26%
+====================================================================
+
+  [OK] NET LONG
+      entry 327.00 (limit)  stop 298.50  target 384.00  [2.00R]
+      qty 18  notional $5,886  risk $513.00 (0.49% of equity, tier 0.5%)
+      P(target first) 34%   conviction 3
+      stated EV +0.02R   (breakeven P at 2.00R is 33%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 2 positions/resting entries, gross 20%, net -20%, risk at stake 1.00%
+      + NET    admitted  -> gross 25%, net -14%, risk 1.50%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . XLF    short stop 53.15  stop 54.50  target 50.45  P 27%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $513.00 (0.49% of equity)
+  1 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
