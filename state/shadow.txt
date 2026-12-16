@@ -1,9 +1,8 @@
-  HOOD   long  expired      -0.60R  (passed 2026-12-01)
-  MSFT   short target       +1.82R  (passed 2026-12-03)
-  T      short never filled   (passed 2026-12-08)
-  CHTR   long  never filled   (passed 2026-12-08)
-  META   long  stop         -1.00R  (passed 2026-12-14)
+  SMH    short expired      +1.74R  (passed 2026-12-02)
+  CHWY   long  never filled   (passed 2026-12-09)
+  MU     long  never filled   (passed 2026-12-09)
+  MSFT   short never filled   (passed 2026-12-09)
 
-  5 idea(s) resolved, 23 still pending.
+  4 idea(s) resolved, 23 still pending.
 
   0 trade bracket(s) replayed.

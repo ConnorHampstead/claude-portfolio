@@ -1,0 +1,19 @@
+
+====================================================================
+  SESSION 2026-12-16   equity $103,943.81   day P&L +0.01%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . JBL    long  limit 272.00  stop 252.00  target 312.00  P 34%
+      . UNH    short stop 316.50  stop 331.00  target 287.50  P 30%
+      . SPY    short stop 685.50  stop 699.00  target 658.50  P 30%
+      . XLF    short stop 52.40  stop 53.75  target 49.70  P 30%
+      . SMH    short stop 405.00  stop 426.00  target 374.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  5 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

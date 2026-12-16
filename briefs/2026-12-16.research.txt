@@ -1,0 +1,43 @@
+42 lookups in 43 turns, 318 s
+WebSearch: stock market today December 16 2026 futures
+WebSearch: chip stocks premarket rally AMD Micron December 16 2026
+WebSearch: economic calendar week December 14 2026 retail sales PMI
+WebSearch: US retail sales November report released December 16
+WebFetch: https://stockhub.kr/en/insights/macro-weekly-20261214
+WebSearch: AMD shares jump premarket Wednesday
+WebSearch: Jabil earnings first quarter fiscal 2027 results December 16 2026
+WebSearch: UnitedHealth stock falls premarket December 16
+WebFetch: https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html
+WebSearch: Trump Xi dinner Boeing order China December 2026
+WebFetch: https://gsmglobalnews.com/article/d20261216-g20finale1.html
+WebSearch: Steel Dynamics fourth quarter 2026 guidance shares
+WebSearch: Wall Street futures Wednesday retail sales chipmakers Trump Xi
+WebFetch: https://invezz.com/news/2026/12/16/nasdaq-futures-surge-250-points-5-things-to-know-before-wall-street-opens/
+WebFetch: https://swingfolio.com/daily/us/2026-12-16/morning
+WebSearch: Jabil posts first quarter fiscal 2027 results raises outlook
+WebSearch: Steel Dynamics provides fourth quarter 2026 earnings guidance December 2026
+WebFetch: https://unusualwhales.com/news/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16
+WebFetch: https://www.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5089871
+WebSearch: UnitedHealth 2027 outlook adjusted EPS consensus investor conference December 16 2026
+WebSearch: Steel Dynamics STLD stock jumps premarket December 16
+WebSearch: Jabil JBL premarket price December 16 2026 shares
+WebFetch: https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/
+WebFetch: https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-rising-in-pre-market-on-december-16-heres-why
+WebSearch: Nvidia stock lowest since 2025 investigation chip shipments China Huang December 15 2026
+WebSearch: Cloudflare NET stock December 16 2026
+WebSearch: Boeing stock news December 16 2026
+WebSearch: Lyft stock news this week December 2026
+WebSearch: Cloudflare shares AI compute deal analyst downgrade breach December 15 16
+WebFetch: https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63996509/whats-going-on-with-lyft-stock-wednesday-2
+WebFetch: https://www.marketbeat.com/instant-alerts/analyst-jefferies-financial-group-has-lowered-expectations-for-lyft-nasdaq-lyft-stock-price-2026-12-14/
+WebSearch: "Lyft" stock Wednesday December 16 analyst
+WebSearch: bank stocks fall HSBC ING premarket December 16 2026 financials
+WebFetch: https://www.chartmill.com/news/NEM/Chartmill-59936-SP-500-Premarket-Movers-Hardware-and-Semiconductor-Stocks-Lead-Gainers
+WebFetch: https://mlq.ai/news/jabil-jumps-19-premarket-as-it-lifts-2027-revenue-outlook-to-504b/
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16
+WebFetch: https://aistockwire.com/blog/jabil-jbl-q1-fy2027-earnings-outlook-raised-ai-revenue-december-2026
+WebSearch: Salesforce CRM stock falls December 15 2026
+WebSearch: Jabil JBL average volume 52-week high stock December 2026
+WebSearch: STMicroelectronics Amazon Web Services laser supply deal December 2026
+WebSearch: UnitedHealth investor day shares fall medical care ratio 2027 Medicare Advantage membership
+WebSearch: S&P Global flash US PMI December 2026 consensus forecast
