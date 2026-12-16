@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-12-16   equity $104,145.83   day P&L +0.20%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . JBL    long  already logged or traded today - not counted twice
+      . PFE    short stop 25.55  stop 26.65  target 23.35  P 28%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
