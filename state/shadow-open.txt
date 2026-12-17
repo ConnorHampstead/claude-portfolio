@@ -1,8 +1,6 @@
-  CMCSA  long  stop         -1.00R  (passed 2026-12-08)
-  TOL    short target       +1.50R  (passed 2026-12-08)
-  UBER   short target       +2.00R  (passed 2026-12-08)
-  PFE    short target       +1.60R  (passed 2026-12-15)
+  JNJ    short target       +1.50R  (passed 2026-12-08)
+  GOOGL  short stop         -1.00R  (passed 2026-12-11)
 
-  4 idea(s) resolved, 24 still pending.
+  2 idea(s) resolved, 25 still pending.
 
   0 trade bracket(s) replayed.

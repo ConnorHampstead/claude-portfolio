@@ -1,0 +1,19 @@
+18 lookups in 19 turns, 257 s
+WebSearch: Lennar stock LEN shares today December 17 2026
+WebSearch: stock market today December 17 2026 open Dow S&P Nasdaq
+WebFetch: https://stockanalysis.com/stocks/len/
+WebFetch: https://finance.yahoo.com/quote/LEN/
+WebSearch: Accenture stock reverses lower earnings call December 17
+WebSearch: Boeing stock news December 17 2026
+WebSearch: economic data 10:00 ET December 17 2026 leading indicators Kansas City Fed
+WebFetch: https://www.investing.com/news/transcripts/earnings-call-transcript-accenture-tops-q1-2027-estimates-as-shares-rise-premarket-93CH-5092830
+WebSearch: Accenture shares turn negative after earnings guidance
+WebFetch: https://www.xtb.com/int/market-analysis/news-and-research/accenture-shares-sink-after-earnings
+WebFetch: https://stockanalysis.com/stocks/acn/
+WebSearch: Boeing China order upgrade 777X seal December 2026
+WebSearch: Lyft stock news this week December 2026
+WebSearch: Steel Dynamics fourth quarter 2026 earnings guidance December
+WebSearch: Accenture second-quarter fiscal 2027 earnings date March 2027
+WebFetch: https://stockanalysis.com/stocks/acn/history/
+WebSearch: Accenture ACN next earnings date estimated March 2027 marketbeat zacks
+WebFetch: https://tickeron.com/blogs/why-is-accenture-acn-stock-down-2-54-today-66795/

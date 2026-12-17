@@ -1,0 +1,22 @@
+
+====================================================================
+  SESSION 2026-12-17   equity $103,434.99   day P&L -0.26%
+====================================================================
+
+  [OK] ACN SHORT
+      entry 211.00 (stop)  stop 222.00  target 190.00  [1.91R]
+      qty 47  notional $9,917  risk $517.00 (0.50% of equity, tier 0.5%)
+      P(target first) 36%   conviction 3
+      stated EV +0.05R   (breakeven P at 1.91R is 34%)
+      ! no earnings_date given - rule 8 was not checked
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 3 positions/resting entries, gross 26%, net -14%, risk at stake 1.51%
+      + ACN    admitted  -> gross 35%, net -24%, risk 2.01%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $517.00 (0.50% of equity)
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
