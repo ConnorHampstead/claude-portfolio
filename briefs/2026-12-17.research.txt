@@ -1,0 +1,39 @@
+38 lookups in 39 turns, 403 s
+WebSearch: stock market today December 17 2026 futures
+WebSearch: Moderna stock surges premarket December 17
+WebSearch: jobless claims Philly Fed December 17 2026
+WebSearch: stock futures Thursday Micron Accenture jobless claims
+WebSearch: Accenture first quarter fiscal 2027 results
+WebSearch: Moderna shares jump news
+WebFetch: https://cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html
+WebFetch: https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/
+WebFetch: https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050
+WebSearch: initial jobless claims week ended December 12 Labor Department
+WebSearch: Philadelphia Fed manufacturing index December 2026
+WebSearch: Lennar fourth quarter 2026 results deliveries guidance 2027 shares
+WebSearch: Lennar shares fall revenue miss home deliveries 2027 forecast December 16 2026
+WebSearch: Accenture Q1 fiscal 2027 bookings guidance shares premarket December 17 2026
+WebSearch: Boeing news December 17 2026
+WebSearch: Trump Xi call chips export Boeing order China December 16
+WebSearch: Lyft stock news December 2026 upgrade
+WebFetch: https://www.gurufocus.com/news/9260440/lennar-len-shares-slide-after-q4-miss-and-weak-2027-delivery-outlook
+WebSearch: LEN stock price premarket Lennar December 17
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17
+WebFetch: https://www.benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus
+WebFetch: https://stockanalysis.com/stocks/len/history/
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64240918/lennar-posts-downbeat-q4-results-joins-millerknoll-t1-energy-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session
+WebSearch: Trump expands White House AI accord December 17 2026
+WebFetch: https://stockanalysis.com/stocks/acn/history/
+WebSearch: housing starts building permits November report released December 17 2026
+WebSearch: Lennar analyst price target cut downgrade December 17 2026
+WebSearch: Merck stock premarket Moderna intismeran bladder cancer interim analysis Keytruda December 17 2026
+WebSearch: Moderna Merck announce interim analysis Phase 2 muscle-invasive bladder cancer intismeran press release
+WebSearch: Lutnick Senate Banking hearing Thursday time Nvidia chip smuggling
+WebSearch: Boeing shares December 16 2026 China order seal 777X analyst
+WebSearch: Lennar next earnings date first quarter 2027 March
+WebFetch: https://finviz.com/news/429409/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026
+WebFetch: https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/
+WebSearch: Merck MRK shares premarket price December 17 2026 bladder
+WebSearch: Micron earnings preview fiscal Q1 2027 implied move options after close December 17
+WebSearch: Lennar price target lowered after fourth quarter miss 70,000 deliveries analysts react
+WebFetch: https://blockonomi.com/lennar-len-stock-drops-8-after-q4-miss-and-weak-margin-outlook/

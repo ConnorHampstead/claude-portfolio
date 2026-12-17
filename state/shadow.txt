@@ -1,8 +1,6 @@
-  SMH    short expired      +1.74R  (passed 2026-12-02)
-  CHWY   long  never filled   (passed 2026-12-09)
-  MU     long  never filled   (passed 2026-12-09)
-  MSFT   short never filled   (passed 2026-12-09)
+  NOW    short expired      +1.39R  (passed 2026-12-03)
+  AVGO   long  never filled   (passed 2026-12-10)
 
-  4 idea(s) resolved, 23 still pending.
+  2 idea(s) resolved, 23 still pending.
 
   0 trade bracket(s) replayed.

@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-17   equity $103,534.92   day P&L -0.16%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . LEN    short stop 63.40  stop 67.40  target 55.40  P 33%
+      . ACN    long  limit 229.50  stop 212.50  target 263.50  P 30%
+      . MRNA   long  stop 276.00  stop 246.00  target 336.00  P 27%
+      . HD     short stop 322.00  stop 331.00  target 304.00  P 32%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  4 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
