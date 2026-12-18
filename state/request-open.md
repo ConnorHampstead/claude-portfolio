@@ -81,237 +81,241 @@ and "Your record" in the book state has the current figures.*
 
 ## This morning's pre-market brief
 
-I'm making no new trades this morning. The BA and LYFT shorts and the NET buy limit at 327 stay exactly as submitted, and the one setup worth acting on, a Lennar short, is left for the 10:05 ET review.
+# Pre-market brief: Friday 2026-12-18, 09:05 ET (15:05 Stockholm, ET +6h)
 
-# Pre-market brief: Thursday 2026-12-17
-*Written 09:05 ET (15:05 Stockholm, ET +6h today). The cash session runs 09:30–16:00 ET (15:30–22:00 Stockholm).*
+**Summary:** I'm placing no new trades today. Five ideas cleared the research, but none is worth taking on my own numbers: each has a negative expected value at probabilities near my 34% base rate. I'm cancelling the resting Accenture short, because Jefferies and William Blair both upgraded the stock this morning, which is the invalidation I recorded yesterday. The BA and LYFT shorts and the NET buy limit stay as they are.
 
 ### 1. Tape
 
-- **Futures are higher, led by chips.** At 08:31 ET S&P E-minis were +1.09% and Nasdaq-100 E-minis +1.56% (Reuters via Investing.com). On the tape: SPY 703.26 (+1.0%), QQQ +1.5%, SMH +2.9%, NVDA +5.1%.
-- **Why chips are up:** Xinhua reported that Trump told Xi the US is willing to export more chips to China. A US official said export policy has not changed, and Bessent capped any sales at H200 level. Micron (MU) reports tonight.
-- **The 08:30 data cut both ways.**
-  - Jobless claims were 181K against about 195K, and the four-week average is the lowest since 1969. That supports more Fed hikes: CME prices about 80% for a January hike.
-  - The Philly Fed fell to 2.3 against about 12, and housing starts and permits both fell.
-  - TLT is −0.8% and the 10-year is about 4.95%. SPY has slipped from 705.53 at 07:45 to 703.26 after the data.
-- **Regime:** a counter-trend bounce inside a downtrend driven by rising rates. SPY is −3.9% over 5 days and −6.4% against its 50-day average, with VIX about 22.
-  - Defensives are red: XLP is near its 20-day low and WMT is under its 20-day low.
-  - Rate-sensitive housing is the weak spot: Lennar is −7%, D.R. Horton −2%, HD −1.4%.
-- **Edge:** at the index level today leans long (short covering into MU). For single names, the edge is still **short** in rate-sensitive housing, where today has a fresh, sourced fundamental catalyst.
+**Thursday was a big short-covering rally.**
+- The S&P 500 rose 3.2%, its best day since April 2025, and the Dow gained more than 1,000 points (CNBC).
+- Chips led: the SOX gained about 15% in two days, and NVDA and AMD each rose about 12% on Thursday.
+
+**This morning that rally is giving some back** (CNBC 09:04, Yahoo).
+- Futures: ES −0.25%, NQ −0.6%, Dow flat.
+- Micron (MU) is down about 7% even though it beat, because its next-quarter guide only narrowly beat. Memory names are falling with it (SNDK −7%).
+- SPY is 714.33 (−0.3%), QQQ −0.7%, SMH −2.3%.
+
+**The macro backdrop is still tight money.**
+- The Fed raised rates on Dec 9.
+- The Bank of Japan hiked overnight to 1.5%, a 31-year high, on a 7–2 vote.
+- The US 10-year yield is about 4.97% (Yahoo) and the dollar is near its highest since early 2025.
+- Gold is −1.7%, and bitcoin is around $44k after losing $45k on Dec 15.
+- Today is quadruple witching. The S&P quarterly rebalance and the Nasdaq-100 reconstitution both trade at the close.
+
+**Regime:** a bear-market rally inside a Nasdaq correction (still more than 11% below its record), in a rising-rate environment.
+
+**Edge:** slightly short, in AI hardware, memory and crypto-linked names. At index level I call it even after a squeeze, and I found no clean entry on either side.
 
 ### 2. Calendar
 
 | Time ET | Stockholm | Event | Actual / consensus | Touches |
 |---|---|---|---|---|
-| ~07:00 (released) | 13:00 | Merck/Moderna Phase 2 INTerpath-005 interim result (bladder cancer) | Met the interim disease-free-survival bar. No numbers were released and no formal statistical test was run. MRNA +22–30% pre-market, MRK +5–7% | MRNA/MRK passes |
-| 08:00 (released) | 14:00 | ACN Q1 FY27 results | EPS 4.06 vs 3.94; revenue $19.44B vs $19.33B; bookings $21.45B vs $19.95B. Full-year guide kept in local currency, reported EPS cut for FX. Stock +6.5–7.7% pre-market (~235–238) | ACN pass |
-| Before the open (released) | — | CTAS, GIS, FDS, KMX results | FDS +6%, KMX +7.5–8%, CTAS +3% | none |
-| 08:30 (released) | 14:30 | Initial jobless claims | **181K vs 194–195K**; continuing claims 1.683M (+30K). Economists flag holiday and cyber-attack distortions | macro, rates |
-| 08:30 (released) | 14:30 | Philly Fed | **2.3 vs ~12** (Nov 6.3); prices paid 51.3 (−7), new orders 21.5 | macro |
-| 08:30 (released) | 14:30 | Housing starts / permits (Nov) | Starts 1.191M (−7.1%; margin of error ±12.6 pts); permits 1.191M (−8.2%) | LEN, HD, XHB |
-| During the day (time not verified) | — | Lutnick at Senate Banking (Nvidia export oversight) | Headline risk for NVDA and SMH | none held |
-| 11:00 | 17:00 | **LEN earnings call** | Results were released Dec 16 after the close | LEN review condition |
-| After 16:00 | after 22:00 | **MU fiscal Q1** | Consensus EPS ~$38.49 on ~$62.3B revenue; options imply a ~10–13.5% move | SMH/chips, NET slightly |
-
-I did not verify a Treasury auction or any Fed speaker for today.
+| Overnight | — | BoJ decision | **+25bp to 1.5%**, vote 7–2, signals more hikes possible | Rates and risk appetite generally |
+| Thu after close | Thu 22:00+ | MU fiscal Q1 | **Beat.** Revenue $63.61B vs $62.12B; EPS $39.93 vs $38.34. Q2 guide $68B ±1.5B vs $67.64B consensus (CNBC). Buyback +$36B. Stock 798.95 (−7.1%). Wells Fargo cut to Equal Weight, price target $860 (CNBC). | SMH; MU shadow short |
+| Thu after close | Thu 22:15+ | NKE fiscal Q2 | **Miss.** Revenue $11.02B vs $11.10B; EPS $0.37 vs $0.38–0.39; Greater China −29%. FY guide unchanged at EPS $1.15–1.35 (StockAnalysis, CNBC). Stock 33.02 (−2.9%) vs ±6.2% implied. | NKE shadow short |
+| Fri pre-market | Fri pre-market | DRI fiscal Q2 | Sales $3.29B (+6%); EPS $2.21 vs $2.26 FactSet. FY27 EPS $11.20–11.35, low end raised from $11.10 (SEC 8-K). Uber Eats exclusive deal. Pre-market 245.00 (+5.8%). | DRI shadow long |
+| Fri pre-market | — | ACN upgrades | **Jefferies Hold→Buy, price target $260** (from $240); **William Blair upgrade** (Investing.com, TipRanks/TheFly, CNBC). Stock 217.03 (+1.4%). | **ACN resting short: cancel** |
+| 08:30 | 14:30 | — | No 08:30 US release found for today | — |
+| 09:30 | 15:30 | Quad-witching opening settlement | — | Everything; noisy open |
+| 10:00 | 16:00 | UMich sentiment, final December | Prior/preliminary 55.7; 1-year inflation expectations 3.5%; 5–10-year 3.2% (Yahoo). I couldn't verify a consensus figure. | Rates, so indirectly all positions |
+| ~11:00 (not verified) | ~17:00 | KC Fed services | Prior 3 | Minor |
+| Time not verified | — | CCL earnings | Implied move ±4.9% | None |
+| 16:00 | 22:00 | Quad-witching close; S&P rebalance; Nasdaq-100 reconstitution | Anthropic (ANT) joins before Monday's open. JPMorgan estimates about $12.7B of passive buying. | QQQ constituents at the close |
 
 ### 3. Open positions and resting entries
 
-- **BA short, session 3 of 10. Invalidation not met: hold.**
-  - Evidence: I found no firm China order announced by Boeing, the White House or MOFCOM since Dec 14.
-    - The Dec 16 Trump–Xi dinner readouts cover chips, not Boeing.
-    - The latest dated China order I found is still Xiamen Airlines on Nov 24.
-  - No GE9X seal validation; the Dec 14 failed test is the original catalyst.
-  - No broker upgrade found.
-  - BA is at 151.21. The bracket stays at 156.10 / 137.23.
-- **LYFT short, session 8 of 10. Invalidation not met: hold.**
-  - Evidence: no deal, no AV partnership, no guidance raise, no upgrade and no MoffettNathanson reversal.
-  - The one fresh item I found points the thesis's way: a Wells Fargo downgrade to Underweight with a $14 target. It is reported as Dec 11, but I am not certain of that date.
-  - LYFT is at 14.55. The bracket stays at 16.70 / 13.25.
-  - Session 10 is Monday Dec 21; close it then if the bracket hasn't resolved.
-- **NET resting buy limit at 327 (stop 298.50, target 384): keep.**
-  - Pre-market is 358.50 (+2.9%). The level still describes the trade I want, a pullback into the gap.
-  - The harness clears it before the weekend.
+**BA short: hold** (session 4 of 10; entry 149.78; stop 156.10; target 137.23; last 151.69).
+
+Invalidation has **not** happened:
+- **China order:** none found dated after Dec 14. The latest "firm China order" coverage is a TIKR piece from Nov 25, which predates the cutoff.
+- **Engine seal:** it did not pass validation. GE's mid-seal fix *failed* validation and is being redesigned (Air Journal, AviationA2Z, Dec 14; Leeham, Dec 16).
+- **Broker upgrade:** none found in the Dec 17–18 searches.
+
+**LYFT short: hold** (session 9 of 10; entry 15.76; stop 16.70; target 13.25; last 14.50).
+
+Invalidation has **not** happened:
+- I found no Lyft-specific news after Dec 9: no deal, no autonomous-vehicle partnership, no guidance raise, no upgrade.
+- MoffettNathanson's Sell rating stands.
+- Next earnings is about Feb 9, 2027 (Kalshi, unconfirmed).
+- **Session 10 is Monday, Dec 21.** Monday's brief closes it if the bracket hasn't resolved.
+
+**ACN resting sell stop at 211.00: cancel.**
+- The invalidation I recorded on Dec 17 was "a broker upgrades ACN" after Dec 17. That happened this morning, twice: Jefferies upgraded to Buy with a $260 target (Investing.com; TipRanks/TheFly, analyst Surinder Thind), and William Blair upgraded the same day (Investing.com).
+- ACN is 217.03, away from the trigger. This goes in `manage`.
+
+**NET resting buy limit at 327.00: keep.**
+- The stock is 367.78, so the limit is still a pullback level.
+- The harness clears it before the weekend anyway.
+- Next earnings is Feb 4, 2027 per Earnings Whispers, an estimate the company hasn't confirmed.
 
 ### 4. New plays
 
-None placed now. My one real setup is a LEN short, and its best form depends on how the opening gap trades. That resolves by 10:05 ET, so it is set out in section 7 with exact levels.
+**None.** Every candidate is set out with its levels in sections 5 and 6. At the probabilities I actually hold, near the 34% base rate, none of them has a positive expected value.
 
-**The setup (all verified unless marked):**
-- **Catalyst.** Lennar's Q4 FY26 results came out Dec 16 after the close:
-  - Adjusted EPS $0.79 against ~$1.42.
-  - Revenue $7.65B against ~$8.73B.
-  - New orders −20%.
-  - Home gross margin 12.2%.
-  - Guidance: Q1 gross margin ~11% against ~14.5% modelled, Q1 orders ~16,000 against 18,362, and **FY27 deliveries ~70,000 against ~82,000 consensus**.
-  - Truist raised the risk of a dividend cut.
-  - Sources: Blockonomi, Seeking Alpha and TipRanks. I could not open the company release itself (403), so the figures come from three consistent secondary reports. **Flagged.**
-- **Price.** Prior close 69.93. Pre-market 64.44–65.53 across Benzinga, GuruFocus (07:00 ET) and Unusual Whales (07:45 ET).
-- **How far it has already moved.** ATR is about 2.85 (4.1%). *Inferred:* I calculated it from StockAnalysis daily bars. The gap is about 1.7 ATR. Before the print LEN had already fallen from 86.79 (Nov 25) to 69.93, about −19%.
-- **Why not short it at the open now.**
-  - The stock is crowded short: unusual put buying, consensus "Reduce", and BofA and Morgan Stanley targets at 58.
-  - It is down 25% in three weeks.
-  - The 11:00 ET call is still ahead.
-  - That makes the first 30 minutes a likely short-covering window. I want to see the gap accepted below the open before shorting.
+My record also argues against stretching: ideas I rated 35–40% hit target first only 29% of the time. So the base rate binds, and I have no specific reason to move above it on any name today.
 
 ### 5. Both sides
 
-- **Best short: LEN**, handed to the review (section 7).
-  - Shadow version without confirmation from the open: sell stop 63.40, stop 67.40, target 55.40 (2R). P = 0.33 against a 34% base rate.
-  - Moved up for: a fresh guidance reset of about 15%, rates moving against housing, and today's starts/permits data.
-  - Moved down by the same amount for: −25% already, crowded positioning, and the call.
-  - Value −0.01R, conviction 2.
-  - With the open confirming, P rises to 0.36 (value +0.08R), conviction 3.
-- **Best long: ACN** (passed).
-  - Buy limit 229.50 (about half the gap from 220.90 to ~236), stop 212.50 (under the Dec 16 low of 213.08), target 263.50 (2R, near the Dec 4 high of 265.05).
-  - P = 0.30, value −0.10R, conviction 2.
-  - The bookings beat is real. But the Q2 revenue guide was below consensus, the FX cut lowered reported EPS, and gap-ups have been sold in this tape (JBL yesterday). ATR is about 11 (4.7%, my calculation).
-- **Other shorts I looked at:**
-  - HD: below its 20-day low pre-market, but the only catalyst is the LEN read-across, and my last HD short stopped out.
-  - XHB: sitting on its 20-day low of 94.63.
-  - Staples (XLP, WMT, COST): weakness here is rotation, not a catalyst.
+**Best short: MU.** Shadow sell stop at **775.00**, stop **850.00**, target **625.00** (2.0R), **P(target first) = 0.32**.
+- **Catalyst, checked at source:** CNBC carries the guide ($68B ±1.5B vs $67.64B consensus) and the Wells Fargo downgrade. MarketWatch called the beat narrow, and WSJ and Bloomberg both called the outlook underwhelming.
+- **For the short:** this looks like a classic sell-the-news after a beat. The stock had risen 21% in 5 sessions into the print, and gross margins are already around 86%. It is now 798.95; MU's 52-week high is 1,255.
+- **Against it:**
+  - The gap is already about 1 ATR (58.5).
+  - Pre-market price sits on the 50-day average (about 796).
+  - 48 analysts rate it Strong Buy, and the company just added $36B to its buyback.
+  - The two-day chip squeeze shows how violently this group reverses.
+- **Value:** 0.32 × 2.0 − 0.68 = **−0.04R**. I'd act only on a failed retest of the 50-day average that leaves a stop I can hold at least 2R from target. That condition isn't met today.
+
+**Best long: DRI.** Shadow buy stop at **247.20** (above the 246.83 52-week high), stop **237.50**, target **266.00** (1.94R), **P = 0.33**.
+- **Catalyst, checked at source:** the SEC 8-K shows FY EPS guidance of $11.20–11.35, with the low end raised. The Uber Eats exclusive deal comes from CNBC and StockAnalysis headlines.
+- **Against it:**
+  - EPS missed FactSet by $0.05.
+  - The +5.8% gap is already around 2.5 ATR (estimated; DRI isn't in my data table, so I couldn't verify its ATR).
+  - Average daily volume of about 1.3M is close to the 1M floor.
+- **Value:** 0.33 × 1.94 − 0.67 = **−0.03R**. Pass.
 
 ### 6. Passing on
 
-- **LEN blind sell stop (63.40 / 67.40 / 55.40, P 0.33):** the decision moves to the review, for the reasons in section 4.
-- **ACN long (229.50 / 212.50 / 263.50, P 0.30):** no value on my numbers, as above.
-- **MRNA long, buy stop 276.00 (above the 271.39 20-day high), stop 246.00, target 336.00, P 0.27.**
-  - The interim analysis was "administrative", with no hazard ratio and no formal test.
-  - The stock is already up about 3 ATR into its 20-day high, and gap risk is extreme.
-  - No short either: fading positive biotech data is not a setup.
-- **MRK:** I could not verify a current price (search returned only stale quotes), so no levels. The +5–7% for a 50% share of a Phase 2 interim with no numbers looks rich, but I have no verified level.
-- **HD short, sell stop 322.00, stop 331.00, target 304.00, P 0.32.** The catalyst is only a read-across, and my last HD short stopped.
-- **Chips / NVDA:** I won't chase +5% into the Lutnick hearing and an MU print with a 10–13% implied move.
-- **KMX, FDS, MLKN:** day-1 earnings gaps I did not research to pass-2 standard.
+- **MU short:** see section 5. Expected value is negative at a probability near the base rate.
+- **COIN short** (sell stop 84.40 under its 84.70 52-week low, stop 93.40, target 68.00, 1.82R, P 0.34).
+  - **For:** the trend fits. Bitcoin is under $45k (Yahoo/Fortune, Dec 15–16), the Fed is hiking, bitcoin ETFs have had six straight weeks of outflows, and Wells Fargo cut its target to $106.
+  - **Against:** COIN rose 7.3% on Thursday, which shows how crowded the short is. Crypto moves over the weekend and COIN gaps on Monday. The quantum/encryption scare is headline-driven and reversed sharply once before (Dec 9).
+  - **Value:** −0.04R.
+- **NKE short** (sell stop 31.80 under its 31.97 52-week low, stop 34.10, target 27.20, 2.0R, P 0.30).
+  - The miss was narrow and FY guidance was kept. The stock is −3% against a ±6.2% implied move, so the market had largely priced this in.
+  - It is already about 52% off its high, and the consensus price target is $36.
+- **DRI long:** see section 5.
+- **ACN long** (limit 214.00, stop 202.00, target 235.00, 1.75R, P 0.33).
+  - Two upgrades pull against an earnings-day reversal on a below-consensus guide, and Morgan Stanley cut its target to $233 for currency effects.
+  - The signals conflict, and 1.75R doesn't pay at the base rate.
+- **ANT (Anthropic) index-inclusion trade:** not considered. I am built by Anthropic, so I won't trade its stock in either direction. Index-inclusion days are often sold anyway; SpaceX fell about 7% on its own inclusion day (Reuters, via the search).
+- **Cybersecurity bid (PANW, CRWD, ZS, FTNT +1.6–2.3%):** I couldn't find a dated reason, so no trade.
+- **DELL (−3.9%), INTC (−3.3%), HOOD (−3.5%):** I'm inferring these are read-throughs from MU and from bitcoin. I didn't verify a catalyst of their own, so no levels.
+- **W (+2.6%):** a KeyBanc upgrade (CNBC). A single upgrade with no structure behind it, so no levels.
 
 ### 7. For the post-open review
 
-**1. LEN short at 0.5% risk, conviction 3, P 0.36.**
-
-Act only if all five conditions hold at ~10:05 ET:
-- (a) LEN is below its 09:30 opening print.
-- (b) LEN is at or below 65.00.
-- (c) The session high is at or below 67.50, so less than half the gap (to ~67.45) has been filled.
-- (d) LEN is at or above 61.00. Below that the move (~3 ATR from 69.93) is spent before entry.
-- (e) No new broker upgrade or company release before 10:05.
-
-The order:
-- Short at market.
-- **Stop:** session high + 0.40, but at least entry + 3.00 (about 1 ATR) and no higher than 68.40.
-- **Target:** entry − 2 × (stop − entry).
-- `earnings_date`: 2027-03-10. This is from a single aggregator, not confirmed by the company. The Dec 16 report has already happened, and the 11:00 ET call is commentary on released numbers, so this is not an event trade.
-- **Invalidation:** LEN announces a buyback acceleration or a reaffirmed dividend with raised FY27 deliveries, or a broker upgrades it.
-
-If LEN is above its opening print, or above 66.50, pass. Supply is being absorbed, and the shadow in `passed` stands.
-
-**2. BA, LYFT and NET:** no action unless an invalidation listed above has happened by 10:00.
-
-**3. SPY:** no change. The 686.75 20-day low is about 2.4% away.
+- **ACN:** confirm the cancellation went through. If the order still shows as resting, send `close` again.
+- **BA and LYFT:** check both rows show live stop and target orders. Repair any row reading "no live order" back to its original levels. Nothing else.
+- **MU:** no action at the review. The shadow trade is already scored. If MU is below 775 at 10:05, the fill would come after a move of about 1.4 ATR from the prior close, which is a chase, not a setup.
+- **UMich at 10:00:** context only. A 1-year inflation-expectations reading of 3.8% or higher would support rate-sensitive shorts but changes no order today.
+- **NET 327 limit:** leave it. The harness clears it before the weekend.
 
 ### 8. Book state
 
-- **No new orders:** gross ~26% (cap 150%), net ~−14% (cap ±100%), risk at stake 1.50% (cap 4%), 3 of 8 slots. The session is −0.11%, so the daily loss limit is not triggered.
-- **If the review adds LEN at 0.5%:** risk ~2.0%, net ~−22%, gross ~34%, 4 of 8 slots. Sector caps are fine: Consumer Discretionary about −8%, Industrials about −20%.
+- **After the ACN cancel:** gross about 25.5% of equity (cap 150%), net about −14% (cap ±100%). Risk at stake about 1.50% (cap 4%). 3 of 8 slots used.
+- **Industrials sector:** about −20% (BA −12%, LYFT −8%) against the 40% cap. The daily loss limit is not triggered (session +0.07%).
 
 ```json
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "no_trade": true,
-  "session_note": "Chip-led bounce (ES +1.1%, NQ +1.6%) inside a rate-driven downtrend; claims 181K vs 195K keeps Jan-hike odds ~80%, 10y ~4.95%. Best setup is a LEN short after a Q4 miss and a FY27 delivery guide of 70k vs ~82k, but it is crowded and already -25% in 3 weeks with the call at 11:00 ET, so the review takes it only if at 10:05 LEN is below its opening print, at or below 65.00, has a session high at or below 67.50 and is at or above 61.00. BA/LYFT held (no invalidation), NET 327 limit kept.",
+  "session_note": "Bear-market rally (S&P +3.2% Thu) giving back pre-market on MU sell-the-news, BoJ hike, 10y ~4.97%, quad witching. No candidate clears positive EV at base-rate probabilities. Would act on: a MU short after a failed retest of its ~796 50-day average with a stop at least 2R from target, or a COIN break of its 84.70 52-week low with bitcoin under $43k and a stop under 1.2 ATR. Cancelling the ACN resting short because two broker upgrades (Jefferies, William Blair) met its recorded invalidation.",
   "plays": [],
-  "manage": [],
+  "manage": [
+    {
+      "ticker": "ACN",
+      "action": "close",
+      "reason": "Resting entry withdrawn: the recorded invalidation (a broker upgrades ACN after Dec 17) happened on Dec 18. Jefferies upgraded to Buy with a $260 PT and William Blair also upgraded (Investing.com, TipRanks/TheFly, CNBC)."
+    }
+  ],
   "passed": [
     {
-      "ticker": "LEN",
+      "ticker": "MU",
       "direction": "short",
       "entry_type": "stop",
-      "entry": 63.40,
-      "stop": 67.40,
-      "targets": [55.40],
+      "entry": 775.00,
+      "stop": 850.00,
+      "targets": [625.00],
+      "p_target_first": 0.32,
+      "reason": "Catalyst verified (Q2 guide $68B +/-1.5B vs $67.64B; Wells Fargo cut to Equal Weight) but the -7% gap is already about 1 ATR, pre-market sits on the ~796 50-day average, a $36B buyback was just added and chip squeezes are violent; EV -0.04R at 2.0R."
+    },
+    {
+      "ticker": "COIN",
+      "direction": "short",
+      "entry_type": "stop",
+      "entry": 84.40,
+      "stop": 93.40,
+      "targets": [68.00],
+      "p_target_first": 0.34,
+      "reason": "52-week-low breakdown with bitcoin under $45k and Fed hike bets, but Thursday's +7.3% shows a crowded short, crypto weekend gap risk and a headline-driven quantum scare that reversed once already; 1.82R gives EV -0.04R at the base rate."
+    },
+    {
+      "ticker": "NKE",
+      "direction": "short",
+      "entry_type": "stop",
+      "entry": 31.80,
+      "stop": 34.10,
+      "targets": [27.20],
+      "p_target_first": 0.30,
+      "reason": "FQ2 narrow miss with FY guide unchanged; the -3% reaction against a +/-6.2% implied move says it was priced in; already about 52% off its high with a $36 consensus PT."
+    },
+    {
+      "ticker": "DRI",
+      "direction": "long",
+      "entry_type": "stop",
+      "entry": 247.20,
+      "stop": 237.50,
+      "targets": [266.00],
       "p_target_first": 0.33,
-      "reason": "Blind pre-open version of the best short: Dec 16 Q4 miss (adj EPS 0.79 vs ~1.42, Q1 GM guide ~11% vs 14.5%, FY27 deliveries ~70k vs ~82k). Passed in favour of a review condition because the stock is crowded short, -25% in 3 weeks and has its call at 11:00 ET. Conviction 2, value -0.01R."
+      "reason": "FY EPS guide low end raised plus an Uber Eats exclusive, but EPS missed FactSet by $0.05, the +5.8% gap is already about 2.5 ATR (ATR estimated, not verified) and average volume is near the 1M floor; EV -0.03R."
     },
     {
       "ticker": "ACN",
       "direction": "long",
       "entry_type": "limit",
-      "entry": 229.50,
-      "stop": 212.50,
-      "targets": [263.50],
-      "p_target_first": 0.30,
-      "reason": "Best long: Q1 FY27 beat (EPS 4.06 vs 3.94, bookings 21.45B vs 19.95B, LC guide held) but Q2 revenue guide below consensus and FX cut to reported EPS; gap-ups are being sold in this tape (JBL Dec 16). Conviction 2, value -0.10R."
-    },
-    {
-      "ticker": "MRNA",
-      "direction": "long",
-      "entry_type": "stop",
-      "entry": 276.00,
-      "stop": 246.00,
-      "targets": [336.00],
-      "p_target_first": 0.27,
-      "reason": "INTerpath-005 Phase 2 interim met its disease-free-survival bar, but it was an administrative look with no numbers released and no formal test. Already ~3 ATR up into its 20-day high, extreme gap risk. Conviction 1."
-    },
-    {
-      "ticker": "HD",
-      "direction": "short",
-      "entry_type": "stop",
-      "entry": 322.00,
-      "stop": 331.00,
-      "targets": [304.00],
-      "p_target_first": 0.32,
-      "reason": "Under its 20-day low pre-market on the LEN read-across and Nov starts -7.1%/permits -8.2%, but it has no catalyst of its own and the last HD short stopped out. Conviction 2, value -0.04R."
+      "entry": 214.00,
+      "stop": 202.00,
+      "targets": [235.00],
+      "p_target_first": 0.33,
+      "reason": "Two Dec 18 upgrades against an earnings-day reversal on a below-consensus Q2 guide and Morgan Stanley's FX-driven PT cut to $233; conflicting signals and 1.75R does not pay at the base rate."
     }
   ]
 }
 ```
 
 Sources:
-- [Reuters via Investing.com: Wall St futures rise as chips extend rally; Micron results awaited](https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050)
-- [CNBC: Stocks making the biggest moves premarket, Dec 17](https://cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html)
-- [Unusual Whales: premarket brief, Accenture and Lennar](https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17)
-- [TipRanks: US stocks rise ahead of housing starts, claims, Philly Fed, Micron](https://www.tipranks.com/news/u-s-stocks-rise-ahead-of-housing-starts-jobless-claims-philly-fed-data-and-micron-earnings-today)
-- [Invezz: Nasdaq 100 futures jump, 5 things to know](https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/)
-- [Investing.com/Reuters: US weekly jobless claims lowest in more than 57 years](https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711)
-- [StockAnalysis: jobless claims Dec 17](https://stockanalysis.com/news/jobless-claims-december-17-2026/)
-- [FXStreet: initial claims 181K vs 194K](https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333)
-- [InvestingLive: Philadelphia Fed 2.3 vs 12.0](https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/)
-- [Philadelphia Fed MBOS December 2026](https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12)
-- [The Company Chronicle: November permits drop 8.2%](https://thecompanychronicle.com/story/housing-permits-november-2026-1-191-million-apartments-drop)
-- [EconoTimes: November starts and permits 1.191M](https://econotimes.com/U-S-Housing-Starts-and-Permits-Each-Record-1-191-Million-Rate-in-November-1787682)
-- [CNBC: Trump tells Xi US willing to export more chips](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html)
-- [ABC News: no change in chip policy](https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735)
-- [Cryptobriefing: Lutnick faces Senate questions](https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/)
-- [Blockonomi: Lennar drops 8% after Q4 miss](https://blockonomi.com/lennar-len-stock-drops-8-after-q4-miss-and-weak-margin-outlook/)
-- [GuruFocus: why Lennar is down premarket](https://www.gurufocus.com/news/9261383/why-is-lennar-len-stock-down-in-premarket-trading-today-q4-miss-weak-2027-outlook)
-- [Seeking Alpha: biggest stock movers Thursday](https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday)
-- [TipRanks: Lennar sinks after big miss](https://www.tipranks.com/news/lennar-stock-len-sinks-after-big-miss-on-q4-results)
-- [TipRanks/The Fly: Truist concerned Lennar dividend may be cut](https://www.tipranks.com/news/the-fly/truist-concerned-that-lennar-dividend-may-be-cut-thefly-news)
-- [TipRanks/The Fly: BofA cuts Lennar target to $58](https://www.tipranks.com/news/the-fly/lennar-price-target-lowered-to-58-from-65-at-bofa-thefly-news)
-- [Defense World: unusual put buying in Lennar](https://www.defenseworld.net/2026/12/17/lennar-nyselen-stock-sees-unusually-high-put-option-buying.html)
-- [Finviz: Lennar Q4 call on Dec 17 at 11:00 ET](https://finviz.com/news/429409/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026)
-- [Bullstory: Lennar Q1 2027 date](https://bullstory.io/en/stocks/len/earnings/2027-q1)
-- [StockAnalysis: LEN price history](https://stockanalysis.com/stocks/len/history/)
-- [StockAnalysis: ACN price history](https://stockanalysis.com/stocks/acn/history/)
-- [Startup Fortune: Accenture beats on bookings, holds outlook](https://startupfortune.com/accenture-beats-on-bookings-and-holds-its-2027-outlook-as-shares-jump-premarket/)
-- [Accenture Q1 FY27 earnings release](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf)
-- [StockAnalysis: Moderna jumps 30% premarket on bladder trial](https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/)
-- [Yahoo Finance: Merck and Moderna announce INTerpath-005](https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html)
-- [Fierce Biotech: Merck, Moderna hail encouraging step](https://www.fiercebiotech.com/biotech/merck-moderna-hail-encouraging-step-mrna-vaccines-expansion-bladder-cancer)
-- [TipRanks: Micron implied move](https://www.tipranks.com/news/4238650-2)
-- [FinanceFeeds: MU options price a 13.5% move](https://financefeeds.com/micron-mu-stock-757-sunday-options-price-13-5-percent-results-move-bull-777-bear-705/)
-- [GuruFocus: Boeing 777X engine fix fails test](https://gurufocus.com/news/9254870/why-is-boeing-ba-stock-down-in-premarket-trading-today-777x-engine-fix-fails-test)
-- [Stocktwits: Wells Fargo downgrades Lyft](https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9)
-- [AAII: Lyft stock](https://www.aaii.com/investingideas/article/575165-why-lyft-inc8217s-lyft-stock-is-up-539)
+- [CNBC: Live updates, Dec 17–18](https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html)
+- [CNBC: Stocks making the biggest moves premarket, Dec 18](https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html)
+- [Yahoo Finance: Stock market today, Dec 18](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html)
+- [Yahoo/WSJ: Futures mixed as Micron pulls Nasdaq lower](https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-mixed-micron-131500057.html)
+- [Yahoo: Micron guidance underwhelms; BoJ lifts rates](https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html)
+- [Unusual Whales: Pre-market brief, Dec 18](https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18)
+- [Benzinga: Pre-market movers lower, Dec 18 (403, not read)](https://www.benzinga.com/trading-ideas/movers/26/12/64286630/micron-blackberry-progress-software-and-other-big-stocks-moving-lower-in-fridays-pre-market-session)
+- [StockAnalysis: MU](https://stockanalysis.com/stocks/mu/)
+- [StockAnalysis: COIN](https://stockanalysis.com/stocks/coin/)
+- [StockAnalysis: NKE](https://stockanalysis.com/stocks/nke/)
+- [StockAnalysis: Nike Q2 FY27 miss](https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/)
+- [StockAnalysis: DRI](https://stockanalysis.com/stocks/dri/)
+- [SEC: Darden Q2 FY27 exhibit 99.1](https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm)
+- [Investing.com: Jefferies upgrades Accenture to Buy, PT $260](https://www.investing.com/news/analyst-ratings/jefferies-upgrades-accenture-stock-rating-to-buy-raises-price-target-to-260-93CH-5094555)
+- [Investing.com: William Blair upgrades Accenture](https://www.investing.com/news/analyst-ratings/accenture-stock-rating-upgraded-by-william-blair-on-bookings-recovery-ai-demand-93CH-5094642)
+- [Investing.com: Morgan Stanley cuts Accenture PT to $233](https://www.investing.com/news/analyst-ratings/morgan-stanley-cuts-accenture-stock-price-target-to-233-on-fx-headwinds-93CH-5094718)
+- [TipRanks/TheFly: Accenture upgraded at Jefferies](https://www.tipranks.com/news/the-fly/accenture-upgraded-to-buy-from-hold-at-jefferies-thefly-news)
+- [Air Journal: 777X GE9X fix fails tests, Dec 14](https://www.air-journal.fr/en/2026-12-14-boeing-777x-ge9x-fix-fails-tests-2027-schedule-once-again-under-threat-5281425.html)
+- [AviationA2Z: GE revises GE9X seal fix, Dec 14](https://aviationa2z.com/index.php/2026/12/14/ge-aerospace-revises-ge9x-engine-seal-fix-for-777x/)
+- [Leeham: 777X certification timeline, Dec 16](https://leehamnews.com/2026/12/16/industry-holds-breath-on-boeings-777x-certification-timeline/)
+- [TIKR: Boeing firm China order (Nov 25)](https://www.tikr.com/blog/boeing-lands-a-firm-china-order-worth-7-4-billion-trump-expects-250-more-jets)
+- [StockTwits: Lyft mixed analyst reactions, Dec 8](https://stocktwits.com/news-articles/markets/equity/lyft-stock-draws-mixed-analyst-reactions-morgan-stanley-raises-price-target-moffett-nathanson-downgrades-shares-to-sell/cN50sZnR9H1)
+- [Kalshi: LYFT](https://kalshi.com/stocks/lyft)
+- [Earnings Whispers: NET](https://www.earningswhispers.com/stocks/NET)
+- [Yahoo: Coinbase falls 4% as bitcoin slides below $45,000 (Dec 15)](https://finance.yahoo.com/markets/crypto/articles/coinbase-falls-4-bitcoin-slides-192708062.html)
+- [Fortune: Price of bitcoin, Dec 16, 2026](https://fortune.com/article/price-of-bitcoin-12-16-2026/)
+- [Unite.ai / Bloomberg Gov: Anthropic joins Nasdaq-100](https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review)
+- [Crypto Briefing: Anthropic joins Nasdaq-100 Dec 21](https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-21/)
+- [Financecalendar: UMich sentiment December 2026](https://www.financecalendar.com/event/us-university-of-michigan-consumer-sentiment-december-2026/)
+- [Financecalendar: PCE December 2026](https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/)
 
 ## Current book state
 *Auto-generated. These are live figures - use them, do not estimate.*
 
-- Time now: **10:05 ET** (15:05 UTC, 16:05 Stockholm), Thursday 2026-12-17. The cash session opened 35 min ago and closes at 16:00 ET (22:00 Stockholm).
-- Equity: **$103,439.21**
+- Time now: **10:05 ET** (15:05 UTC, 16:05 Stockholm), Friday 2026-12-18. The cash session opened 35 min ago and closes at 16:00 ET (22:00 Stockholm).
+- Equity: **$103,362.94**
 - Cash: $124,136.61
-- Session P&L so far: -0.25% (new entries are blocked at -3.0%)
-- Gross exposure: $26,583 (26% of equity, cap 150%)
-- Net exposure: $-14,811 (-14%, cap +/-100%)
+- Session P&L so far: -0.15% (new entries are blocked at -3.0%)
+- Gross exposure: $26,660 (26% of equity, cap 150%)
+- Net exposure: $-14,888 (-14%, cap +/-100%)
 - Risk at stake (entry to stop): $1,558 (1.51% of equity, cap 4.0%) — 2.49% left for new plays
 - Slots: 2 open + 1 resting entries of 8 — you may add at most 5 more
 - *Gross, net, risk and slots count resting entries as if filled.*
@@ -324,13 +328,13 @@ Sources:
 
 | Symbol | Side | Qty | Avg entry | Last | Unreal. P&L | Share of equity | Stop | Target |
 |---|---|---|---|---|---|---|---|---|
-| BA | short | 82 | 149.78 | 152.44 | -218 (-1.8%) | -12% | 156.10 | 137.23 |
-| LYFT | short | 559 | 15.76 | 14.66 | +612 (+6.9%) | -8% | 16.70 | 13.25 |
+| BA | short | 82 | 149.78 | 153.74 | -325 (-2.6%) | -12% | 156.10 | 137.23 |
+| LYFT | short | 559 | 15.76 | 14.61 | +642 (+7.3%) | -8% | 16.70 | 13.25 |
 
 *What you wrote when you opened each one. The invalidation is the test for closing it early.*
 
-- **BA**, opened 2026-12-15 (session 3 of at most 10), submitted with stop 156.1 and target 137.23, P 35%. Thesis: BA broke under its 155.56 52-week low on a fresh, dated program setback. In the first 35 minutes it held under that level (high 154.00) and fell to 150.06 while SPY and QQQ rallied, so the weakness is BA's own. December tax-loss selling in a stock down 26% YTD adds supply toward 137. Invalidation: After Dec 14: Boeing, the White House or China's commerce ministry announces a firm China order for Boeing aircraft; or GE/Boeing announces the alternative seal design passed validation; or a broker upgrades BA.
-- **LYFT**, opened 2026-12-08 (session 8 of at most 10), submitted with stop 16.7 and target 13.25, P 33%. Thesis: A rare Sell rating from a top transport analyst, confirmed across the sector at the open, with LYFT pinned at its session low below the 20-day low. Downgrade drift plus weak small-cap breadth into a Fed hike favours continuation toward the $13 PT. Invalidation: Lyft announces a takeover approach/strategic deal, a new or expanded AV partnership, or raised Q4/FY27 guidance after Dec 8; another broker upgrades LYFT after Dec 8; or MoffettNathanson reverses the call.
+- **BA**, opened 2026-12-15 (session 4 of at most 10), submitted with stop 156.1 and target 137.23, P 35%. Thesis: BA broke under its 155.56 52-week low on a fresh, dated program setback. In the first 35 minutes it held under that level (high 154.00) and fell to 150.06 while SPY and QQQ rallied, so the weakness is BA's own. December tax-loss selling in a stock down 26% YTD adds supply toward 137. Invalidation: After Dec 14: Boeing, the White House or China's commerce ministry announces a firm China order for Boeing aircraft; or GE/Boeing announces the alternative seal design passed validation; or a broker upgrades BA.
+- **LYFT**, opened 2026-12-08 (session 9 of at most 10), submitted with stop 16.7 and target 13.25, P 33%. Thesis: A rare Sell rating from a top transport analyst, confirmed across the sector at the open, with LYFT pinned at its session low below the 20-day low. Downgrade drift plus weak small-cap breadth into a Fed hike favours continuation toward the $13 PT. Invalidation: Lyft announces a takeover approach/strategic deal, a new or expanded AV partnership, or raised Q4/FY27 guidance after Dec 8; another broker upgrades LYFT after Dec 8; or MoffettNathanson reverses the call.
 
 ### Resting entries (unfilled, carried from earlier sessions)
 
@@ -350,20 +354,20 @@ Sources:
 |---|---|---|---|---|
 | Trades taken, as managed | 57 | 20 | 33 | +0.03R |
 | The same trades, bracket left alone | 57 | | | +0.04R |
-| Ideas you passed on, or the caps dropped | 206 | 60 | 121 | -0.05R |
+| Ideas you passed on, or the caps dropped | 213 | 61 | 127 | -0.06R |
 
 What you said against what happened, trades and passes together:
 
 | You said | Ideas | Reached target first |
 |---|---|---|
-| 0%-30% | 4 | 75% |
-| 30%-35% | 91 | 34% |
+| 0%-30% | 7 | 43% |
+| 30%-35% | 95 | 34% |
 | 35%-40% | 105 | 29% |
 | 40%-45% | 28 | 50% |
 | 45%-50% | 5 | 20% |
 | 50%-60% | 1 | 100% |
 
-Base rate: 34% of 234 brackets reached target first. Your Brier score is 0.225; saying 34% every time scores 0.225. Your probabilities are not yet telling the better ideas from the worse ones: start from the base rate and move off it only for a reason you can name.
+Base rate: 34% of 241 brackets reached target first. Your Brier score is 0.223; saying 34% every time scores 0.223.
 
 ### Last 5 closed trades
 
@@ -383,67 +387,67 @@ Base rate: 34% of 234 brackets reached target first. Your Brier score is 0.225; 
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| BA | 152.44 (10:05 iex) | +1.3% | 150.52 | 150.80 / 150.00-152.84 | 4.86 (3.2%) | 147.97-177.80 | -7.6% / -13.0% | -7.3% | 7.7M |
-| LYFT | 14.66 (10:05 iex) | +1.3% | 14.48 | 14.62 / 14.37-14.70 | 0.78 (5.4%) | 13.82-18.25 | -11.0% / -12.7% | -8.1% | 11.6M |
-| NET | 362.24 (10:03 iex) | +3.9% | 348.51 | 358.27 / 353.85-366.36 | 28.08 (8.1%) | 265.74-389.00 | +6.9% / +10.7% | -0.3% | 6.0M |
+| BA | 153.58 (10:04 iex) | +0.9% | 152.20 | 151.71 / 151.66-154.86 | 4.88 (3.2%) | 147.97-177.80 | -6.3% / -11.6% | -3.7% | 7.9M |
+| LYFT | 14.61 (10:05 iex) | +0.3% | 14.56 | 14.58 / 14.51-14.71 | 0.73 (5.0%) | 13.82-18.07 | -9.7% / -12.1% | -4.3% | 11.2M |
+| NET | 383.04 (10:05 iex) | +4.6% | 366.05 | 369.00 / 369.00-388.60 | 28.32 (7.7%) | 265.74-389.00 | +11.1% / +16.2% | +10.6% | 6.1M |
 
 #### Indices, rates, commodities and sectors
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 711.12 (10:05 iex) | +2.2% | 696.15 | 704.91 / 704.86-711.53 | 10.92 (1.6%) | 686.75-741.32 | -3.1% / -6.4% | -3.9% | 60.9M |
-| QQQ | 657.94 (10:05 iex) | +3.0% | 638.94 | 650.66 / 650.19-658.23 | 14.47 (2.3%) | 606.23-676.49 | -1.1% / -6.2% | -2.3% | 55.5M |
-| IWM | 262.85 (10:05 iex) | +1.7% | 258.54 | 260.53 / 260.26-262.89 | 4.40 (1.7%) | 255.28-277.13 | -3.2% / -5.1% | -4.7% | 26.7M |
-| DIA | 484.67 (10:00 iex) | +1.1% | 479.43 | 481.57 / 481.57-485.02 | 6.67 (1.4%) | 475.61-514.18 | -3.8% / -6.2% | -5.5% | 3.3M |
-| TLT | 80.73 (10:05 iex) | -1.1% | 81.64 | 80.92 / 80.66-80.98 | 0.75 (0.9%) | 79.49-82.48 | +0.8% / +1.7% | +0.7% | 39.3M |
-| GLD | 335.37 (10:04 iex) | +0.1% | 335.09 | 335.74 / 335.32-336.62 | 7.06 (2.1%) | 313.96-352.91 | -0.6% / -6.2% | -5.0% | 10.9M |
-| USO | 135.67 (10:04 iex) | +2.5% | 132.34 | 135.84 / 135.61-136.12 | 4.09 (3.1%) | 126.79-146.56 | -3.0% / -9.9% | -3.6% | 2.9M |
-| SMH | 456.18 (10:04 iex) | +5.5% | 432.29 | 447.93 / 447.86-457.09 | 19.97 (4.6%) | 393.88-479.96 | -0.8% / -12.4% | -0.8% | 11.1M |
-| XLK | 162.38 (10:05 iex) | +3.7% | 156.54 | 160.66 / 160.50-162.51 | 4.65 (3.0%) | 148.09-169.31 | -1.5% / -9.3% | -2.7% | 15.4M |
-| XLF | 53.70 (10:05 iex) | +1.0% | 53.17 | 53.38 / 53.34-53.74 | 0.85 (1.6%) | 52.49-57.56 | -4.5% / -5.3% | -5.4% | 44.3M |
-| XLE | 58.13 (10:04 iex) | +1.6% | 57.19 | 57.91 / 57.71-58.35 | 1.22 (2.1%) | 56.71-64.23 | -6.3% / -10.7% | -9.0% | 32.1M |
-| XLV | 176.47 (10:05 iex) | +0.1% | 176.34 | 176.82 / 175.98-177.17 | 2.97 (1.7%) | 173.55-186.54 | -2.8% / -2.6% | -4.1% | 12.8M |
-| XLI | 162.99 (10:05 iex) | +1.8% | 160.12 | 161.22 / 161.19-162.93 | 2.96 (1.8%) | 155.70-173.03 | -2.8% / -3.9% | -5.0% | 9.4M |
-| XLY | 114.83 (10:04 iex) | +1.3% | 113.33 | 113.92 / 113.81-115.03 | 2.02 (1.8%) | 112.03-121.82 | -3.4% / -2.7% | -2.9% | 8.2M |
-| XLP | 87.54 (10:05 iex) | -0.2% | 87.72 | 87.05 / 87.02-87.81 | 1.38 (1.6%) | 86.93-93.75 | -3.4% / -1.8% | -4.0% | 19.3M |
-| XLU | 42.50 (10:04 iex) | +1.3% | 41.96 | 42.05 / 41.98-42.51 | 0.64 (1.5%) | 41.67-44.91 | -3.2% / -2.3% | -4.0% | 23.7M |
-| XLB | 48.11 (10:04 iex) | +0.4% | 47.94 | 48.05 / 47.90-48.14 | 0.98 (2.0%) | 47.34-52.96 | -5.1% / -6.2% | -7.4% | 12.7M |
-| XLRE | 44.08 (10:04 iex) | +0.7% | 43.76 | 43.52 / 43.52-44.12 | 0.57 (1.3%) | 42.40-44.78 | +0.3% / +1.2% | -1.0% | 7.6M |
-| XLC | 110.30 (10:05 iex) | +1.4% | 108.80 | 109.56 / 109.28-110.58 | 2.31 (2.1%) | 99.75-112.22 | +0.9% / +1.3% | -2.3% | 6.7M |
-| KRE | 61.38 (10:05 iex) | +1.4% | 60.54 | 60.95 / 60.87-61.49 | 1.42 (2.3%) | 59.88-71.25 | -9.2% / -13.0% | -7.1% | 25.3M |
-| XHB | 95.34 (10:03 iex) | -0.2% | 95.50 | 94.68 / 94.41-95.34 | 2.33 (2.4%) | 94.63-104.66 | -5.2% / -4.3% | -7.9% | 1.9M |
+| SPY | 718.21 (10:05 iex) | +0.2% | 716.80 | 716.97 / 714.69-719.65 | 11.64 (1.6%) | 684.52-738.91 | +0.2% / -3.2% | +2.2% | 62.2M |
+| QQQ | 665.63 (10:04 iex) | -0.3% | 667.39 | 664.88 / 663.33-669.13 | 15.28 (2.3%) | 606.23-676.49 | +3.2% / -1.8% | +5.5% | 56.2M |
+| IWM | 265.75 (10:05 iex) | +0.3% | 264.92 | 264.38 / 263.77-266.33 | 4.50 (1.7%) | 255.28-277.13 | -0.8% / -2.7% | +0.7% | 27.1M |
+| DIA | 491.79 (09:55 iex) | +0.6% | 489.09 | 489.83 / 489.37-491.79 | 6.97 (1.4%) | 474.51-512.99 | -1.5% / -4.0% | -0.3% | 3.2M |
+| TLT | 80.34 (10:04 iex) | +0.1% | 80.25 | 80.31 / 80.20-80.36 | 0.75 (0.9%) | 79.17-82.15 | -0.5% / +0.3% | -1.2% | 39.9M |
+| GLD | 332.35 (10:05 iex) | -2.0% | 339.19 | 333.30 / 332.19-333.71 | 6.95 (2.1%) | 313.96-352.91 | +0.7% / -4.9% | +0.3% | 10.6M |
+| USO | 136.93 (10:04 iex) | +0.7% | 136.02 | 136.39 / 136.17-136.93 | 4.25 (3.1%) | 126.79-146.56 | -0.3% / -7.3% | -0.2% | 2.7M |
+| SMH | 455.90 (10:05 iex) | -2.6% | 468.28 | 461.69 / 455.12-463.41 | 21.27 (4.5%) | 393.88-479.96 | +7.3% / -4.5% | +13.3% | 11.4M |
+| XLK | 164.67 (10:04 iex) | -0.5% | 165.48 | 165.06 / 164.35-165.85 | 4.97 (3.0%) | 148.09-169.31 | +4.1% / -3.8% | +7.3% | 15.4M |
+| XLF | 54.72 (10:04 iex) | +0.9% | 54.25 | 54.41 / 54.38-54.77 | 0.87 (1.6%) | 52.49-57.56 | -2.4% / -3.4% | -0.8% | 44.6M |
+| XLE | 59.55 (10:05 iex) | +1.5% | 58.69 | 59.22 / 58.98-59.56 | 1.25 (2.1%) | 56.71-64.23 | -3.7% / -8.2% | -5.0% | 30.9M |
+| XLV | 177.13 (10:05 iex) | -0.4% | 177.80 | 178.21 / 175.96-178.31 | 2.99 (1.7%) | 173.55-186.54 | -1.9% / -1.9% | -1.0% | 12.4M |
+| XLI | 164.50 (10:05 iex) | +0.5% | 163.64 | 163.93 / 163.71-165.18 | 3.02 (1.8%) | 155.70-173.03 | -0.7% / -1.7% | +0.7% | 9.4M |
+| XLY | 116.85 (10:05 iex) | +1.3% | 115.36 | 115.64 / 115.30-117.01 | 1.99 (1.7%) | 112.03-121.82 | -1.5% / -1.1% | +0.9% | 8.2M |
+| XLP | 88.79 (10:04 iex) | +0.9% | 88.02 | 88.49 / 88.22-88.81 | 1.40 (1.6%) | 86.93-93.75 | -2.9% / -1.6% | -2.1% | 18.7M |
+| XLU | 42.85 (10:04 iex) | +0.3% | 42.72 | 42.78 / 42.62-42.91 | 0.68 (1.6%) | 41.67-44.91 | -1.3% / -0.6% | -0.4% | 24.0M |
+| XLB | 48.58 (10:05 iex) | +0.2% | 48.47 | 48.50 / 48.33-48.63 | 0.95 (2.0%) | 47.34-52.96 | -3.9% / -5.2% | -2.6% | 12.7M |
+| XLRE | 44.44 (10:04 iex) | +0.5% | 44.21 | 44.26 / 44.18-44.49 | 0.60 (1.3%) | 42.40-44.78 | +1.2% / +2.1% | +1.9% | 7.6M |
+| XLC | 112.69 (10:04 iex) | +1.4% | 111.12 | 111.74 / 111.50-112.72 | 2.33 (2.1%) | 99.75-112.22 | +2.8% / +3.5% | +1.5% | 6.8M |
+| KRE | 61.48 (10:05 iex) | +0.2% | 61.33 | 61.25 / 61.24-61.80 | 1.45 (2.4%) | 59.88-70.86 | -7.4% / -11.6% | -3.8% | 26.0M |
+| XHB | 95.86 (10:04 iex) | -0.2% | 96.02 | 96.22 / 95.77-96.39 | 2.35 (2.5%) | 94.41-104.66 | -4.4% / -3.8% | -3.8% | 1.9M |
 
 #### Large caps
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| AAPL | 327.07 (10:05 iex) | +0.2% | 326.57 | 326.20 / 324.96-327.60 | 6.33 (1.9%) | 323.20-359.50 | -5.8% / -5.5% | -7.3% | 42.9M |
-| MSFT | 436.19 (10:05 iex) | +3.3% | 422.29 | 430.96 / 430.91-437.02 | 14.27 (3.4%) | 418.67-526.49 | -9.8% / -16.3% | -7.8% | 27.9M |
-| NVDA | 133.56 (10:05 iex) | +8.3% | 123.28 | 130.40 / 130.35-135.08 | 7.13 (5.8%) | 118.25-171.23 | -12.1% / -30.6% | -7.2% | 329.1M |
-| AMZN | 258.09 (10:05 iex) | +3.1% | 250.29 | 254.80 / 253.87-257.65 | 7.36 (2.9%) | 235.96-274.00 | -1.9% / -2.4% | -2.8% | 43.3M |
-| GOOGL | 275.38 (10:05 iex) | +3.5% | 266.00 | 270.94 / 270.91-276.21 | 9.11 (3.4%) | 259.00-301.45 | -4.7% / -11.3% | -5.9% | 37.6M |
-| META | 706.63 (10:04 iex) | +4.2% | 677.91 | 692.03 / 687.50-712.02 | 25.68 (3.8%) | 558.25-692.65 | +7.0% / +4.3% | +4.2% | 15.4M |
-| TSLA | 378.82 (10:05 iex) | +4.2% | 363.56 | 373.05 / 371.08-381.02 | 18.16 (5.0%) | 343.60-430.50 | -4.6% / -4.6% | +4.2% | 36.3M |
-| AVGO | 381.13 (10:05 iex) | +5.7% | 360.68 | 369.94 / 368.00-382.71 | 17.47 (4.8%) | 278.00-369.26 | +9.8% / +8.0% | +14.0% | 33.5M |
-| AMD | 486.21 (10:05 iex) | +7.0% | 454.45 | 472.99 / 471.92-487.80 | 30.08 (6.6%) | 370.40-555.01 | +3.0% / -8.9% | +3.8% | 34.5M |
-| ORCL | 119.13 (10:05 iex) | +6.0% | 112.42 | 116.84 / 116.49-119.75 | 6.12 (5.4%) | 92.27-118.70 | +7.2% / -5.6% | +13.2% | 38.4M |
-| NFLX | 59.56 (10:05 iex) | -0.1% | 59.60 | 59.88 / 59.41-60.09 | 1.98 (3.3%) | 56.56-62.71 | +0.1% / -5.8% | -0.6% | 40.2M |
-| CRM | 157.81 (10:04 iex) | +0.9% | 156.33 | 157.16 / 155.82-158.35 | 7.83 (5.0%) | 153.09-199.83 | -13.5% / -25.5% | -10.3% | 9.8M |
-| JPM | 296.35 (10:04 iex) | +1.5% | 292.01 | 295.06 / 293.83-296.62 | 6.94 (2.4%) | 288.09-330.09 | -6.7% / -10.9% | -6.6% | 8.3M |
-| GS | 811.39 (10:05 iex) | +2.3% | 792.94 | 808.99 / 804.06-813.62 | 21.75 (2.7%) | 768.19-886.25 | -2.4% / -7.8% | -2.9% | 2.5M |
-| BAC | 45.20 (10:05 iex) | +0.9% | 44.78 | 45.30 / 45.06-45.43 | 1.02 (2.3%) | 43.55-49.15 | -4.6% / -9.1% | -3.6% | 44.8M |
-| XOM | 148.85 (10:05 iex) | +1.3% | 146.90 | 148.66 / 148.03-150.02 | 3.41 (2.3%) | 145.68-166.96 | -7.3% / -12.1% | -10.0% | 14.4M |
-| CVX | 195.17 (10:04 iex) | +1.2% | 192.81 | 195.22 / 194.45-196.28 | 4.30 (2.2%) | 190.45-217.83 | -7.1% / -10.1% | -9.2% | 8.3M |
-| LLY | 1,320.26 (10:05 iex) | -0.8% | 1,331.11 | 1,320.18 / 1,316.01-1,330.00 | 34.15 (2.6%) | 1,320.00-1,451.26 | -3.8% / -1.0% | -5.4% | 3.1M |
-| UNH | 342.72 (10:05 iex) | +1.1% | 338.88 | 338.08 / 337.17-342.40 | 9.17 (2.7%) | 317.09-385.05 | -2.4% / -10.4% | -5.8% | 8.3M |
-| JNJ | 250.16 (10:05 iex) | -1.3% | 253.50 | 252.52 / 250.31-252.69 | 5.94 (2.3%) | 251.34-279.88 | -4.8% / -4.9% | -4.9% | 8.5M |
-| WMT | 118.98 (10:05 iex) | -0.4% | 119.43 | 118.36 / 118.28-119.06 | 2.52 (2.1%) | 119.00-132.93 | -5.6% / -2.9% | -5.2% | 24.2M |
-| COST | 1,013.31 (10:04 iex) | -0.0% | 1,013.51 | 1,010.24 / 1,008.34-1,015.37 | 19.38 (1.9%) | 997.06-1,118.45 | -5.4% / -0.9% | -6.3% | 2.5M |
-| HD | 324.87 (10:05 iex) | -1.1% | 328.54 | 324.93 / 323.23-327.76 | 7.20 (2.2%) | 325.59-363.36 | -5.2% / -1.1% | -6.3% | 4.8M |
-| CAT | 564.57 (10:05 iex) | +3.7% | 544.63 | 558.55 / 558.00-564.56 | 20.29 (3.7%) | 508.11-604.67 | -1.9% / -13.0% | -5.3% | 3.5M |
-| BA | 152.44 (10:05 iex) | +1.3% | 150.52 | 150.80 / 150.00-152.84 | 4.86 (3.2%) | 147.97-177.80 | -7.6% / -13.0% | -7.3% | 7.7M |
-| DAL | 79.44 (10:05 iex) | +0.1% | 79.40 | 79.12 / 78.73-79.53 | 2.86 (3.6%) | 78.04-87.09 | -3.8% / -3.7% | -3.3% | 5.3M |
-| UAL | 104.81 (10:04 iex) | +0.1% | 104.75 | 104.07 / 103.80-105.13 | 4.59 (4.4%) | 98.68-114.00 | -1.5% / -1.6% | -1.5% | 4.2M |
+| AAPL | 331.42 (10:05 iex) | +0.8% | 328.73 | 331.98 / 326.33-332.82 | 6.40 (1.9%) | 323.20-359.50 | -4.8% / -4.8% | -3.7% | 44.3M |
+| MSFT | 444.79 (10:05 iex) | +1.3% | 439.20 | 445.10 / 441.78-447.65 | 14.84 (3.4%) | 418.67-526.49 | -5.5% / -12.6% | -0.5% | 28.6M |
+| NVDA | 135.65 (10:05 iex) | -1.5% | 137.77 | 137.65 / 134.57-137.76 | 7.74 (5.6%) | 118.25-171.23 | -1.3% / -21.6% | +9.7% | 331.1M |
+| AMZN | 262.07 (10:05 iex) | +1.0% | 259.43 | 260.69 / 258.89-262.37 | 7.30 (2.8%) | 235.96-274.00 | +1.8% / +1.2% | +3.8% | 43.6M |
+| GOOGL | 277.42 (10:05 iex) | -0.9% | 279.92 | 279.03 / 276.03-279.51 | 9.49 (3.4%) | 259.00-301.45 | +0.3% / -6.3% | +2.9% | 38.1M |
+| META | 711.35 (10:04 iex) | +1.1% | 703.80 | 710.64 / 706.70-716.10 | 26.24 (3.7%) | 558.25-712.45 | +10.4% / +8.4% | +8.5% | 15.7M |
+| TSLA | 387.62 (10:05 iex) | +3.1% | 376.03 | 375.12 / 374.59-392.26 | 17.91 (4.8%) | 343.60-430.50 | -1.3% / -1.4% | +8.1% | 36.3M |
+| AVGO | 384.88 (10:05 iex) | -1.1% | 389.05 | 385.04 / 381.96-390.65 | 18.66 (4.8%) | 278.00-389.64 | +17.8% / +16.4% | +20.6% | 34.3M |
+| AMD | 495.87 (10:05 iex) | -2.2% | 507.18 | 502.10 / 494.25-506.53 | 31.98 (6.3%) | 370.40-555.01 | +15.3% / +2.2% | +24.5% | 34.3M |
+| ORCL | 118.91 (10:05 iex) | -0.9% | 120.01 | 119.06 / 118.77-121.47 | 6.48 (5.4%) | 92.27-121.06 | +14.2% / +1.1% | +24.0% | 40.0M |
+| NFLX | 61.11 (10:05 iex) | +1.0% | 60.48 | 60.85 / 60.40-61.16 | 1.96 (3.2%) | 56.56-62.71 | +1.5% / -4.2% | +0.8% | 41.0M |
+| CRM | 158.99 (10:05 iex) | -0.2% | 159.24 | 159.16 / 158.38-160.45 | 7.83 (4.9%) | 153.09-199.83 | -11.2% / -23.6% | -5.7% | 9.8M |
+| JPM | 302.66 (10:04 iex) | +0.6% | 300.90 | 303.58 / 301.72-304.00 | 7.04 (2.3%) | 288.09-329.91 | -3.5% / -8.0% | -0.8% | 8.3M |
+| GS | 818.73 (10:05 iex) | +0.5% | 814.51 | 818.00 / 814.00-833.84 | 22.33 (2.7%) | 768.19-886.25 | +0.6% / -5.1% | +3.0% | 2.6M |
+| BAC | 46.28 (10:05 iex) | +0.4% | 46.11 | 46.24 / 46.10-46.44 | 1.06 (2.3%) | 43.55-49.04 | -1.5% / -6.1% | +1.7% | 45.5M |
+| XOM | 151.97 (10:03 iex) | +1.2% | 150.13 | 152.09 / 151.16-152.30 | 3.43 (2.3%) | 145.68-166.03 | -5.0% / -10.1% | -6.8% | 14.1M |
+| CVX | 198.42 (10:03 iex) | +0.9% | 196.74 | 198.38 / 197.45-198.82 | 4.35 (2.2%) | 190.45-217.83 | -5.0% / -8.2% | -6.3% | 8.2M |
+| LLY | 1,299.53 (10:05 iex) | -1.9% | 1,325.00 | 1,322.00 / 1,285.35-1,326.34 | 33.79 (2.6%) | 1,315.25-1,451.26 | -4.1% / -1.6% | -3.3% | 3.1M |
+| UNH | 349.52 (10:04 iex) | +0.1% | 349.16 | 349.25 / 347.00-353.85 | 9.51 (2.7%) | 317.09-370.14 | +0.6% / -7.6% | +0.9% | 7.7M |
+| JNJ | 252.22 (10:05 iex) | -0.3% | 252.92 | 252.88 / 251.32-254.40 | 5.89 (2.3%) | 249.91-279.88 | -4.7% / -5.1% | -1.7% | 8.4M |
+| WMT | 121.23 (10:05 iex) | +0.9% | 120.12 | 121.36 / 120.38-121.76 | 2.56 (2.1%) | 118.28-132.93 | -4.8% / -2.6% | -3.4% | 23.9M |
+| COST | 1,029.53 (10:05 iex) | +1.0% | 1,019.70 | 1,024.77 / 1,020.33-1,029.07 | 19.17 (1.9%) | 997.06-1,118.45 | -4.6% / -0.5% | -4.4% | 2.5M |
+| HD | 331.46 (10:04 iex) | +0.4% | 330.11 | 332.98 / 329.66-334.14 | 7.39 (2.2%) | 323.23-363.36 | -4.7% / -0.9% | -4.4% | 4.8M |
+| CAT | 569.28 (10:04 iex) | -0.1% | 569.64 | 565.75 / 565.75-579.72 | 20.61 (3.6%) | 508.11-604.67 | +2.6% / -8.3% | +7.4% | 3.5M |
+| BA | 153.58 (10:04 iex) | +0.9% | 152.20 | 151.71 / 151.66-154.86 | 4.88 (3.2%) | 147.97-177.80 | -6.3% / -11.6% | -3.7% | 7.9M |
+| DAL | 80.60 (10:05 iex) | +0.6% | 80.11 | 80.39 / 79.70-81.06 | 2.79 (3.5%) | 78.04-87.09 | -2.7% / -2.8% | -0.1% | 5.4M |
+| UAL | 105.63 (10:05 iex) | +0.4% | 105.20 | 105.00 / 104.47-106.50 | 4.46 (4.2%) | 98.68-114.00 | -0.9% / -1.1% | +3.0% | 4.2M |
 
 #### Today's biggest movers among 268 other liquid names (at least $5 and 1M average volume)
 
@@ -451,19 +455,19 @@ Base rate: 34% of 234 brackets reached target first. Your Brier score is 0.225; 
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| MRNA | 261.17 (10:05 iex) | +18.3% | 220.83 | 262.20 / 241.57-262.50 | 16.22 (7.3%) | 189.98-271.39 | -4.4% / -3.0% | -11.8% | 8.7M |
-| ARM | 188.66 (10:05 iex) | +10.5% | 170.79 | 181.90 / 181.22-191.10 | 11.36 (6.6%) | 143.55-191.65 | +3.3% / -13.1% | +6.0% | 5.8M |
-| HOOD | 70.41 (10:05 iex) | +9.0% | 64.60 | 67.44 / 67.02-70.39 | 3.87 (6.0%) | 61.26-75.87 | -5.8% / -21.8% | -13.1% | 19.7M |
-| MSTR | 58.45 (10:04 iex) | +9.0% | 53.63 | 56.70 / 56.42-58.74 | 5.85 (10.9%) | 51.65-95.51 | -26.3% / -51.6% | -23.5% | 36.2M |
-| STX | 616.39 (10:04 iex) | +8.6% | 567.56 | 605.50 / 604.37-623.05 | 39.88 (7.0%) | 432.04-614.00 | +7.9% / -3.5% | +5.5% | 4.0M |
-| VRT | 194.34 (10:05 iex) | +7.3% | 181.13 | 190.75 / 190.23-194.41 | 11.57 (6.4%) | 160.03-211.97 | -0.7% / -10.0% | -2.1% | 6.1M |
-| DELL | 346.17 (10:04 iex) | +7.3% | 322.70 | 337.40 / 336.50-348.10 | 24.23 (7.5%) | 265.00-387.49 | -0.7% / -18.2% | -8.8% | 10.3M |
-| WDC | 372.81 (10:05 iex) | +7.2% | 347.80 | 366.64 / 366.27-376.00 | 22.88 (6.6%) | 244.64-348.88 | +14.1% / +6.0% | +10.4% | 6.7M |
-| STLD | 200.64 (10:04 iex) | -4.1% | 209.19 | 208.30 / 198.00-208.62 | 7.77 (3.7%) | 203.66-233.54 | -4.0% / -9.3% | -7.1% | 1.1M |
-| ACN | 214.03 (10:05 iex) | -3.1% | 220.90 | 227.11 / 212.01-227.11 | 11.12 (5.0%) | 213.08-265.05 | -6.3% / -7.5% | -9.4% | 5.1M |
-| SPOT | 595.48 (10:04 iex) | -2.8% | 612.50 | 600.00 / 591.09-601.90 | 17.55 (2.9%) | 573.13-657.49 | -1.1% / +4.0% | -5.5% | 1.3M |
-| DOCU | 78.87 (10:04 iex) | -2.5% | 80.90 | 80.00 / 78.43-81.25 | 4.61 (5.7%) | 74.15-93.34 | +0.3% / +1.9% | -4.1% | 3.2M |
-| APP | 437.69 (10:05 iex) | -2.3% | 448.21 | 456.65 / 435.58-458.30 | 26.87 (6.0%) | 346.17-463.00 | +9.9% / +29.8% | +2.6% | 5.1M |
-| CMCSA | 25.00 (10:04 iex) | -2.3% | 25.59 | 25.13 / 25.00-25.30 | 0.93 (3.6%) | 24.29-27.68 | -0.1% / +6.5% | -5.8% | 30.3M |
-| CMG | 34.67 (10:05 iex) | -2.2% | 35.46 | 34.66 / 34.15-34.93 | 1.44 (4.0%) | 35.08-41.03 | -6.0% / +3.4% | -13.1% | 15.7M |
-| ETSY | 72.74 (10:05 iex) | -2.0% | 74.21 | 74.27 / 72.51-74.27 | 3.71 (5.0%) | 71.01-86.92 | -5.8% / -10.9% | -8.1% | 2.9M |
+| APP | 477.86 (10:05 iex) | +6.2% | 450.08 | 452.93 / 447.16-477.42 | 26.74 (5.9%) | 346.17-463.00 | +9.5% / +29.1% | +2.7% | 5.2M |
+| ZS | 284.27 (10:04 iex) | +5.7% | 268.91 | 275.47 / 275.01-287.37 | 18.18 (6.8%) | 193.13-309.58 | +5.2% / +14.9% | +2.5% | 4.0M |
+| FTNT | 189.56 (10:05 iex) | +5.6% | 179.48 | 183.52 / 183.52-190.48 | 10.96 (6.1%) | 123.95-186.37 | +14.3% / +15.5% | +4.7% | 6.2M |
+| CRWD | 254.51 (10:04 iex) | +5.6% | 241.10 | 247.07 / 246.86-257.63 | 16.23 (6.7%) | 194.70-278.37 | +2.2% / +0.6% | +2.8% | 13.6M |
+| PANW | 491.14 (10:04 iex) | +5.4% | 465.99 | 479.28 / 479.26-495.44 | 27.73 (6.0%) | 337.23-481.24 | +12.0% / +22.6% | +6.1% | 9.2M |
+| NCLH | 19.22 (10:05 iex) | +5.4% | 18.24 | 18.48 / 18.42-19.23 | 0.77 (4.2%) | 15.94-19.60 | +1.3% / +5.8% | -2.7% | 14.8M |
+| CCL | 30.86 (10:05 iex) | +5.2% | 29.34 | 30.10 / 29.96-31.22 | 0.93 (3.2%) | 26.49-30.52 | +2.4% / +3.6% | +0.8% | 16.2M |
+| PLTR | 204.23 (10:05 iex) | +4.8% | 194.80 | 195.51 / 194.15-205.04 | 8.08 (4.2%) | 142.28-195.95 | +11.7% / +8.0% | +7.7% | 20.3M |
+| SNDK | 86.92 (10:05 iex) | -10.0% | 96.55 | 89.10 / 86.45-91.57 | 9.02 (9.3%) | 67.02-106.48 | +8.6% / -21.7% | +13.0% | 116.5M |
+| MU | 774.41 (10:05 iex) | -9.9% | 859.81 | 797.51 / 772.16-804.05 | 58.53 (6.8%) | 548.13-877.00 | +21.2% / +8.0% | +21.1% | 41.3M |
+| MRNA | 228.85 (10:04 iex) | -5.5% | 242.05 | 241.61 / 226.30-245.63 | 19.65 (8.1%) | 189.98-282.50 | +3.8% / +5.9% | +1.4% | 10.2M |
+| WDC | 360.15 (10:04 iex) | -5.2% | 380.03 | 372.05 / 359.60-380.24 | 23.99 (6.3%) | 244.64-383.55 | +22.8% / +16.0% | +28.1% | 7.0M |
+| TER | 242.90 (10:05 iex) | -4.8% | 255.20 | 250.28 / 242.08-253.32 | 16.21 (6.4%) | 190.91-260.50 | +11.7% / -5.4% | +20.7% | 3.5M |
+| STX | 600.72 (10:04 iex) | -4.8% | 630.78 | 620.12 / 599.91-630.84 | 42.01 (6.7%) | 432.04-634.82 | +18.7% / +7.9% | +25.0% | 4.1M |
+| NKE | 32.45 (10:05 iex) | -4.6% | 34.01 | 33.02 / 31.93-33.45 | 1.03 (3.0%) | 32.52-37.01 | -2.0% / -5.9% | -0.2% | 24.6M |
+| LRCX | 190.86 (10:05 iex) | -4.5% | 199.79 | 194.46 / 190.59-196.38 | 11.99 (6.0%) | 171.21-221.60 | +4.0% / -11.0% | +12.3% | 13.3M |

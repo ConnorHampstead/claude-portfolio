@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-18   equity $103,352.95   day P&L -0.16%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . MU     short already logged or traded today - not counted twice
+      . PANW   long  stop 496.00  stop 465.00  target 558.00  P 32%
+      . SMH    short stop 454.50  stop 476.00  target 411.50  P 33%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

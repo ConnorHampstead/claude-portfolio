@@ -1,6 +1,9 @@
-  JNJ    short target       +1.50R  (passed 2026-12-08)
-  GOOGL  short stop         -1.00R  (passed 2026-12-11)
+  CAT    short stop         -1.00R  (passed 2026-12-10)
+  DELL   short stop         -1.00R  (passed 2026-12-11)
+  XLE    short stop         -1.00R  (passed 2026-12-15)
+  XLF    short stop         -1.00R  (passed 2026-12-15)
+  JBL    long  target       +2.00R  (passed 2026-12-16)
 
-  2 idea(s) resolved, 25 still pending.
+  5 idea(s) resolved, 22 still pending.
 
   0 trade bracket(s) replayed.
