@@ -1,35 +1,31 @@
-run 2026-12-11
+run 2026-12-18
 
-  2 resting exit order(s) left alone (protecting an open position):
+  1 resting exit order(s) left alone (protecting an open position):
     LYFT   buy   x559    bracket @13.25
-    AMGN   sell  x36     bracket @507
 
-  3 unfilled entry order(s):
-    ABNB   buy   x69     stop   @192.4  submitted 2026-12-11  id=62a1827d
-    TGT    sell  x92     limit  @169  submitted 2026-12-10  id=d548d006
-    SNPS   buy   x26     limit  @427  submitted 2026-12-09  id=674ea01d
-    cancelled ABNB
-    cancelled TGT
-    cancelled SNPS
+  1 unfilled entry order(s):
+    NET    buy   x18     limit  @327  submitted 2026-12-15  id=884f376e
+    cancelled NET
 
-  TGT    never filled (canceled)
-  ABNB   never filled (canceled)
+  closed BA     stop    -1.01R  $-518.52
+  NET    never filled (canceled)
 
-  0 trade(s) closed out, 2 never filled.
+  1 trade(s) closed out, 1 never filled.
+  Fill in `thesis_verdict` by hand: right/wrong thesis vs right/wrong outcome.
+
 
 ====================================================================
   BOOK STATE   market OPEN
 ====================================================================
-  Equity          $103,688.86
-  Cash            $94,978.82
-  Day P&L         $+89.82  (+0.09%)
-  Gross exposure  $25,390.60  (24.5% of equity)
-  Net exposure    $+8,710.04  (+8.4%)
-  Positions       2 / 8
-  Loss-limit room 3.09% before the 3.0% kill switch
+  Equity          $103,029.67
+  Cash            $111,336.41
+  Day P&L         $-484.71  (-0.47%)
+  Gross exposure  $8,306.74  (8.1% of equity)
+  Net exposure    $-8,306.74  (-8.1%)
+  Positions       1 / 8
+  Loss-limit room 2.53% before the 3.0% kill switch
 
   SYM    SIDE      QTY        AVG       LAST       P&L $    P&L %
   ---------------------------------------------------------------
-  AMGN   long       36     482.00     473.62     -301.68   -1.74%
-  LYFT   short     559      15.76      14.92     +469.00   +5.32%
+  LYFT   short     559      15.76      14.86     +502.54   +5.71%
 
