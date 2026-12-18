@@ -1,0 +1,28 @@
+
+====================================================================
+  SESSION 2026-12-18   equity $103,608.11   day P&L +0.09%
+====================================================================
+
+  POSITION MANAGEMENT
+
+  [OK] ACN CLOSE x47
+      Resting entry withdrawn: the recorded invalidation (a broker upgrades ACN after Dec 17) happened on Dec 18. Jefferies upgraded to Buy with a $260 PT and William Blair also upgraded (Investing.com, TipRanks/TheFly, CNBC).
+      ! ACN entry is still resting unfilled at 211.00 - cancelling it
+
+  ----------------------------------------------------------------
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . MU     short stop 775.00  stop 850.00  target 625.00  P 32%
+      . COIN   short stop 84.40  stop 93.40  target 68.00  P 34%
+      . NKE    short stop 31.80  stop 34.10  target 27.20  P 30%
+      . DRI    long  stop 247.20  stop 237.50  target 266.00  P 33%
+      . ACN    long  limit 214.00  stop 202.00  target 235.00  P 33%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 position update(s) pending.
+  5 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

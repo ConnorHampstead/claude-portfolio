@@ -1,0 +1,34 @@
+33 lookups in 34 turns, 409 s
+WebSearch: stock futures Friday December 18 2026 Micron
+WebSearch: economic calendar December 18 2026 PCE consumer sentiment release
+WebSearch: Micron fiscal Q1 2027 results guidance shares fall
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64286630/micron-blackberry-progress-software-and-other-big-stocks-moving-lower-in-fridays-pre-market-session
+WebFetch: https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
+WebSearch: stocks making biggest moves premarket Darden Carnival Nike FedEx December 18 2026
+WebFetch: https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html
+WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18
+WebSearch: Jefferies upgrades Accenture buy $260 price target
+WebSearch: Boeing news December 17 2026
+WebSearch: Lyft stock news December 2026
+WebSearch: Accenture upgraded Jefferies December 18 2026
+WebSearch: GE Aerospace 777X engine seal fix revising approach December 2026
+WebSearch: Nike fiscal Q2 2027 results Greater China guidance analyst reaction December 18
+WebSearch: Darden Restaurants Q2 fiscal 2027 results raises outlook Uber Eats Olive Garden
+WebSearch: VIX December 17 2026 close 10-year yield Fed hike stocks rally biggest gain
+WebFetch: https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm
+WebSearch: Nike second quarter fiscal 2027 results revenue $11.02 billion stock
+WebSearch: bitcoin falls below $45,000 December 18 2026 Coinbase MicroStrategy shares
+WebSearch: cybersecurity stocks Palo Alto CrowdStrike premarket December 18 2026
+WebSearch: Micron Wells Fargo downgrade equal weight $860 memory cycle Q2 guidance $68 billion gross margin
+WebFetch: https://finance.yahoo.com/markets/crypto/articles/coinbase-falls-4-bitcoin-slides-192708062.html
+WebSearch: Darden stock premarket December 18 2026 shares Uber Eats exclusive Olive Garden
+WebSearch: Anthropic Nasdaq-100 inclusion fast entry December 18 2026 index rebalance
+WebFetch: https://stockanalysis.com/stocks/dri/
+WebFetch: https://stockanalysis.com/stocks/coin/
+WebFetch: https://stockanalysis.com/stocks/mu/
+WebSearch: Boeing China order upgrade analyst December 18 2026
+WebSearch: Cloudflare NET next earnings date February 2027
+WebSearch: bitcoin price December 18 2026 morning
+WebFetch: https://stockanalysis.com/stocks/nke/
+WebFetch: https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/

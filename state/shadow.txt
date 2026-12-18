@@ -1,6 +1,7 @@
-  NOW    short expired      +1.39R  (passed 2026-12-03)
-  AVGO   long  never filled   (passed 2026-12-10)
+  XLE    short never filled   (passed 2026-12-11)
+  ACN    long  stop         -0.86R  (passed 2026-12-17)
+  MRNA   long  stop         -1.00R  (passed 2026-12-17)
 
-  2 idea(s) resolved, 23 still pending.
+  3 idea(s) resolved, 22 still pending.
 
   0 trade bracket(s) replayed.
