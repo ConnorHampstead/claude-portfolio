@@ -1,0 +1,20 @@
+19 lookups in 20 turns, 162 s
+WebSearch: Amgen stock falls December 2026
+WebSearch: Wells Fargo upgrades Amgen overweight $550 Bansal
+WebSearch: Boeing stock December 18 2026
+WebSearch: Boeing China order Trump Xi December 2026
+WebFetch: https://www.trefis.com/stock/ba/articles/635123/why-did-boeing-stock-move-so-much/2026-12-15
+WebFetch: https://www.benzinga.com/markets/equities/26/12/64148644/boeing-shares-rise-overnight-ge-777x-engine-redesign
+WebSearch: Boeing shares rise 777X GE9X seal December 16 OR December 17 OR December 18 2026
+WebSearch: Amgen AMGN shares December 14 2026
+WebFetch: https://stockanalysis.com/stocks/amgn/history/
+WebFetch: https://stockanalysis.com/stocks/ba/history/
+WebFetch: https://trefis.com/stock/ba/articles/636247/how-much-more-could-you-lose-in-boeing-stock/2026-12-18
+WebSearch: why is Boeing stock up today December 18 2026
+WebSearch: Amgen downgrade OR FDA OR MariTide OR dazodalibep news December 7-14 2026
+WebFetch: https://www.marketbeat.com/instant-alerts/price-boeing-nyse-ba-stock-price-up-28-heres-what-happened-2026-12-18/
+WebSearch: Boeing upgrade analyst December 17 2026 OR December 18 2026
+WebSearch: Amgen dazodalibep Phase 3 Sjögren's topline results December 2026 shares
+WebSearch: GE Aerospace GE9X seal alternative design 777X update December 17 2026
+WebSearch: China Boeing jets purchase agreement announced December 2026 G20
+WebSearch: industrials stocks rally December 18 2026 quadruple witching Boeing GE airlines

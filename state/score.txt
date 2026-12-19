@@ -1,19 +1,19 @@
 
-  Entry fill rate  63%  (57 filled / 91 proposed, 34 never reached)
+  Entry fill rate  62%  (58 filled / 93 proposed, 35 never reached)
 
 ====================================================================
-  PERFORMANCE   57 closed trades
+  PERFORMANCE   58 closed trades
 ====================================================================
-  Net P&L         $+3,063.86
-  Win rate        31.6%  (18W / 39L)
+  Net P&L         $+2,545.34
+  Win rate        31.0%  (18W / 40L)
   Avg win         +1.65R
-  Avg loss        -0.72R
-  Expectancy      +0.03R per trade
-  Total R         +1.64R
+  Avg loss        -0.73R
+  Expectancy      +0.01R per trade
+  Total R         +0.63R
   Best / worst    +2.63R / -1.74R
   Max drawdown    -6.29R
 
-  Brackets left alone  +2.16R over 57 of these trades (as managed: +1.64R)
+  Brackets left alone  +1.16R over 58 of these trades (as managed: +0.63R)
   What was done after entry - stops moved, closes by hand, stops that
   filled early - has cost 0.53R.
 
@@ -22,55 +22,55 @@
   within its window).
 
   ----------------------------------------------------------------
-  CALIBRATION   53 trades with a stated probability
+  CALIBRATION   54 trades with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   30%-35%          6        33%       33%
-  35%-40%         29        37%       38%
+  35%-40%         30        37%       37%
   40%-45%         14        41%       36%
   45%-50%          3        46%       33%
   50%-60%          1        52%      100%
 
-  Brier score     0.232   (lower is better; always saying the 38% base rate scores 0.235)
+  Brier score     0.230   (lower is better; always saying the 37% base rate scores 0.233)
 
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   289 ideas passed on or dropped, 265 resolved
+  SHADOW BOOK   289 ideas passed on or dropped, 267 resolved
 ====================================================================
-  Never filled    52
+  Never filled    53
   Target first    61
-  Stop first      127
+  Stop first      128
   Expired         25   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.06R over 213 filled ideas   (trades actually taken: +0.03R)
+  Avg R if taken  -0.07R over 214 filled ideas   (trades actually taken: +0.01R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   188 passed ideas with a stated probability
+  CALIBRATION   189 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           7        28%       43%
-  30%-35%         89        32%       34%
+  30%-35%         90        32%       33%
   35%-40%         76        36%       25%
   40%-45%         14        40%       64%
   45%-50%          2        45%        0%  <-- overconfident
 
-  Brier score     0.220   (lower is better; always saying the 32% base rate scores 0.219)
+  Brier score     0.219   (lower is better; always saying the 32% base rate scores 0.219)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   241 trades and passed ideas together with a stated probability
+  CALIBRATION   243 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%           7        28%       43%
-  30%-35%         95        32%       34%
-  35%-40%        105        36%       29%
+  30%-35%         96        32%       33%
+  35%-40%        106        36%       28%
   40%-45%         28        41%       50%
   45%-50%          5        46%       20%  <-- overconfident
   50%-60%          1        52%      100%
 
-  Brier score     0.223   (lower is better; always saying the 34% base rate scores 0.223)
+  Brier score     0.222   (lower is better; always saying the 33% base rate scores 0.222)
 
