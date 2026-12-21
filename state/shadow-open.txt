@@ -1,9 +1,5 @@
-  CAT    short stop         -1.00R  (passed 2026-12-10)
-  DELL   short stop         -1.00R  (passed 2026-12-11)
-  XLE    short stop         -1.00R  (passed 2026-12-15)
-  XLF    short stop         -1.00R  (passed 2026-12-15)
-  JBL    long  target       +2.00R  (passed 2026-12-16)
+  TSLA   long  target       +2.00R  (passed 2026-12-15)
 
-  5 idea(s) resolved, 22 still pending.
+  1 idea(s) resolved, 25 still pending.
 
   0 trade bracket(s) replayed.

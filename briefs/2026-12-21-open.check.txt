@@ -1,0 +1,15 @@
+
+====================================================================
+  SESSION 2026-12-21   equity $102,909.90   day P&L -0.08%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . LRCX   short market 187.23  stop 200.00  target 165.00  P 28%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

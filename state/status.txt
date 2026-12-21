@@ -1,16 +1,12 @@
 
 ====================================================================
-  BOOK STATE   market closed
+  BOOK STATE   market OPEN
 ====================================================================
-  Equity          $102,839.60
-  Cash            $111,336.40
-  Day P&L         $-156.52  (-0.15%)
-  Gross exposure  $8,496.80  (8.3% of equity)
-  Net exposure    $-8,496.80  (-8.3%)
-  Positions       1 / 8
-  Loss-limit room 2.85% before the 3.0% kill switch
-
-  SYM    SIDE      QTY        AVG       LAST       P&L $    P&L %
-  ---------------------------------------------------------------
-  LYFT   short     559      15.76      15.20     +312.48   +3.55%
+  Equity          $102,909.90
+  Cash            $102,909.90
+  Day P&L         $-86.22  (-0.08%)
+  Gross exposure  $0.00  (0.0% of equity)
+  Net exposure    $+0.00  (+0.0%)
+  Positions       0 / 8
+  Loss-limit room 2.92% before the 3.0% kill switch
 

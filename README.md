@@ -10,7 +10,7 @@
 | Max drawdown | -2.83% | -11.63% |
 | Avg. gross exposure | 31% | 100% |
 
-*98 sessions, 58 closed trades, updated 2026-12-19.*
+*98 sessions, 59 closed trades, updated 2026-12-19.*
 
 The desk holds cash most of the time and SPY does not, so this is not a like-for-like comparison — read it alongside the exposure row rather than as a scoreboard. SPY is dividend- and split-adjusted.
 

@@ -1,3 +1,5 @@
-  ACN    never filled (canceled)
+  closed LYFT   close   +0.74R  $+382.78  (levels were moved - the bracket replay scores it)
 
-  0 trade(s) closed out, 1 never filled.
+  1 trade(s) closed out.
+  Fill in `thesis_verdict` by hand: right/wrong thesis vs right/wrong outcome.
+
