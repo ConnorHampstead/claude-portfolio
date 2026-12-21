@@ -1,6 +1,5 @@
 
-  2 resting exit order(s) left alone (protecting an open position):
-    BA     buy   x82     bracket @137.23
+  1 resting exit order(s) left alone (protecting an open position):
     LYFT   buy   x559    bracket @13.25
 
   No unfilled entry orders older than 5d.

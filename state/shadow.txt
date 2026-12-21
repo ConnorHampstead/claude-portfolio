@@ -1,7 +1,4 @@
-  XLE    short never filled   (passed 2026-12-11)
-  ACN    long  stop         -0.86R  (passed 2026-12-17)
-  MRNA   long  stop         -1.00R  (passed 2026-12-17)
 
-  3 idea(s) resolved, 22 still pending.
+  0 idea(s) resolved, 22 still pending.
 
   0 trade bracket(s) replayed.

@@ -1,0 +1,36 @@
+35 lookups in 36 turns, 396 s
+WebSearch: stock market today December 21 2026 futures
+WebSearch: premarket movers Monday December 21 2026
+WebSearch: economic calendar week of December 21 2026 GDP PCE durable goods jobless claims
+WebFetch: https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026
+WebSearch: Alphabet Google stock rises premarket December 21
+WebSearch: Vistra VST stock jumps news December 2026
+WebFetch: https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026
+WebFetch: https://mlq.ai/news/alphabet-jumps-37-premarket-as-anthropic-slips-before-nasdaq-100-debut/
+WebSearch: Vistra Amazon Beaver Valley small modular reactors
+WebSearch: Senate passes AI chip export controls China bill semiconductor stocks
+WebSearch: Berkshire Hathaway Delta Air Lines stake filing December 2026
+WebFetch: https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm
+WebSearch: Berkshire Delta Form 4 shares purchase 10% December 18 2026
+WebSearch: House vote chip export controls Monday Export Controls Modernization Act Nvidia
+WebFetch: https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+WebSearch: Vistra Amazon power purchase agreement Beaver Valley analyst reaction stock premarket
+WebSearch: 10-year Treasury yield 5% Fed rate hike expectations VIX December 2026
+WebFetch: https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/
+WebFetch: https://www.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-amazon-nuclear-energy-deal-at-beaver-valley-93CH-5097765
+WebSearch: Vistra fourth quarter 2026 earnings date
+WebSearch: MATCH Act chip equipment Applied Materials Lam Research KLA China revenue Senate passed analysts
+WebFetch: https://www.tipranks.com/news/why-is-google-stock-rising-in-premarket-trading-today-december-21
+WebFetch: https://aistockwire.com/blog/what-is-the-match-act-asml-china-chip-equipment-ndaa-december-2026
+WebSearch: House chip export bill vote December 21 suspension Senate-passed package Johnson
+WebSearch: Meta Platforms stock premarket Monday December 21 2026 why
+WebSearch: stocks to watch Monday December 21 2026 premarket Nvidia Oracle Amazon Anthropic Nasdaq-100
+WebFetch: https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html
+WebFetch: https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100
+WebSearch: Nike Williams Trading downgrade sell $21 price target stock price
+WebSearch: Vistra stock Bloomberg report Amazon Beaver Valley December 2026 shares rose
+WebSearch: Chicago Fed National Activity Index November 2026 released December 21
+WebFetch: https://www.tradingpedia.com/2026/12/21/nike-slides-near-13-year-low-after-williams-downgrade/
+WebSearch: Nike fiscal second quarter 2027 results stock reaction guidance December 2026
+WebSearch: Vistra stock Meta nuclear deal January 9 2026 shares close gain faded
+WebSearch: Vistra VST premarket December 21 2026 price Amazon deal analysts price target
