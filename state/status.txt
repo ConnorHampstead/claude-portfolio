@@ -1,12 +1,12 @@
 
 ====================================================================
-  BOOK STATE   market OPEN
+  BOOK STATE   market closed
 ====================================================================
-  Equity          $102,909.90
-  Cash            $102,909.90
-  Day P&L         $-86.22  (-0.08%)
+  Equity          $102,909.89
+  Cash            $102,909.89
+  Day P&L         $+0.00  (+0.00%)
   Gross exposure  $0.00  (0.0% of equity)
   Net exposure    $+0.00  (+0.0%)
   Positions       0 / 8
-  Loss-limit room 2.92% before the 3.0% kill switch
+  Loss-limit room 3.00% before the 3.0% kill switch
 

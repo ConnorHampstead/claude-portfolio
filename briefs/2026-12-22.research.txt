@@ -1,0 +1,38 @@
+37 lookups in 38 turns, 391 s
+WebSearch: stock market today December 22 2026 futures
+WebSearch: House vote chip export controls MATCH Act result
+WebSearch: oil prices jump December 22 2026
+WebFetch: https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+WebSearch: stock futures Tuesday chip stocks fall oil premarket Dec 22
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/nvidia-asml-adrs-drop-premarket-133727367.html
+WebFetch: https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access
+WebFetch: https://cnbc.com/2026/12/21/stock-market-today-live-updates.html
+WebSearch: economic calendar Tuesday December 22 2026 GDP durable goods consumer confidence ADP weekly
+WebSearch: Gilead FDA approval anito-cel multiple myeloma December 2026
+WebSearch: crude oil rises Strait of Hormuz December 22 2026 Brent WTI
+WebSearch: Gilead Kite anito-cel FDA approves press release
+WebFetch: https://finscans.com/news/2026/12/22/oil-prices-rally-as-iran-claims-two-more-tankers-hit-mines
+WebSearch: oil surges 4% Tuesday Hormuz tanker Iran crude jumps
+WebFetch: https://www.biospace.com/press-releases/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma
+WebSearch: Lam Research Applied Materials KLA shares MATCH Act China revenue exposure analyst December 22
+WebSearch: Gilead stock decline December 2026 why shares fell
+WebSearch: Elliott Amrize stake 3.26% undervalued December 22
+WebSearch: Amrize Elliott Management stake shares rise
+WebSearch: Vistra VST stock news December 22 2026
+WebSearch: Treasury auction 5-year note December 22 2026 2-year auction results
+WebFetch: https://cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html
+WebFetch: https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22
+WebSearch: Gilead anito-cel Zenddmya approval shares analyst reaction price launch
+WebSearch: Gilead Sciences next earnings date Q4 2026 February 2027
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64371245/amrize-stock-surges-as-activist-investor-elliott-spots-massive-untapped-value
+WebFetch: https://www.investing.com/news/analyst-ratings/gilead-sciences-stock-rating-reiterated-by-bmo-capital-on-zendmaya-fda-approval-93CH-5100234
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/amrize-shares-4-elliott-sees-091826554.html
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118
+WebFetch: https://www.money365.market/news/latest/gilead-sciences-stock-lower-wednesday-as-medicare-price-cut-on-62b90532
+WebFetch: https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026
+WebSearch: oil prices climb Tuesday morning WTI $85 Hormuz Iran news
+WebSearch: China response export control bill retaliation rare earths December 22 2026
+WebFetch: https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/
+WebSearch: Paychex fiscal second quarter 2027 results December 22 2026 shares
+WebSearch: Vistra shares power stocks data center loophole export bill Eaton Vertiv premarket
+WebSearch: ADP weekly employment preliminary estimate December 22 2026

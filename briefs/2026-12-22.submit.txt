@@ -1,0 +1,34 @@
+
+====================================================================
+  SESSION 2026-12-22   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  [OK] GILD LONG
+      entry 159.00 (limit)  stop 154.40  target 167.00  [1.74R]
+      qty 111  notional $17,649  risk $510.60 (0.50% of equity, tier 0.5%)
+      P(target first) 40%   conviction 3
+      stated EV +0.10R   (breakeven P at 1.74R is 37%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 1 positions/resting entries, gross 10%, net +10%, risk at stake 0.50%
+      + GILD   admitted  -> gross 27%, net +27%, risk 0.99%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . LRCX   short market 177.00  stop 192.50  target 158.00  P 30%
+      . NVDA   short market 134.37  stop 143.00  target 120.00  P 30%
+      . AMRZ   long  limit 44.80  stop 42.90  target 48.50  P 30%
+      . XLE    long  limit 61.00  stop 59.50  target 63.80  P 32%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $510.60 (0.50% of equity)
+  4 idea(s) for the shadow book.
+
+  ! Market is closed. Next open: 2026-12-22T09:30:00-05:00
+    Orders will queue. Market orders will fill at the next open.
+
+  > GILD long x111 submitted [pending_new]  id=38d2ee0f
+
+  Logged to journal.csv
+

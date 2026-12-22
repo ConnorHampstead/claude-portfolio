@@ -1,4 +1,6 @@
+  ORCL   short never filled   (passed 2026-12-15)
 
-  0 idea(s) resolved, 22 still pending.
+  1 idea(s) resolved, 25 still pending.
+  LYFT   bracket as submitted: expired    +0.69R   (as managed: +0.74R)
 
-  0 trade bracket(s) replayed.
+  1 trade bracket(s) replayed.

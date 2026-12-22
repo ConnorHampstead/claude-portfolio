@@ -13,9 +13,9 @@
   Best / worst    +2.63R / -1.74R
   Max drawdown    -6.29R
 
-  Brackets left alone  +1.16R over 58 of these trades (as managed: +0.63R)
+  Brackets left alone  +1.85R over 59 of these trades (as managed: +1.37R)
   What was done after entry - stops moved, closes by hand, stops that
-  filled early - has cost 0.53R.
+  filled early - has cost 0.48R.
 
   5 closed trade(s) not in calibration yet: `manage` moved their levels
   and the bracket replay has not resolved them (or neither level came
@@ -36,9 +36,9 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   294 ideas passed on or dropped, 268 resolved
+  SHADOW BOOK   298 ideas passed on or dropped, 269 resolved
 ====================================================================
-  Never filled    53
+  Never filled    54
   Target first    62
   Stop first      128
   Expired         25   (neither level inside the window)
