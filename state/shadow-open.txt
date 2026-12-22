@@ -1,5 +1,2 @@
-  TSLA   long  target       +2.00R  (passed 2026-12-15)
 
-  1 idea(s) resolved, 25 still pending.
-
-  0 trade bracket(s) replayed.
+  0 idea(s) resolved, 29 still pending.

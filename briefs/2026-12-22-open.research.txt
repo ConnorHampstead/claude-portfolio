@@ -1,0 +1,22 @@
+21 lookups in 22 turns, 161 s
+WebSearch: consumer confidence December 2026 Conference Board
+WebSearch: stock market today December 22 2026 chip stocks open
+WebSearch: Gilead stock Zenddmya approval shares December 22
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html
+WebFetch: https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026
+WebSearch: US consumer confidence December 101.5 expected 103.3 prior actual
+WebSearch: Trump sign chip export control bill White House MATCH Act
+WebSearch: Vistra stock news December 22 2026
+WebFetch: https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm
+WebSearch: Cadence Design stock falls export bill EDA December 22
+WebSearch: Gilead anito-cel Zenddmya analyst label Carvykti shares
+WebFetch: https://m.in.investing.com/news/stock-market-news/why-is-cadence-design-systems-stock-plummeting-today-93CH-5502062?ampMode=1
+WebSearch: investinglive US consumer confidence December 2026
+WebFetch: https://uk.advfn.com/stock-market/share-news/US-Consumer-Confidence-Retreated-in-December/99953430
+WebFetch: https://in.investing.com/news/stock-market-news/why-is-cadence-design-systems-stock-plummeting-today-93CH-5502062?ampMode=1
+WebSearch: "consumer confidence" 92.2 December Conference Board labor market
+WebSearch: oil prices Houthi Saudi Aramco attack December 22 Brent WTI
+WebSearch: Richmond Fed manufacturing index December 2026
+WebSearch: Nvidia AMD shares export bill China retaliation White House statement Tuesday
+WebSearch: Gilead GILD price target downgrade upgrade December 22 2026
+WebFetch: https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html

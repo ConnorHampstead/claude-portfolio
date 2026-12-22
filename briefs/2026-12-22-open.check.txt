@@ -1,0 +1,17 @@
+
+====================================================================
+  SESSION 2026-12-22   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . AMD    short market 465.00  stop 506.00  target 420.00  P 33%
+      . LRCX   short already logged or traded today - not counted twice
+      . TLT    long  limit 79.90  stop 79.15  target 81.40  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+
