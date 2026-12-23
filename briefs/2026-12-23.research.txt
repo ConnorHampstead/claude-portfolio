@@ -1,0 +1,29 @@
+28 lookups in 29 turns, 368 s
+WebSearch: stock market today December 23 2026 futures
+WebSearch: GDP third estimate durable goods December 23 2026
+WebSearch: oil prices fall December 23 2026
+WebSearch: stocks futures Wednesday December 23 2026 GDP PCE chip stocks
+WebSearch: US third-quarter GDP third estimate released December 23 2026
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html
+WebFetch: https://cnbc.com/2026/12/22/stock-market-today-live-updates.html
+WebFetch: https://uk.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5050453
+WebFetch: https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce
+WebSearch: initial jobless claims week ended December 19 2026
+WebSearch: November durable goods orders 2026 report December 23
+WebSearch: Hub Group Ernst & Young auditor declined reappointment governance board independence
+WebSearch: KB Home fourth quarter 2026 results guidance deliveries shares
+WebSearch: KBW bank index bear market December 2026 banks falling why
+WebFetch: https://investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178
+WebFetch: https://www.sec.gov/Archives/edgar/data/0000940942/000119312526506924/d191954d8k.htm
+WebSearch: homebuilder stocks KB Home shares December 23 2026 mortgage rates Lennar
+WebSearch: Lam Research stock LRCX December 22 2026 chip export bill ASML immersion
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64397535/kb-home-sounds-alarm-on-housing-demand-defers-full-year-outlook
+WebFetch: https://uk.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5050468
+WebSearch: Reuters China weighing broader rare earth export curbs ban MP Materials shares premarket December 23
+WebSearch: Gilead stock news December 23 2026
+WebSearch: Vistra VST stock news December 2026
+WebSearch: analyst upgrades downgrades December 23 2026 premarket movers
+WebSearch: Amazon stock record high December 2026 why
+WebFetch: https://stockanalysis.com/stocks/kbh/
+WebFetch: https://stockanalysis.com/news/us-durable-goods-orders-november-2026/
+WebSearch: November PCE personal income spending core PCE month-over-month 3.4% December 23 2026 Treasury yields reaction

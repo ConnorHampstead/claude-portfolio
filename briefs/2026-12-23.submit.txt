@@ -1,0 +1,21 @@
+
+====================================================================
+  SESSION 2026-12-23   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . KBH    short market 37.75  stop 40.30  target 32.60  P 26%
+      . XHB    short stop 93.90  stop 97.30  target 88.80  P 30%
+      . KRE    short market 60.80  stop 63.30  target 56.00  P 30%
+      . SMH    long  market 438.18  stop 414.00  target 474.00  P 32%
+      . LRCX   short limit 187.00  stop 196.50  target 165.00  P 28%
+      . DAL    long  limit 82.30  stop 77.70  target 89.00  P 32%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  6 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

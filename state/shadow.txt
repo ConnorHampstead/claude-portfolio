@@ -1,6 +1,6 @@
-  ORCL   short never filled   (passed 2026-12-15)
+  UNH    short never filled   (passed 2026-12-16)
+  SPY    short never filled   (passed 2026-12-16)
+  XLF    short never filled   (passed 2026-12-16)
+  SMH    short never filled   (passed 2026-12-16)
 
-  1 idea(s) resolved, 25 still pending.
-  LYFT   bracket as submitted: expired    +0.69R   (as managed: +0.74R)
-
-  1 trade bracket(s) replayed.
+  4 idea(s) resolved, 27 still pending.
