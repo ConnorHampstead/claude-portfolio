@@ -1,0 +1,17 @@
+16 lookups in 17 turns, 117 s
+WebSearch: new home sales November 2026
+WebSearch: Trump chip export bill sign veto December 23
+WebSearch: KB Home stock KBH today
+WebFetch: https://stockanalysis.com/stocks/kbh/
+WebFetch: https://mlq.ai/news/new-home-sales-fall-111-to-562000-pace-in-november-down-258-on-year/
+WebSearch: new home sales 562,000 November Census December 23 2026 homebuilders
+WebSearch: stock market today December 23 2026 stocks open
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html
+WebFetch: https://cnbc.com/2026/12/22/stock-market-today-live-updates.html
+WebSearch: "new home sales" November 11.1% 562,000
+WebSearch: SpaceX buy Nvidia chips $250 billion New York Times
+WebFetch: https://www.census.gov/construction/nrs/current/index.html
+WebSearch: Mosaic stock MOS rises December 23 2026
+WebSearch: Moderna stock falls December 23 2026
+WebSearch: Vistra VST stock news December 23
+WebSearch: Gilead GILD news December 23 2026

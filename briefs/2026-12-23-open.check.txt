@@ -1,0 +1,12 @@
+
+====================================================================
+  SESSION 2026-12-23   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . KBH    short already logged or traded today - not counted twice
+      . XHB    short already logged or traded today - not counted twice
+
+  ----------------------------------------------------------------
+  No new positions today.
