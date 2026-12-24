@@ -1,0 +1,15 @@
+14 lookups in 15 turns, 108 s
+WebSearch: Trump chip export bill veto sign December 24
+WebSearch: stock market today December 24 2026 open Dow S&P Nasdaq
+WebFetch: https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html
+WebSearch: Dell stock rises December 24 2026
+WebSearch: Moderna shares fall December 24 2026
+WebSearch: MP Materials stock today rare earth truce
+WebFetch: https://stockanalysis.com/stocks/mp/
+WebSearch: stocks making biggest moves midday December 24 2026
+WebFetch: https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+WebSearch: Sandisk stock December 24 2026
+WebSearch: Gilead Sciences news December 23 2026
+WebSearch: Vistra stock news December 2026
+WebSearch: Shopify stock up today December 24 2026
