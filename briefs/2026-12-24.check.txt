@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-24   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . SPY    long  market 736.85  stop 721.00  target 753.00  P 50%
+      . MP     short market 37.88  stop 41.50  target 32.00  P 35%
+      . CRM    short stop 152.40  stop 159.00  target 139.20  P 27%
+      . HOOD   long  market 79.23  stop 74.50  target 86.30  P 33%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  4 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

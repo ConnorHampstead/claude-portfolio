@@ -1,0 +1,28 @@
+27 lookups in 28 turns, 355 s
+WebSearch: stock futures Christmas Eve December 24 2026
+WebSearch: jobless claims December 24 2026
+WebSearch: Trump chip export bill sign veto December 24
+WebSearch: initial jobless claims week ending December 19 2026
+WebSearch: stock market today December 24 2026 futures
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html
+WebFetch: https://thecompanychronicle.com/story/before-the-bell-december-24-2026
+WebSearch: premarket movers December 24 2026 stocks moving before the bell
+WebSearch: Altria Japan Tobacco Imperial Brands £40 proposal
+WebSearch: Trump chip bill "sink" stocks Nvidia veto
+WebFetch: https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+WebSearch: KB Home stock close December 23 2026
+WebSearch: MP Materials stock falls trade truce extension rare earth December 24
+WebSearch: Robinhood Vlad Tenev performance award filing December 2026
+WebFetch: https://stockanalysis.com/stocks/kbh/
+WebFetch: https://stockanalysis.com/stocks/mp/
+WebSearch: Salesforce stock 52-week low December 2026 why down
+WebSearch: Santa Claus rally 2026 S&P 500 history odds window December 24 January 5
+WebSearch: Gilead Sciences news December 23 2026
+WebSearch: Imperial Brands board minded to recommend £40 Altria Japan Tobacco December 24 2026
+WebSearch: stocks close December 23 2026 S&P 500 Nasdaq Dow 50,000 chips rally truce
+WebFetch: https://stockanalysis.com/stocks/mo/
+WebFetch: https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/
+WebSearch: Robinhood Tenev $17 billion pay package stock price milestones
+WebSearch: bitcoin price December 24 2026 rally $48,000 quantum Anthropic
+WebSearch: China commerce ministry confirms trade truce extension July 10 2027 Reuters
+WebFetch: https://www.trefis.com/stock/spy/articles2/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21

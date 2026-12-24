@@ -1,6 +1,4 @@
-  UNH    short never filled   (passed 2026-12-16)
-  SPY    short never filled   (passed 2026-12-16)
-  XLF    short never filled   (passed 2026-12-16)
-  SMH    short never filled   (passed 2026-12-16)
+  JPM    short stop         -1.00R  (passed 2026-12-11)
+  HD     short never filled   (passed 2026-12-17)
 
-  4 idea(s) resolved, 27 still pending.
+  2 idea(s) resolved, 31 still pending.
