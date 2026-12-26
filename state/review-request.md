@@ -1,28 +1,28 @@
-Write this week's review. Today is 2026-12-19.
+Write this week's review. Today is 2026-12-26.
 
 ## The record to date
 
 ```
 
-  Entry fill rate  62%  (58 filled / 93 proposed, 35 never reached)
+  Entry fill rate  61%  (59 filled / 96 proposed, 37 never reached)
 
 ====================================================================
-  PERFORMANCE   58 closed trades
+  PERFORMANCE   59 closed trades
 ====================================================================
-  Net P&L         $+2,545.34
-  Win rate        31.0%  (18W / 40L)
-  Avg win         +1.65R
+  Net P&L         $+2,928.12
+  Win rate        32.2%  (19W / 40L)
+  Avg win         +1.60R
   Avg loss        -0.73R
-  Expectancy      +0.01R per trade
-  Total R         +0.63R
+  Expectancy      +0.02R per trade
+  Total R         +1.37R
   Best / worst    +2.63R / -1.74R
   Max drawdown    -6.29R
 
-  Brackets left alone  +1.16R over 58 of these trades (as managed: +0.63R)
+  Brackets left alone  +1.85R over 59 of these trades (as managed: +1.37R)
   What was done after entry - stops moved, closes by hand, stops that
-  filled early - has cost 0.53R.
+  filled early - has cost 0.48R.
 
-  4 closed trade(s) not in calibration yet: `manage` moved their levels
+  5 closed trade(s) not in calibration yet: `manage` moved their levels
   and the bracket replay has not resolved them (or neither level came
   within its window).
 
@@ -41,537 +41,242 @@ Write this week's review. Today is 2026-12-19.
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   289 ideas passed on or dropped, 267 resolved
+  SHADOW BOOK   310 ideas passed on or dropped, 285 resolved
 ====================================================================
-  Never filled    53
-  Target first    61
-  Stop first      128
-  Expired         25   (neither level inside the window)
+  Never filled    61
+  Target first    62
+  Stop first      134
+  Expired         28   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.07R over 214 filled ideas   (trades actually taken: +0.01R)
+  Avg R if taken  -0.06R over 224 filled ideas   (trades actually taken: +0.02R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   189 passed ideas with a stated probability
+  CALIBRATION   196 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
-  0%-30%           7        28%       43%
-  30%-35%         90        32%       33%
-  35%-40%         76        36%       25%
+  0%-30%          10        28%       30%
+  30%-35%         92        32%       34%
+  35%-40%         78        36%       24%
   40%-45%         14        40%       64%
   45%-50%          2        45%        0%  <-- overconfident
 
-  Brier score     0.219   (lower is better; always saying the 32% base rate scores 0.219)
+  Brier score     0.217   (lower is better; always saying the 32% base rate scores 0.216)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   243 trades and passed ideas together with a stated probability
+  CALIBRATION   250 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
-  0%-30%           7        28%       43%
-  30%-35%         96        32%       33%
-  35%-40%        106        36%       28%
+  0%-30%          10        28%       30%
+  30%-35%         98        32%       34%
+  35%-40%        108        36%       28%
   40%-45%         28        41%       50%
   45%-50%          5        46%       20%  <-- overconfident
   50%-60%          1        52%      100%
 
-  Brier score     0.222   (lower is better; always saying the 33% base rate scores 0.222)
+  Brier score     0.220   (lower is better; always saying the 33% base rate scores 0.220)
 
 ```
 
 ## Closed trades without a thesis verdict
 
-2 in all, oldest first; the 2 below are this review's.
+1 in all, oldest first; the 1 below are this review's.
 
-### 2f2af560: AMGN long, proposed 2026-12-02 (open)
+### 125eea65: LYFT short, proposed 2026-12-08 (open)
 
-- limit entry planned at 482.0, filled 482.0; stop 468.0, target 507.0; conviction 3, P(target first) 0.39
-- Closed 2026-12-14 by stop at 468.8033: -0.94R, $-475. Left alone the bracket ended in stop at -1.00R
-- Catalyst: Wells Fargo upgraded AMGN to Overweight from Equal Weight, PT $550 from $460 (Mohit Bansal), CNBC 2026-12-02 07:08 ET; confirmed by TipRanks/The Fly and MarketBeat.
-- Thesis: Contrarian upgrade (13 of 37 analysts at buy; Wells models 8% revenue CAGR vs Street 4.5%) drove a breakout above the 481.21 20-day high to a 52-week high that held through the open, with healthcare leading today's rotation. Buy a small pullback toward the breakout level and let the bracket run.
-- Invalidation: Amgen announces a failed Phase 3 or an FDA setback (dazodalibep OASIZ, Uplizna gMG, MariTide); a broker downgrade of AMGN dated after Dec 2; or Wells Fargo withdraws or reverses the upgrade.
-- Bear case: Most of an upgrade's reaction lands on day one; AMGN is +3.7% today (1.45 ATR), +43% YTD and about 11% above the ~$437 consensus target, so the late buyer may be buying the top.
-
-### 6e84b63d: BA short, proposed 2026-12-14 (open)
-
-- stop entry planned at 149.81, filled 149.7766; stop 156.1, target 137.23; conviction 3, P(target first) 0.35
-- Closed 2026-12-18 by stop at 156.1: -1.00R, $-519. Left alone the bracket ended in stop at -1.00R
-- Catalyst: GE9X mid-seal fix failed validation testing (The Air Current Sun Dec 13; Boeing confirmed Dec 14, per CNBC and Investing.com 07:34 ET), renewing concern about 777X certification timing, which TD Cowen calls Boeing's biggest 2027 free-cash-flow variable.
-- Thesis: BA broke under its 155.56 52-week low on a fresh, dated program setback. In the first 35 minutes it held under that level (high 154.00) and fell to 150.06 while SPY and QQQ rallied, so the weakness is BA's own. December tax-loss selling in a stock down 26% YTD adds supply toward 137.
-- Invalidation: After Dec 14: Boeing, the White House or China's commerce ministry announces a firm China order for Boeing aircraft; or GE/Boeing announces the alternative seal design passed validation; or a broker upgrades BA.
-- Bear case: No delay has been announced and Boeing keeps its 2027 entry-into-service target. The stock is already 1.7 ATR down today, and a China order headline around the Trump-Xi G20 dinner (Trump floated 250 jets in late Nov) could squeeze it through 156.10.
+- market entry planned at 15.775, filled 15.759; stop 16.7, target 13.25; conviction 3, P(target first) 0.33
+- Closed 2026-12-21 by close at 15.0742: +0.74R, $+383. Left alone the bracket ended in expired at +0.69R
+- Catalyst: MoffettNathanson cut LYFT to Sell from Neutral, PT $19->$13, on decelerating US trip growth and FY27 downside (TheFly/TipRanks Dec 8 12:50 UTC; CNBC). Same firm cut UBER to Neutral; Stifel initiated DASH at Hold. Since the open LYFT broke its 15.65 20d low and UBER hit a 52w low of 62.18.
+- Thesis: A rare Sell rating from a top transport analyst, confirmed across the sector at the open, with LYFT pinned at its session low below the 20-day low. Downgrade drift plus weak small-cap breadth into a Fed hike favours continuation toward the $13 PT.
+- Invalidation: Lyft announces a takeover approach/strategic deal, a new or expanded AV partnership, or raised Q4/FY27 guidance after Dec 8; another broker upgrades LYFT after Dec 8; or MoffettNathanson reverses the call.
+- Bear case: The downgrade may already be priced after a 1-ATR drop; UBS says robotaxi risk is reflected in the shares, and the same analyst calls UBER cheap/oversold, which could set up a sector bounce after the Fed.
+- Notes: 2026-12-21: close requested - Condition 3: position is in its tenth session (opened 2026-12-08); bracket did not resolve.
 
 ## The past week's session logs
 
-### 2026-12-14.submit.txt
+### 2026-12-21.submit.txt
 
 ```
 ====================================================================
-  SESSION 2026-12-14   equity $103,562.86   day P&L -0.08%
-====================================================================
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . BA     short stop 149.80  stop 156.10  target 137.20  P 34%
-      . META   long  stop 689.50  stop 657.90  target 752.70  P 33%
-      . BMY    short stop 53.80  stop 57.00  target 47.40  P 26%
-      . FCX    short stop 48.70  stop 51.80  target 44.05  P 36%
-      . ABNB   long  stop 191.20  stop 184.90  target 203.80  P 31%
-
-  ----------------------------------------------------------------
-  No new positions today.
-  5 idea(s) for the shadow book.
-
-
-  Logged to journal.csv
-```
-
-### 2026-12-14.research.txt
-
-```
-37 lookups in 38 turns, 420 s
-WebSearch: stock futures Monday December 14 2026
-WebSearch: Bristol Myers Squibb shares fall December 14
-WebSearch: Boeing stock premarket December 14 2026
-WebFetch: https://swingfolio.com/daily/us/2026-12-14/morning
-WebFetch: https://kelo.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/
-WebFetch: https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/
-WebFetch: https://www.investing.com/news/stock-market-news/why-is-boeing-stock-sliding-today-93CH-5085171
-WebSearch: Amgen news December 2026
-WebSearch: Amgen AMGN stock downgrade OR analyst December 11 OR December 14 2026
-WebSearch: Lyft stock news December 14 2026
-WebSearch: Roblox upgrade JPMorgan Piper Sandler overweight December 14
-WebSearch: Meta stock record close December 11 2026 rally
-WebSearch: Airbnb ABNB stock close December 11 2026
-WebSearch: Freeport-McMoRan Wells Fargo downgrade copper December 14 2026
-WebSearch: Airbnb ABNB premarket December 14 2026
-WebSearch: November PPI forecast December 15 2026 consensus economic calendar this week retail sales
-WebSearch: Oracle fiscal second quarter earnings December 2026 date after close implied move
-WebFetch: https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13
-WebFetch: https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses
-WebFetch: https://www.heygotrade.com/en/news/meta-meta-stock-new
-```
-
-### 2026-12-14-open.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-14   equity $103,281.62   day P&L -0.35%
-====================================================================
-
-  [OK] BA SHORT
-      entry 149.81 (stop)  stop 156.10  target 137.23  [2.00R]
-      qty 82  notional $12,284  risk $515.78 (0.50% of equity, tier 0.5%)
-      P(target first) 35%   conviction 3
-      stated EV +0.05R   (breakeven P at 2.00R is 33%)
-
-  ----------------------------------------------------------------
-  BOOK-LEVEL ADMISSION   highest conviction first
-      book now: 1 positions/resting entries, gross 8%, net -8%, risk at stake 0.51%
-      + BA     admitted  -> gross 20%, net -20%, risk 1.01%
-
-  ----------------------------------------------------------------
-  1 approved, 0 rejected.  Total new risk $515.78 (0.50% of equity)
-
-  > BA short x82 submitted [pending_new]  id=f9276966
-
-  Logged to journal.csv
-```
-
-### 2026-12-14-open.research.txt
-
-```
-22 lookups in 23 turns, 162 s
-WebSearch: Boeing stock today 777X December 14 2026
-WebSearch: stock market today December 14 2026 Dow S&P Nasdaq
-WebSearch: Lyft stock December 14 2026
-WebFetch: https://www.investing.com/news/stock-market-news/why-is-boeing-stock-sliding-today-93CH-5085171
-WebSearch: Boeing China order Trump Xi G20 Miami
-WebFetch: https://www.marketscreener.com/news/boeing-777x-risks-facing-further-delays-as-ge-changes-engine-fix-ce7850d9d08dff21
-WebFetch: https://cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html
-WebSearch: Datadog stock jumps December 14 2026
-WebSearch: Chipotle stock falls December 14 2026 downgrade
-WebSearch: NAHB housing market index December 2026
-WebSearch: Chipotle CMG shares down Monday December 14
-WebSearch: Datadog DDOG shares rise Monday upgrade December 14 2026
-WebSearch: stocks open higher Monday tech rebound Oracle earnings Boeing Bristol Myers
-WebSearch: Sandisk Western Digital Micron shares rise December 14 2026 memory
-WebSearch: Musalem speech December 14 2026
-WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html
-WebFetch: https://mlq.ai/news/nasdaq-rises-13-at-the-open-as-oracle-gains-6-before-results/
-WebFetch: https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey
-WebSearch: Lyft news robotaxi partnership December 2026
-WebSearch: Boeing fourth quarter 2026 results date J
-```
-
-### 2026-12-15.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-15   equity $103,492.56   day P&L -0.05%
-====================================================================
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . NET    long  limit 318.00  stop 291.50  target 371.00  P 33%
-      . PFE    short stop 27.20  stop 27.98  target 25.95  P 28%
-      . ORCL   short stop 98.40  stop 104.50  target 86.20  P 24%
-      . XLE    short stop 57.40  stop 59.40  target 53.40  P 27%
-      . TSLA   long  limit 362.50  stop 342.00  target 403.50  P 30%
-
-  ----------------------------------------------------------------
-  No new positions today.
-  5 idea(s) for the shadow book.
-
-
-  Logged to journal.csv
-```
-
-### 2026-12-15.research.txt
-
-```
-36 lookups in 37 turns, 340 s
-WebSearch: stock futures December 15 2026 PPI Oracle earnings
-WebSearch: producer price index November 2026 PPI release December 15
-WebSearch: Oracle fiscal Q2 2027 results December 2026 shares
-WebSearch: wholesale prices November PPI rose fell economists expected Tuesday
-WebFetch: https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html
-WebSearch: FOMC December 2026 meeting decision date rate hike expectations this week calendar retail sales
-WebFetch: https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/
-WebSearch: Boeing stock news December 15 2026
-WebSearch: Trump Xi G20 Miami Boeing order China
-WebSearch: Lyft stock news December 2026
-WebFetch: https://www.benzinga.com/markets/equities/26/12/64148644/boeing-shares-rise-overnight-ge-777x-engine-redesign
-WebSearch: G20 summit Miami December 2026 Trump Xi meeting
-WebSearch: GE Aerospace GE9X seal redesign Boeing 777X December 15
-WebSearch: Cloudflare $8.6 billion AI infrastructure deal seven-year
-WebSearch: Pfizer stock down December 15 2026
-WebSearch: Pfizer 2027 guidance revenue outlook
-WebSearch: Cloudflare shares jump AI infrastructure agreement unnamed AI company December 2026
-WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey
-WebFetch: https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-508593
-```
-
-### 2026-12-15-open.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-15   equity $103,819.58   day P&L +0.26%
-====================================================================
-
-  [OK] NET LONG
-      entry 327.00 (limit)  stop 298.50  target 384.00  [2.00R]
-      qty 18  notional $5,886  risk $513.00 (0.49% of equity, tier 0.5%)
-      P(target first) 34%   conviction 3
-      stated EV +0.02R   (breakeven P at 2.00R is 33%)
-
-  ----------------------------------------------------------------
-  BOOK-LEVEL ADMISSION   highest conviction first
-      book now: 2 positions/resting entries, gross 20%, net -20%, risk at stake 1.00%
-      + NET    admitted  -> gross 25%, net -14%, risk 1.50%
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . XLF    short stop 53.15  stop 54.50  target 50.45  P 27%
-
-  ----------------------------------------------------------------
-  1 approved, 0 rejected.  Total new risk $513.00 (0.49% of equity)
-  1 idea(s) for the shadow book.
-
-  > NET long x18 submitted [pending_new]  id=884f376e
-
-  Logged to journal.csv
-```
-
-### 2026-12-15-open.research.txt
-
-```
-16 lookups in 17 turns, 160 s
-WebSearch: Cloudflare stock December 15 2026
-WebSearch: stock market today December 15 2026 Empire State manufacturing
-WebSearch: Lyft stock news December 15 2026
-WebSearch: Boeing stock today December 15 2026
-WebSearch: Cloudflare NET shares $8.6 billion AI deal analyst Tuesday
-WebSearch: Arm Holdings stock rises today December 15
-WebSearch: JPMorgan stock falls banks December 15 2026 conference expenses
-WebSearch: Accenture stock down December 15 2026
-WebFetch: https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm
-WebFetch: https://www.investing.com/news/analyst-ratings/cloudflare-stock-price-target-raised-to-371-by-rbc-capital-on-ai-deal-93CH-5087577
-WebSearch: Cloudflare breach rumor denied December 2026
-WebFetch: https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html
-WebSearch: Jefferies cuts bank earnings estimates bank stocks fall Fed hike December 2026
-WebSearch: Stoxx 600 banks fall lowest since June December 15 2026
-WebSearch: Boeing GE9X 777X engine redesign shares December 15 2026
-WebSearch: Micron fiscal Q1 2027 earnings date December 17 2026
-```
-
-### 2026-12-16.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-16   equity $103,943.81   day P&L +0.01%
-====================================================================
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . JBL    long  limit 272.00  stop 252.00  target 312.00  P 34%
-      . UNH    short stop 316.50  stop 331.00  target 287.50  P 30%
-      . SPY    short stop 685.50  stop 699.00  target 658.50  P 30%
-      . XLF    short stop 52.40  stop 53.75  target 49.70  P 30%
-      . SMH    short stop 405.00  stop 426.00  target 374.00  P 30%
-
-  ----------------------------------------------------------------
-  No new positions today.
-  5 idea(s) for the shadow book.
-
-
-  Logged to journal.csv
-```
-
-### 2026-12-16.research.txt
-
-```
-42 lookups in 43 turns, 318 s
-WebSearch: stock market today December 16 2026 futures
-WebSearch: chip stocks premarket rally AMD Micron December 16 2026
-WebSearch: economic calendar week December 14 2026 retail sales PMI
-WebSearch: US retail sales November report released December 16
-WebFetch: https://stockhub.kr/en/insights/macro-weekly-20261214
-WebSearch: AMD shares jump premarket Wednesday
-WebSearch: Jabil earnings first quarter fiscal 2027 results December 16 2026
-WebSearch: UnitedHealth stock falls premarket December 16
-WebFetch: https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html
-WebSearch: Trump Xi dinner Boeing order China December 2026
-WebFetch: https://gsmglobalnews.com/article/d20261216-g20finale1.html
-WebSearch: Steel Dynamics fourth quarter 2026 guidance shares
-WebSearch: Wall Street futures Wednesday retail sales chipmakers Trump Xi
-WebFetch: https://invezz.com/news/2026/12/16/nasdaq-futures-surge-250-points-5-things-to-know-before-wall-street-opens/
-WebFetch: https://swingfolio.com/daily/us/2026-12-16/morning
-WebSearch: Jabil posts first quarter fiscal 2027 results raises outlook
-WebSearch: Steel Dynamics provides fourth quarter 2026 earnings guidance December 2026
-WebFetch: https://unusualwhales.com/news/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16
-WebFetch: https://www.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5089871
-Web
-```
-
-### 2026-12-16-open.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-16   equity $104,150.68   day P&L +0.21%
-====================================================================
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . JBL    long  already logged or traded today - not counted twice
-      . PFE    short stop 25.55  stop 26.65  target 23.35  P 28%
-
-  ----------------------------------------------------------------
-  No new positions today.
-  1 idea(s) for the shadow book.
-
-
-  Logged to journal.csv
-```
-
-### 2026-12-16-open.research.txt
-
-```
-19 lookups in 20 turns, 156 s
-WebSearch: Jabil stock JBL shares today December 16 2026
-WebSearch: S&P Global flash PMI December 2026 US composite
-WebSearch: Accenture stock falls December 16 2026
-WebFetch: https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/
-WebFetch: https://tickeron.com/blogs/why-is-jabil-inc-jbl-stock-up-15-47-today-65594/
-WebSearch: Jabil shares open analyst price target raised December 16
-WebSearch: stock market today December 16 2026 PMI stocks Dow S&P Nasdaq
-WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html
-WebSearch: Boeing China order December 16 2026
-WebSearch: Lyft stock news December 16 2026
-WebFetch: https://stockanalysis.com/stocks/jbl/
-WebFetch: https://www.investing.com/equities/jabil-circuit
-WebSearch: Pfizer 2027 guidance December 16 2026 shares fall
-WebSearch: Accenture ACN shares down today December 16 2026 downgrade
-WebSearch: UnitedHealth investor day December 16 2026 stock reverses
-WebSearch: Pfizer stock downgrade price target cut December 16 2026
-WebFetch: https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html
-WebSearch: Boeing BA analyst upgrade OR seal validation December 2026
-WebSearch: Accenture first quarter fiscal 2027 earnings date December 2026
-```
-
-### 2026-12-17.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-17   equity $103,534.92   day P&L -0.16%
-====================================================================
-
-  ----------------------------------------------------------------
-  PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . LEN    short stop 63.40  stop 67.40  target 55.40  P 33%
-      . ACN    long  limit 229.50  stop 212.50  target 263.50  P 30%
-      . MRNA   long  stop 276.00  stop 246.00  target 336.00  P 27%
-      . HD     short stop 322.00  stop 331.00  target 304.00  P 32%
-
-  ----------------------------------------------------------------
-  No new positions today.
-  4 idea(s) for the shadow book.
-
-
-  Logged to journal.csv
-```
-
-### 2026-12-17.research.txt
-
-```
-38 lookups in 39 turns, 403 s
-WebSearch: stock market today December 17 2026 futures
-WebSearch: Moderna stock surges premarket December 17
-WebSearch: jobless claims Philly Fed December 17 2026
-WebSearch: stock futures Thursday Micron Accenture jobless claims
-WebSearch: Accenture first quarter fiscal 2027 results
-WebSearch: Moderna shares jump news
-WebFetch: https://cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html
-WebFetch: https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/
-WebFetch: https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050
-WebSearch: initial jobless claims week ended December 12 Labor Department
-WebSearch: Philadelphia Fed manufacturing index December 2026
-WebSearch: Lennar fourth quarter 2026 results deliveries guidance 2027 shares
-WebSearch: Lennar shares fall revenue miss home deliveries 2027 forecast December 16 2026
-WebSearch: Accenture Q1 fiscal 2027 bookings guidance shares premarket December 17 2026
-WebSearch: Boeing news December 17 2026
-WebSearch: Trump Xi call chips export Boeing order China December 16
-WebSearch: Lyft stock news December 2026 upgrade
-WebFetch: https://www.gurufocus.com/news/9260440/lennar-len-shares-slide-after-q4-miss-and-weak-2027-delivery-outlook
-WebSearch: LEN stock price premarket Lennar December 17
-WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-1
-```
-
-### 2026-12-17-open.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-17   equity $103,434.99   day P&L -0.26%
-====================================================================
-
-  [OK] ACN SHORT
-      entry 211.00 (stop)  stop 222.00  target 190.00  [1.91R]
-      qty 47  notional $9,917  risk $517.00 (0.50% of equity, tier 0.5%)
-      P(target first) 36%   conviction 3
-      stated EV +0.05R   (breakeven P at 1.91R is 34%)
-      ! no earnings_date given - rule 8 was not checked
-
-  ----------------------------------------------------------------
-  BOOK-LEVEL ADMISSION   highest conviction first
-      book now: 3 positions/resting entries, gross 26%, net -14%, risk at stake 1.51%
-      + ACN    admitted  -> gross 35%, net -24%, risk 2.01%
-
-  ----------------------------------------------------------------
-  1 approved, 0 rejected.  Total new risk $517.00 (0.50% of equity)
-
-  > ACN short x47 submitted [pending_new]  id=52a26f27
-
-  Logged to journal.csv
-```
-
-### 2026-12-17-open.research.txt
-
-```
-18 lookups in 19 turns, 257 s
-WebSearch: Lennar stock LEN shares today December 17 2026
-WebSearch: stock market today December 17 2026 open Dow S&P Nasdaq
-WebFetch: https://stockanalysis.com/stocks/len/
-WebFetch: https://finance.yahoo.com/quote/LEN/
-WebSearch: Accenture stock reverses lower earnings call December 17
-WebSearch: Boeing stock news December 17 2026
-WebSearch: economic data 10:00 ET December 17 2026 leading indicators Kansas City Fed
-WebFetch: https://www.investing.com/news/transcripts/earnings-call-transcript-accenture-tops-q1-2027-estimates-as-shares-rise-premarket-93CH-5092830
-WebSearch: Accenture shares turn negative after earnings guidance
-WebFetch: https://www.xtb.com/int/market-analysis/news-and-research/accenture-shares-sink-after-earnings
-WebFetch: https://stockanalysis.com/stocks/acn/
-WebSearch: Boeing China order upgrade 777X seal December 2026
-WebSearch: Lyft stock news this week December 2026
-WebSearch: Steel Dynamics fourth quarter 2026 earnings guidance December
-WebSearch: Accenture second-quarter fiscal 2027 earnings date March 2027
-WebFetch: https://stockanalysis.com/stocks/acn/history/
-WebSearch: Accenture ACN next earnings date estimated March 2027 marketbeat zacks
-WebFetch: https://tickeron.com/blogs/why-is-accenture-acn-stock-down-2-54-today-66795/
-```
-
-### 2026-12-18.submit.txt
-
-```
-====================================================================
-  SESSION 2026-12-18   equity $103,608.11   day P&L +0.09%
+  SESSION 2026-12-21   equity $102,839.60   day P&L -0.15%
 ====================================================================
 
   POSITION MANAGEMENT
 
-  [OK] ACN CLOSE x47
-      Resting entry withdrawn: the recorded invalidation (a broker upgrades ACN after Dec 17) happened on Dec 18. Jefferies upgraded to Buy with a $260 PT and William Blair also upgraded (Investing.com, TipRanks/TheFly, CNBC).
-      ! ACN entry is still resting unfilled at 211.00 - cancelling it
+  [OK] LYFT CLOSE x559
+      Condition 3: position is in its tenth session (opened 2026-12-08); bracket did not resolve.
 
   ----------------------------------------------------------------
+
+  [OK] VST LONG
+      entry 142.50 (limit)  stop 135.30  target 157.50  [2.08R]
+      qty 71  notional $10,118  risk $511.20 (0.50% of equity, tier 0.5%)
+      P(target first) 34%   conviction 3
+      stated EV +0.05R   (breakeven P at 2.08R is 32%)
+      ! entry 142.5 is 3.3% from last price 147.44
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 1 positions/resting entries, gross 8%, net -8%, risk at stake 0.51%
+      + VST    admitted  -> gross 18%, net +2%, risk 1.01%
 
   ----------------------------------------------------------------
   PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . MU     short stop 775.00  stop 850.00  target 625.00  P 32%
-      . COIN   short stop 84.40  stop 93.40  target 68.00  P 34%
-      . NKE    short stop 31.80  stop 34.10  target 27.20  P 30%
-      . DRI    long  stop 247.20  stop 237.50  target 266.00  P 33%
-      . ACN    long  limit 214.00  stop 202.00  target 235.00  P 33%
+      . ASML   short stop 1388.00  stop 1448.00  target 1268.00  P 30%
+      . NKE    short stop 31.20  stop 33.50  target 26.60  P 27%
+      . GOOGL  long  limit 286.00  stop 273.00  target 312.00  P 31%
+      . DAL    long  limit 81.70  stop 77.80  target 89.50  P 30%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $511.20
+```
+
+### 2026-12-21.research.txt
+
+```
+35 lookups in 36 turns, 396 s
+WebSearch: stock market today December 21 2026 futures
+WebSearch: premarket movers Monday December 21 2026
+WebSearch: economic calendar week of December 21 2026 GDP PCE durable goods jobless claims
+WebFetch: https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026
+WebSearch: Alphabet Google stock rises premarket December 21
+WebSearch: Vistra VST stock jumps news December 2026
+WebFetch: https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026
+WebFetch: https://mlq.ai/news/alphabet-jumps-37-premarket-as-anthropic-slips-before-nasdaq-100-debut/
+WebSearch: Vistra Amazon Beaver Valley small modular reactors
+WebSearch: Senate passes AI chip export controls China bill semiconductor stocks
+WebSearch: Berkshire Hathaway Delta Air Lines stake filing December 2026
+WebFetch: https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm
+WebSearch: Berkshire Delta Form 4 shares purchase 10% December 18 2026
+WebSearch: House vote chip export controls Monday Export Controls Modernization Act Nvidia
+WebFetch: https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+WebSearch: Vistra Amazon power purchase agreement Beaver Valley analyst reaction stock premarket
+WebSearch: 10-year Treasury yield 5% Fed rate hike expectations VIX December 2026
+WebFetch: https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/
+WebFetch
+```
+
+### 2026-12-21-open.submit.txt
+
+```
+====================================================================
+  SESSION 2026-12-21   equity $102,909.90   day P&L -0.08%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . LRCX   short market 187.23  stop 200.00  target 165.00  P 28%
 
   ----------------------------------------------------------------
   No new positions today.
-  1 position update(s) pending.
-  5 idea(s) for the shadow book.
+  1 idea(s) for the shadow book.
 
-  ! Market is closed. Next open: 2026-12-18T09:30:00-05:00
-    Orders will queue. Market orders will fill at the next open.
-
-  ~ ACN resting entry cancelled x47
 
   Logged to journal.csv
 ```
 
-### 2026-12-18.research.txt
+### 2026-12-21-open.research.txt
 
 ```
-33 lookups in 34 turns, 409 s
-WebSearch: stock futures Friday December 18 2026 Micron
-WebSearch: economic calendar December 18 2026 PCE consumer sentiment release
-WebSearch: Micron fiscal Q1 2027 results guidance shares fall
-WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html
-WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64286630/micron-blackberry-progress-software-and-other-big-stocks-moving-lower-in-fridays-pre-market-session
-WebFetch: https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
-WebSearch: stocks making biggest moves premarket Darden Carnival Nike FedEx December 18 2026
-WebFetch: https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html
-WebFetch: https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18
-WebSearch: Jefferies upgrades Accenture buy $260 price target
-WebSearch: Boeing news December 17 2026
-WebSearch: Lyft stock news December 2026
-WebSearch: Accenture upgraded Jefferies December 18 2026
-WebSearch: GE Aerospace 777X engine seal fix revising approach December 2026
-WebSearch: Nike fiscal Q2 2027 results Greater China guidance analyst reaction December 18
-WebSearch: Darden Restaurants Q2 fiscal 2027 results raises outlook Uber Eats Olive Garden
-WebSearch: VIX December 17 2026 close 10-year yield Fed hike stocks rally biggest gain
-WebFetch: https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exh
+20 lookups in 21 turns, 132 s
+WebSearch: stock market today December 21 2026
+WebSearch: Target eBay Best Buy shares fall December 21 2026
+WebSearch: Roblox stock jumps December 21 2026
+WebFetch: https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead
+WebSearch: chip equipment stocks Applied Materials Lam KLA fall export controls House vote Dec 21
+WebSearch: Vistra stock Amazon Beaver Valley analyst reaction price target
+WebFetch: https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/
+WebSearch: Vistra shares Monday Amazon nuclear deal trading
+WebSearch: Chicago Fed National Activity Index November 2026 released
+WebSearch: GM Ford Rivian shares rise Monday December 21
+WebSearch: retail stocks Target Best Buy eBay down Monday holiday sales
+WebSearch: Benzinga Why are X-Energy Vistra stocks soaring Monday
+WebSearch: Target stock downgrade December 21 2026
+WebSearch: eBay stock falls December 21 2026
+WebSearch: House vote export controls modernization act time 4 p.m. suspension December 21 2026
+WebFetch: https://www.yahoo.com/news/politics/articles/house-vote-post-nvidia-chip-100002032.html
+WebFetch: https://247wallst.com/investing/2026/12/21/mondays-biggest-dividend-stock-calls-from-wall-street-nike-darden-dollar-general-and-more
+WebSearch: Vistra VST price target raised Amazon deal December 21 analyst
+WebSearch: Roblox RBLX shares news today upgrade
+WebFetch: https://www.tipr
 ```
 
-### 2026-12-18-open.submit.txt
+### 2026-12-22.submit.txt
 
 ```
 ====================================================================
-  SESSION 2026-12-18   equity $103,352.95   day P&L -0.16%
+  SESSION 2026-12-22   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  [OK] GILD LONG
+      entry 159.00 (limit)  stop 154.40  target 167.00  [1.74R]
+      qty 111  notional $17,649  risk $510.60 (0.50% of equity, tier 0.5%)
+      P(target first) 40%   conviction 3
+      stated EV +0.10R   (breakeven P at 1.74R is 37%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 1 positions/resting entries, gross 10%, net +10%, risk at stake 0.50%
+      + GILD   admitted  -> gross 27%, net +27%, risk 0.99%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . LRCX   short market 177.00  stop 192.50  target 158.00  P 30%
+      . NVDA   short market 134.37  stop 143.00  target 120.00  P 30%
+      . AMRZ   long  limit 44.80  stop 42.90  target 48.50  P 30%
+      . XLE    long  limit 61.00  stop 59.50  target 63.80  P 32%
+
+  ----------------------------------------------------------------
+  1 approved, 0 rejected.  Total new risk $510.60 (0.50% of equity)
+  4 idea(s) for the shadow book.
+
+  ! Market is closed. Next open: 2026-12-22T09:30:00-05:00
+    Orders will queue. Market orders will fill at the next open.
+
+  > GILD long x111 submitted [pending_new]  id=38d2ee0f
+
+  Logged to journal.csv
+```
+
+### 2026-12-22.research.txt
+
+```
+37 lookups in 38 turns, 391 s
+WebSearch: stock market today December 22 2026 futures
+WebSearch: House vote chip export controls MATCH Act result
+WebSearch: oil prices jump December 22 2026
+WebFetch: https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+WebSearch: stock futures Tuesday chip stocks fall oil premarket Dec 22
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/nvidia-asml-adrs-drop-premarket-133727367.html
+WebFetch: https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access
+WebFetch: https://cnbc.com/2026/12/21/stock-market-today-live-updates.html
+WebSearch: economic calendar Tuesday December 22 2026 GDP durable goods consumer confidence ADP weekly
+WebSearch: Gilead FDA approval anito-cel multiple myeloma December 2026
+WebSearch: crude oil rises Strait of Hormuz December 22 2026 Brent WTI
+WebSearch: Gilead Kite anito-cel FDA approves press release
+WebFetch: https://finscans.com/news/2026/12/22/oil-prices-rally-as-iran-claims-two-more-tankers-hit-mines
+WebSearch: oil surges 4% Tuesday Hormuz tanker Iran crude jumps
+WebFetch: https://www.biospace.com/press-releases/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma
+WebSearch: Lam Research Applied Materials KLA shares MATCH Act China revenue exposure analyst December 22
+WebSearch: Gilead stock decline December 2026 why shares fell
+
+```
+
+### 2026-12-22-open.submit.txt
+
+```
+====================================================================
+  SESSION 2026-12-22   equity $102,909.89   day P&L +0.00%
 ====================================================================
 
   ----------------------------------------------------------------
   PASSED IDEAS   logged to the shadow book and scored later, no orders
-      . MU     short already logged or traded today - not counted twice
-      . PANW   long  stop 496.00  stop 465.00  target 558.00  P 32%
-      . SMH    short stop 454.50  stop 476.00  target 411.50  P 33%
+      . AMD    short market 465.00  stop 506.00  target 420.00  P 33%
+      . LRCX   short already logged or traded today - not counted twice
+      . TLT    long  limit 79.90  stop 79.15  target 81.40  P 30%
 
   ----------------------------------------------------------------
   No new positions today.
@@ -581,27 +286,188 @@ WebFetch: https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/
   Logged to journal.csv
 ```
 
-### 2026-12-18-open.research.txt
+### 2026-12-22-open.research.txt
 
 ```
-23 lookups in 24 turns, 164 s
-WebSearch: University of Michigan consumer sentiment December final December 18 2026
-WebSearch: cybersecurity stocks rally Palo Alto CrowdStrike Zscaler Fortinet December 18
-WebSearch: stock market today December 18 2026 open Micron quadruple witching
-WebFetch: https://www.lookonchain.com/feeds/86631
-WebFetch: https://startupfortune.com/cybersecurity-stocks-climb-while-the-rest-of-ai-sells-off-and-burry-says-its-too-much/
-WebFetch: https://www.lookonchain.com/feeds/86623
-WebFetch: https://m.lookonchain.com/http://www.lookonchain.com/feeds/86631
-WebFetch: https://m.lookonchain.com/http://www.lookonchain.com/feeds/86623
-WebFetch: https://www.benzinga.com/markets/equities/26/12/64104190/palo-alto-crowdstrike-stocks-are-soaring-on-ai-cyber-fears-heres-why-cramer-burry-arent-buying
-WebSearch: Palo Alto Networks record high cybersecurity stocks today why
-WebSearch: consumer sentiment December final 1-year inflation expectations University of Michigan released Friday
-WebSearch: Carnival earnings CCL stock December 18 2026 results guidance
-WebFetch: https://www.investing.com/news/company-news/palo-alto-networks-stock-hits-alltime-high-at-4822-usd-93CH-5095201
-WebSearch: AppLovin stock jumps today December 18
-WebSearch: Moderna stock falls today December 18 2026
-WebSearch: Palo Alto Networks Clutch Security acquisition announced
-WebSearch: "consumer sentiment" December 2026 final reading Michigan inflation expectations stocks
-WebSearch: Boeing news Decemb
+21 lookups in 22 turns, 161 s
+WebSearch: consumer confidence December 2026 Conference Board
+WebSearch: stock market today December 22 2026 chip stocks open
+WebSearch: Gilead stock Zenddmya approval shares December 22
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html
+WebFetch: https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026
+WebSearch: US consumer confidence December 101.5 expected 103.3 prior actual
+WebSearch: Trump sign chip export control bill White House MATCH Act
+WebSearch: Vistra stock news December 22 2026
+WebFetch: https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm
+WebSearch: Cadence Design stock falls export bill EDA December 22
+WebSearch: Gilead anito-cel Zenddmya analyst label Carvykti shares
+WebFetch: https://m.in.investing.com/news/stock-market-news/why-is-cadence-design-systems-stock-plummeting-today-93CH-5502062?ampMode=1
+WebSearch: investinglive US consumer confidence December 2026
+WebFetch: https://uk.advfn.com/stock-market/share-news/US-Consumer-Confidence-Retreated-in-December/99953430
+WebFetch: https://in.investing.com/news/stock-market-news/why-is-cadence-design-systems-stock-plummeting-today-93CH-5502062?ampMode=1
+WebSearch: "consumer confidence" 92.2 December Conference Board labor market
+WebSearch: oil prices Houthi Saudi Aramco attack December 22 Brent WTI
+```
+
+### 2026-12-23.submit.txt
+
+```
+====================================================================
+  SESSION 2026-12-23   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . KBH    short market 37.75  stop 40.30  target 32.60  P 26%
+      . XHB    short stop 93.90  stop 97.30  target 88.80  P 30%
+      . KRE    short market 60.80  stop 63.30  target 56.00  P 30%
+      . SMH    long  market 438.18  stop 414.00  target 474.00  P 32%
+      . LRCX   short limit 187.00  stop 196.50  target 165.00  P 28%
+      . DAL    long  limit 82.30  stop 77.70  target 89.00  P 32%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  6 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+```
+
+### 2026-12-23.research.txt
+
+```
+28 lookups in 29 turns, 368 s
+WebSearch: stock market today December 23 2026 futures
+WebSearch: GDP third estimate durable goods December 23 2026
+WebSearch: oil prices fall December 23 2026
+WebSearch: stocks futures Wednesday December 23 2026 GDP PCE chip stocks
+WebSearch: US third-quarter GDP third estimate released December 23 2026
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html
+WebFetch: https://cnbc.com/2026/12/22/stock-market-today-live-updates.html
+WebFetch: https://uk.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5050453
+WebFetch: https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce
+WebSearch: initial jobless claims week ended December 19 2026
+WebSearch: November durable goods orders 2026 report December 23
+WebSearch: Hub Group Ernst & Young auditor declined reappointment governance board independence
+WebSearch: KB Home fourth quarter 2026 results guidance deliveries shares
+WebSearch: KBW bank index bear market December 2026 banks falling why
+WebFetch: https://investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178
+WebFetch: https://www.sec.gov/Archives/edgar/data/0000940942/000119312526506924/d191954d8k.htm
+WebSearch: homebuilder stocks KB Home shares December 23 2026 mortgage rates Lennar
+WebSearch: Lam Research stock LRCX Decemb
+```
+
+### 2026-12-23-open.submit.txt
+
+```
+====================================================================
+  SESSION 2026-12-23   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . KBH    short already logged or traded today - not counted twice
+      . XHB    short already logged or traded today - not counted twice
+
+  ----------------------------------------------------------------
+  No new positions today.
+```
+
+### 2026-12-23-open.research.txt
+
+```
+16 lookups in 17 turns, 117 s
+WebSearch: new home sales November 2026
+WebSearch: Trump chip export bill sign veto December 23
+WebSearch: KB Home stock KBH today
+WebFetch: https://stockanalysis.com/stocks/kbh/
+WebFetch: https://mlq.ai/news/new-home-sales-fall-111-to-562000-pace-in-november-down-258-on-year/
+WebSearch: new home sales 562,000 November Census December 23 2026 homebuilders
+WebSearch: stock market today December 23 2026 stocks open
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html
+WebFetch: https://cnbc.com/2026/12/22/stock-market-today-live-updates.html
+WebSearch: "new home sales" November 11.1% 562,000
+WebSearch: SpaceX buy Nvidia chips $250 billion New York Times
+WebFetch: https://www.census.gov/construction/nrs/current/index.html
+WebSearch: Mosaic stock MOS rises December 23 2026
+WebSearch: Moderna stock falls December 23 2026
+WebSearch: Vistra VST stock news December 23
+WebSearch: Gilead GILD news December 23 2026
+```
+
+### 2026-12-24.submit.txt
+
+```
+====================================================================
+  SESSION 2026-12-24   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . SPY    long  market 736.85  stop 721.00  target 753.00  P 50%
+      . MP     short market 37.88  stop 41.50  target 32.00  P 35%
+      . CRM    short stop 152.40  stop 159.00  target 139.20  P 27%
+      . HOOD   long  market 79.23  stop 74.50  target 86.30  P 33%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  4 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+```
+
+### 2026-12-24.research.txt
+
+```
+27 lookups in 28 turns, 355 s
+WebSearch: stock futures Christmas Eve December 24 2026
+WebSearch: jobless claims December 24 2026
+WebSearch: Trump chip export bill sign veto December 24
+WebSearch: initial jobless claims week ending December 19 2026
+WebSearch: stock market today December 24 2026 futures
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html
+WebFetch: https://thecompanychronicle.com/story/before-the-bell-december-24-2026
+WebSearch: premarket movers December 24 2026 stocks moving before the bell
+WebSearch: Altria Japan Tobacco Imperial Brands £40 proposal
+WebSearch: Trump chip bill "sink" stocks Nvidia veto
+WebFetch: https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+WebSearch: KB Home stock close December 23 2026
+WebSearch: MP Materials stock falls trade truce extension rare earth December 24
+WebSearch: Robinhood Vlad Tenev performance award filing December 2026
+WebFetch: https://stockanalysis.com/stocks/kbh/
+WebFetch: https://stockanalysis.com/stocks/mp/
+WebSearch: Salesforce stock 52-week low December 2026 why down
+WebSearch: Santa Claus rally 2026 S&P 500 history odds window December 24 January 5
+WebSearch: Gilead Sciences news December 23 2026
+WebSearch: Imperial Brands board minded to recommend £40 Altria Japan Tobacco December 24 2026
+WebSearch: stocks close December 23 2026 S&P 500 Nasdaq Dow 50,000 chips ral
+```
+
+### 2026-12-24-open.submit.txt
+
+```
+2026-12-24: no trades proposed.
+  Half-day open +0.7% (SPY 739.32, just over its 20d high) with no new catalyst. Chip bill still unsigned (the review's SPY trigger, a dated veto/no-sign, did not happen), GILD/VST limits unfilled and cleared at the holiday, MP pass stands at 38.45. Would act Monday on an SPY pullback to 728-729 that holds, or on a dated chip-bill veto with SPY <=741.
+```
+
+### 2026-12-24-open.research.txt
+
+```
+14 lookups in 15 turns, 108 s
+WebSearch: Trump chip export bill veto sign December 24
+WebSearch: stock market today December 24 2026 open Dow S&P Nasdaq
+WebFetch: https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html
+WebSearch: Dell stock rises December 24 2026
+WebSearch: Moderna shares fall December 24 2026
+WebSearch: MP Materials stock today rare earth truce
+WebFetch: https://stockanalysis.com/stocks/mp/
+WebSearch: stocks making biggest moves midday December 24 2026
+WebFetch: https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+WebSearch: Sandisk stock December 24 2026
+WebSearch: Gilead Sciences news December 23 2026
+WebSearch: Vistra stock news December 2026
+WebSearch: Shopify stock up today December 24 2026
 ```
 

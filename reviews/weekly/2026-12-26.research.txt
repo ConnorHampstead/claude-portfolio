@@ -1,0 +1,24 @@
+23 lookups in 24 turns, 170 s
+WebSearch: MoffettNathanson Lyft downgrade Sell December 2026
+WebSearch: Lyft stock LYFT news December 2026
+WebFetch: https://stocktwits.com/news-articles/markets/equity/lyft-stock-draws-mixed-analyst-reactions-morgan-stanley-raises-price-target-moffett-nathanson-downgrades-shares-to-sell/cN50sZnR9H1
+WebSearch: Lyft shares fall week December 14 2026
+WebSearch: Lyft upgrade OR "autonomous" partnership announcement December 2026
+WebFetch: https://www.quiverquant.com/news/Lyft+Shares+Fall+as+Downgrades+and+Lower+Price+Targets+Weigh+on+Sentiment
+WebFetch: https://www.gurufocus.com/news/9258301
+WebSearch: Lyft stock rises December 2026
+WebFetch: https://news.jkn.co.kr/editions/english/post/1196648
+WebFetch: https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63996509/whats-going-on-with-lyft-stock-wednesday-2
+WebFetch: https://news.jkn.co.kr/editions/english/post/1194294
+WebSearch: Lyft upgraded Buy December 2026 analyst
+WebSearch: Lyft LYFT stock December 17 OR December 18 2026
+WebFetch: https://www.tipranks.com/news/the-fly/lyft-upgraded-to-buy-from-hold-at-benchmark
+WebSearch: Benchmark Kurnos upgrades Lyft Buy $20 Price Lock San Francisco lawsuit
+WebSearch: "Lyft" shares December 16 2026 OR "December 19, 2026" OR "December 21, 2026"
+WebSearch: Wells Fargo downgrades Lyft Underweight December 11 2026
+WebFetch: https://stocktwits.com/news-articles/markets/equity/lyft-stock-falls-after-bof-a-downgrades-on-autonomous-vehicle-risk/chf9v5pRber
+WebFetch: https://www.tipranks.com/news/the-fly/lyft-price-target-lowered-to-13-from-14-at-wells-fargo
+WebFetch: https://www.benzinga.com/node/64070007
+WebFetch: https://stocktwits.com/news-articles/markets/equity/arete-downgrades-uber-lyft-to-sell-warns-of-autonomous-vehicle-disruption-what-investors-need-to-know/cN5jMZpR9w4
+WebFetch: https://www.tradingpedia.com/2026/12/11/wells-fargo-warns-robotaxis-could-end-rideshare-duopoly/
+WebSearch: Fed raises rates December 2026 FOMC decision stocks reaction small caps
