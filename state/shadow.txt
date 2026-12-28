@@ -1,4 +1,2 @@
-  JPM    short stop         -1.00R  (passed 2026-12-11)
-  HD     short never filled   (passed 2026-12-17)
 
-  2 idea(s) resolved, 31 still pending.
+  0 idea(s) resolved, 25 still pending.

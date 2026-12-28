@@ -1,0 +1,42 @@
+
+====================================================================
+  SESSION 2026-12-28   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  [OK] CCL LONG
+      entry 28.90 (limit)  stop 27.55  target 30.45  [1.15R]
+      qty 381  notional $11,011  risk $514.35 (0.50% of equity, tier 0.5%)
+      P(target first) 50%   conviction 3
+      stated EV +0.07R   (breakeven P at 1.15R is 47%)
+
+  [OK] ORCL SHORT
+      entry 118.20 (limit)  stop 124.30  target 108.40  [1.61R]
+      qty 84  notional $9,929  risk $512.40 (0.50% of equity, tier 0.5%)
+      P(target first) 40%   conviction 3
+      stated EV +0.04R   (breakeven P at 1.61R is 38%)
+
+  ----------------------------------------------------------------
+  BOOK-LEVEL ADMISSION   highest conviction first
+      book now: 0 positions/resting entries, gross 0%, net +0%, risk at stake 0.00%
+      + CCL    admitted  -> gross 11%, net +11%, risk 0.50%
+      + ORCL   admitted  -> gross 20%, net +1%, risk 1.00%
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . SMH    short market 438.99  stop 459.00  target 409.00  P 36%
+      . RCL    long  limit 293.00  stop 282.00  target 308.50  P 40%
+      . SPY    long  limit 729.00  stop 717.00  target 740.40  P 47%
+      . SMCI   short market 26.02  stop 28.45  target 22.40  P 35%
+
+  ----------------------------------------------------------------
+  2 approved, 0 rejected.  Total new risk $1,026.75 (1.00% of equity)
+  4 idea(s) for the shadow book.
+
+  ! Market is closed. Next open: 2026-12-28T09:30:00-05:00
+    Orders will queue. Market orders will fill at the next open.
+
+  > CCL long x381 submitted [pending_new]  id=906adb8f
+  > ORCL short x84 submitted [pending_new]  id=e2c5fd3f
+
+  Logged to journal.csv
+

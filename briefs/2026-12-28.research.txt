@@ -1,0 +1,35 @@
+34 lookups in 35 turns, 451 s
+WebSearch: stock market today December 28 2026 futures
+WebSearch: Trump chip export bill veto sign December 2026
+WebSearch: stocks making biggest moves premarket December 28 2026
+WebFetch: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+WebSearch: Nvidia shares premarket Monday chip export bill law without signature
+WebSearch: economic calendar week of December 28 2026 pending home sales Chicago PMI jobless claims FOMC minutes
+WebFetch: https://tradingeconomics.com/articles/12242026175241.htm
+WebFetch: https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/
+WebSearch: cruise stocks fall Royal Caribbean Carnival Norwegian December 28
+WebSearch: US strikes Havana Cuba military targets Trump December 28
+WebSearch: Royal Caribbean Carnival shares premarket Cuba strikes
+WebSearch: Micron stock premarket December 28 2026
+WebSearch: Yahoo Finance stock market today Monday December 28 2026 Dow S&P 500 Nasdaq
+WebSearch: Fed December 2026 meeting rate hike decision FOMC
+WebFetch: https://uk.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5052342
+WebFetch: https://www.benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus
+WebFetch: https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026
+WebSearch: Super Micro SMCI stock falls premarket December 28
+WebSearch: China Commerce Ministry retaliation chip export law rare earth December 28 2026
+WebSearch: MP Materials stock premarket December 28 2026 rare earth
+WebFetch: https://premarketdaily.com/2026/12/28/why-are-sp-500-futures-falling-as-trump-announces-strikes-on-cuba/
+WebFetch: https://www.benzinga.com/trading-ideas/movers/26/12/64446708/bilibili-strive-anthropic-and-other-big-stocks-moving-lower-in-mondays-pre-market-session
+WebSearch: Financial Times OpenAI missed fourth quarter targets cash burn Oracle CoreWeave shares
+WebSearch: Royal Caribbean next earnings date Q4 2026 January 2027
+WebSearch: Oracle next earnings date March 2027 fiscal Q3
+WebFetch: https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/
+WebSearch: Oracle stock rally December 2026 why shares rose after earnings
+WebSearch: Gilead GILD stock price news December 28 2026
+WebSearch: Vistra VST stock news December 2026
+WebFetch: https://thecompanychronicle.com/story/cruise-stocks-fall-cuba-strike-december-28-2026
+WebSearch: Cuba responds US strike Havana retaliation Diaz-Canel statement
+WebSearch: Carnival CCL fourth quarter 2026 results December record earnings next report March 2027
+WebFetch: https://thriveinmarkets.com/calendar/2026-12-28/
+WebSearch: Royal Caribbean stock decline December 2026 why shares down from high
