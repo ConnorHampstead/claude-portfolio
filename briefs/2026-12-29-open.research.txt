@@ -1,0 +1,22 @@
+21 lookups in 22 turns, 152 s
+WebSearch: stock market today December 29 2026
+WebSearch: Case-Shiller home price index October 2026 released December 29
+WebSearch: OpenAI Oracle FT report response December 29
+WebSearch: China rare earth export restrictions response chip export law
+WebSearch: Oracle stock OpenAI missing targets report
+WebSearch: Cuba strike latest UN Security Council Tuesday cruise lines
+WebFetch: https://www.cruisehive.com/carnival-ship-adjusts-route-as-cruise-lines-respond-to-cuba-strikes/229050
+WebFetch: https://abc7.com/post/security-council-meet-us-strikes-cuba/20204161/
+WebSearch: OpenAI funding round statement Altman revenue December 29 2026
+WebSearch: China commerce ministry countermeasures chip bill rare earths Tuesday
+WebSearch: "Case-Shiller" "October 2026" annual gain
+WebSearch: Wall Street opens Tuesday Treasury yields 5% Cuba stocks Dec 29
+WebSearch: Cisco stock CSCO record high December 29 2026
+WebSearch: Moderna stock MRNA rises December 29 2026
+WebFetch: https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html
+WebFetch: https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5104759
+WebSearch: FHFA house price index October 2026
+WebSearch: Dow Inc stock DOW shares rise December 29
+WebSearch: Teradyne TER stock falls chip export law China December 2026
+WebSearch: Carnival cruise stocks Cuba December 29 2026
+WebSearch: Nvidia Jensen Huang Megaspeed executive Chinese intelligence report

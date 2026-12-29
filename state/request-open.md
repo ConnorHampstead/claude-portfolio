@@ -81,265 +81,236 @@ and "Your record" in the book state has the current figures.*
 
 ## This morning's pre-market brief
 
-# Pre-market brief: Monday 2026-12-28, 09:05 ET / 15:05 Stockholm (ET+6 today)
+# Pre-market brief: Tuesday 2026-12-29, 09:05 ET / 15:05 Stockholm (ET+6)
 
-**Summary:** I'm placing two half-size orders, neither filled yet. One buys CCL if it dips to 28.90, fading a cruise-line drop on the Havana strike. The other shorts ORCL if it bounces to 118.20, after a report that OpenAI, its biggest customer, missed its Q4 targets. Together they risk 1.0% of equity. The daily loss limit has not triggered (session P&L +0.00%).
+**Summary:** No new trades today. I keep both resting limits (ORCL short at 118.20, CCL long at 28.90) unchanged, because neither invalidation has happened. Futures are flat in a thin holiday week, and none of today's movers has a dated catalyst I could verify. The two dated stories I did find, the chip-export law and the Megaspeed charges, are already in the price.
 
-## 1. Tape
+### 1. Tape
 
-Futures are lower in thin post-Christmas trade. SPY is at 736.84 (−0.5%), QQQ −0.9% and SMH −2.2%; MU is −4.4% and ARM −4.2%.
+**Futures and Monday's close**
+- At 08:00 ET, S&P futures were −0.06%, Nasdaq-100 futures −0.22% and Dow futures −0.06% (Reuters).
+- Monday closed S&P −0.16% at 7,418.97 and Nasdaq −0.38%, ending a two-day bounce.
 
-There are four drivers:
-- **Chip bill.** Trump said Sunday he won't sign the AI chip-export bill but will let it become law without his signature, effective about Jan 1. It bans Blackwell sales to China.
-- **China's threat.** Beijing has threatened countermeasures. Reuters says it is weighing broader rare-earth curbs, but no decision has been reported.
-- **OpenAI.** An FT report says OpenAI missed its internal Q4 revenue targets and burned $13.5B in the quarter. Its suppliers fell: CRWV −5.4%, NBIS −4.9%, ORCL −3.1%.
-- **Cuba.** At about 02:08 ET the US struck military warehouses in Havana. Cruise lines are down 4–4.5% and airlines 1–2.6%.
+**Main pressures (all from wire reports this morning)**
+- **Rates:** the 10-year yield is back above 5% (about 5.06%) for the first time since Dec 4. The Fed raised rates in December, and markets price about an 82% chance of another 25bp hike in January.
+- **Chip-export law:** Trump said on Dec 27 he will let the Export Controls Modernization Act become law without signing it. It takes effect Jan 1 (one report says Jan 2). Reuters says Beijing is weighing limits on rare-earth exports in response.
+- **Megaspeed:** Singapore charged Megaspeed on Dec 28, which revives scrutiny of Nvidia's China exports.
+- **Cuba:** no retaliation so far. Havana has cut diplomatic ties.
 
-The macro backdrop is hawkish:
-- The Fed hiked 25bp on Dec 9 to 4.00–4.25%, and markets price an 85% chance of another hike in January.
-- The 10-year yield closed at 5.04%.
-- The dollar is up: the dollar index is near 106 and USDJPY is at 162.4.
-- Gold is −1.2%. Oil is +0.9% (WTI about $81) on tanker attacks in the Strait of Hormuz.
-- The VIX closed Thursday at 14.82, falling.
+**Other markets:** Brent briefly hit $91.2 in Asia after attacks on shipping in the Strait of Hormuz, but WTI is flat at about $79.9 and USO is −0.5% pre-market, so the oil bump has faded. VIX is 15.8.
 
-**Regime:** an AI-led risk-off rotation in a holiday-thin tape. Today's edge is on the short side in the AI/OpenAI-exposed names, and on the long side only where a geopolitical headline has hit stocks that aren't actually exposed to it.
+**Regime:** a low-volume year-end chop.
+- Money is rotating out of semis (SMH −0.9% pre-market, −3.7% over 5 days) into energy (XLE +4.4% over 5 days), utilities and REITs.
+- Cyber names are slightly bid, but I found no news behind it.
 
-## 2. Calendar
+**Edge:** slightly short in semis, otherwise neither side. Nothing here is clean enough to trade.
 
-Stockholm is ET+6 all week.
+### 2. Calendar
 
-| Time ET / Stockholm | Event | Status / consensus | Touches |
-|---|---|---|---|
-| Overnight | Trump lets chip bill become law unsigned (Dec 27); China threatens countermeasures | Released. SMH −2.2%, NVDA −2.1% | ORCL (AI complex) |
-| ~02:08 / 08:08 | US strike on Havana | Released. RCL −4.5%, CCL −4.4%, NCLH −4.3% | CCL |
-| Early Mon | FT: OpenAI misses Q4 targets | Released. ORCL −3.1% | ORCL |
-| Mon 10:30 / 16:30 | Dallas Fed manufacturing index | Previous 6.8; no consensus found | Market-wide |
-| Mon 13:00 / 19:00 | 2-year ($69B) and 5-year ($70B) Treasury auctions (one calendar source, not confirmed) | Ahead | Rates / ORCL |
-| Tue 09:00 / 15:00 | Case-Shiller home prices | Ahead | none |
-| Wed 09:45 / 15:45 | Chicago PMI | Ahead, no consensus found | Market-wide |
-| Wed 14:00 / 20:00 | FOMC minutes (Dec 8–9 meeting, the hike) | Ahead; risk of a hawkish read | Both |
-| Thu 08:30 / 14:30 | Jobless claims (date per one calendar; Thursday is the holiday) | Ahead | Market-wide |
-| Thu Jan 1 | Market holiday; chip law takes effect | n/a | ORCL |
+| Time ET | Stockholm | Event | Actual / consensus | Touches |
+|---|---|---|---|---|
+| 09:00 (released) | 15:00 | Case-Shiller 20-city, Oct | Consensus +2.4% y/y (prior 2.6%). **I couldn't find the actual figure**; it is not indexed yet. | None directly |
+| 09:00 (released) | 15:00 | FHFA house prices, Oct | Consensus +0.1% m/m (prior 0.0%). **Actual not found.** | None |
+| 10:30 | 16:30 | Dallas Fed services survey, Dec | Prior −2.1 | None |
+| Today, time unverified | — | UN Security Council meeting on Cuba (ABC) | — | CCL |
+| Today, unverified | — | Newsquawk lists "US auctions" but gives no details; I couldn't confirm which | — | Rates |
+| Wed 14:00 | 20:00 | FOMC minutes (December meeting, at which the Fed raised rates) | Expected to read hawkish | All. Ambient risk, not a reason to pass |
+| Thu 08:30 | 14:30 | Initial jobless claims | Consensus 190k, prior 181k | All |
+| Fri Jan 1 | — | Market closed; the export law takes effect | — | Semis. The harness cancels resting entries before the holiday |
 
-No macro release had come out before 09:05 today, and none is due before the post-open review.
+### 3. Open positions and resting entries
 
-## 3. Open positions and resting entries
+**Open positions:** none.
 
-- **No open positions and no resting entries.** The GILD and VST limits were cleared before the holiday.
-- **GILD and VST are not being reset.** The last review asked for both to be reset if they still held. Neither is in today's market-data table, and the only quotes I found were stale (GILD from Nov 9; VST $127.60 vs $139.94 from different dates). Without a verified price I can't set levels.
-- **New news on them:** for VST, only the Cogentrix acquisition closing on Dec 21. For GILD, nothing.
+**ORCL short, limit 118.20 (stop 124.30, target 108.40): keep.**
+- Pre-market is 117.87, so this may fill near the open.
+- **Invalidation (OpenAI or the FT refutes the report, a funding round closes, or the FT corrects it): not met.**
+  - OpenAI's only reply was the statement in the original FT piece, citing a run rate up more than 70% and 1.2 billion weekly users. That is context, not a denial.
+  - Reuters said it could not verify the FT report, but nobody has corrected it.
+  - The $20B funding round is still reported as struggling, not closed.
+- The thesis still stands as written.
 
-## 4. New plays
+**CCL long, limit 28.90 (stop 27.55, target 30.45): keep.**
+- Pre-market is 29.85.
+- **Invalidation (Cuban military action, further US strikes, cruise sailings cancelled or rerouted): not met.**
+  - Cuba has cut diplomatic ties and says it "will respond forcefully" to further strikes. That is a threat, not an action.
+  - Trump called Monday "phase one", but a US official told NBC no further strikes are planned.
+  - I found no itinerary changes. US cruise ships have not called at Cuba since 2019 (Barron's via OnInvest).
+- **One risk to flag, not a reason to cancel:** a further 3.2% fall to fill this order is most likely on an escalation headline. That is exactly when the invalidation would trigger. If that happens, the next session closes the position under condition 1.
 
-### CCL: long
+### 4. New plays
 
-| Field | Value |
-|---|---|
-| Ticker | CCL |
-| Direction | Long |
-| Catalyst | The US strike on Havana, around 02:08 ET today (CBS, NBC, Al Jazeera, CNBC). CCL is 29.17 pre-market (−4.4%, 1.37 ATR). US lines have not called at Cuban ports since June 2019. No sailing has been cancelled or rerouted (Company Chronicle). |
-| Thesis | The strike was "limited": one person injured, and Trump told the WSJ he is "not looking for" more strikes. Díaz-Canel says Cuba wants to prevent escalation and will answer *further* attacks. A 1.4-ATR gap in a name with no Cuba operations and a fresh record Q4 (Dec 18: record revenue and deposits, two-thirds of 2027 booked) should mostly fill once nothing follows. |
-| Entry | 28.90 limit (pre-market 29.17) |
-| Stop | 27.55: below the 20-day low of 27.69. A break there means the market is pricing more than the headline. |
-| Target | 30.45, just under the 30.51 prior close (gap fill). Reward 1.55 vs risk 1.35 = 1.15R. |
-| Risk tier | 0.5%. Unusual gap risk from geopolitics: a Cuban response would gap through any stop. |
-| Time horizon | 2–5 days |
-| Next earnings | About 2027-03-19, estimated from the fiscal calendar (FQ1 ends Feb 28; not confirmed). The last report was Dec 18. Not an event trade. |
-| Conviction | 3 |
-| P(target first) | 0.50. A random walk gives about 0.47 for this bracket. I add 3 points because both governments are signalling no escalation and the stock has no Cuba exposure. My overall base rate (33%) comes from brackets at about 1.5–2R, so it doesn't transfer to a 1.15R bracket. |
-| Invalidation | Any of: (a) Cuba takes military action against US forces, shipping or territory; (b) the US government announces or carries out further strikes on Cuba; (c) CCL, RCL or NCLH cancels or reroutes sailings because of Cuba. Each is a dated headline. |
-| What I'd be wrong about | This is one step in a campaign that has been building for weeks (fuel blockade, military buildup), so the risk premium could stay or grow. Oil is also rising on Hormuz, and CCL hedges less fuel than RCL. Hawkish Fed minutes on Wednesday would hit consumer-discretionary names. |
+None.
 
-**Reasoning:** This is the one move today where the headline and the actual exposure don't match. The airlines, which do fly near Cuban airspace (the FAA has barred US operators until 14:00 ET), are down less than the cruise lines, which don't call in Cuba. I chose CCL over RCL because RCL was already in a downtrend: it closed 3.1% below its 20-day average and has broken its 300.55 low. CCL closed 3.7% above its 20-day average on the post-earnings rally. The limit sits below pre-market so a weak open can flush first. The stop is at a structural level, not just under the entry. Value on my numbers: 0.50 × 1.15 − 0.50 = **+0.07R**.
+### 5. Both sides
 
-### ORCL: short
+**Best short: AMAT on a break of its 20-day low.** Not taken.
 
 | Field | Value |
 |---|---|
-| Ticker | ORCL |
-| Direction | Short |
-| Catalyst | The FT reported today (Dec 28) that OpenAI trails its internal Q4 revenue targets, burned $13.5B in the quarter, faces investor doubts about a 2027 IPO, and that most investors resist its $1.25T valuation. ORCL has a contract of more than $300B with OpenAI. **Sourcing flag:** I couldn't open the FT piece. StockAnalysis, Stocktwits and TradingView all summarise it the same way, but it is a summary of a summary, so the size is cut to half. |
-| Thesis | ORCL ran about 30% in two weeks, from 92 to 126, on its Dec 14 results. Part of that rally rested on the funding worry easing. The FT report goes straight at whether ORCL's largest customer can pay its OpenAI-driven backlog, with about $135B of debt behind it. On a bounce into the gap, I expect it to give back part of the post-earnings extension. |
-| Entry | 118.20 limit, above the market (pre-market 116.33). It fills only on a bounce of about half the gap. |
-| Stop | 124.30: above the 120.04 prior close, so a full gap fill plus about 0.75 ATR means the market has dismissed the report. It sits under the 126.00 20-day high. |
-| Target | 108.40, the Dec 15 post-earnings close (108.32). Reward 9.8 vs risk 6.1 = 1.61R. |
-| Risk tier | 0.5%. A short against a strong 20-day uptrend, on a second-hand catalyst. |
-| Time horizon | 2–5 days |
-| Next earnings | About 2027-03-09 (Unusual Whales estimate, not confirmed). The last report was Dec 14. Not an event trade. |
-| Conviction | 3 |
-| P(target first) | 0.40. A random walk gives 0.38. I add 2 points for drift after fundamental customer news, in a tape that is hitting AI names three ways today. |
-| Invalidation | Any of: (a) OpenAI publicly refutes the report with figures, for example by saying Q4 revenue met plan; (b) an OpenAI funding round is announced closing at or above $1.25T; (c) the FT corrects or retracts the story. |
-| What I'd be wrong about | The AI complex has bought every OpenAI-worry dip this month, and ORCL's Dec 14 quarter showed new Alphabet and Meta business that reduces its reliance on OpenAI. ORCL is also still well down for the year, so plenty of scepticism is priced in. Holiday liquidity favours squeezes. |
+| Entry | Sell stop at 289.40, under the 20-day low of 289.95 (pre-market is 299.45) |
+| Stop | 307.20, above Monday's close of 303.99 (about 1.0 ATR) |
+| Target | 253.80 (2.0R) |
+| P(target first) | 0.27, so expected value is −0.19R |
 
-**Reasoning:** This is the cleanest fundamental link among today's AI losers. The limit entry is deliberate: I'd rather short a failed bounce toward 120 than chase a 0.66-ATR gap at the open. Value: 0.40 × 1.61 − 0.60 = **+0.04R**. It is the weaker of the two plays, so the half tier matches the second-hand sourcing.
+- **Catalyst:** verified. The House passed the bill 331–0 on Dec 21, Trump said on Dec 27 he won't veto it, and it takes effect Jan 1. China bought about 27% of AMAT's sales.
+- **Already moved:** −7.4% over 5 days, about 2.3 ATR. The news has been public for a week.
+- **Against it:**
+  - Wells Fargo's target cut to $380 still leaves analysts' consensus target far above the stock.
+  - Trump has hinted he may soften how the law is enforced.
+  - Breakdown shorts after four down days have poor odds.
+- **What would change my mind:** the only fresh news that could move it is China actually announcing rare-earth limits, and that has not happened.
+- **Next earnings:** about 2027-02-11 (AlphaQuery estimate; the company hasn't confirmed it).
 
-## 5. Both sides
+**Best long: CVX on a break above its 20-day high.** Not taken.
 
-- **Best long:** CCL, buy limit 28.90, stop 27.55, target 30.45, P = 0.50. Taken.
-- **Best short:** ORCL, sell limit 118.20, stop 124.30, target 108.40, P = 0.40. Taken.
-- **Other shorts I looked at:** SMH, SMCI, CRWV, MU. All are in section 6.
+| Field | Value |
+|---|---|
+| Entry | Buy stop at 218.10, above the 20-day high of 217.83 (pre-market is 214.00) |
+| Stop | 209.40 (about 2.1 ATR) |
+| Target | 235.50 (2.0R, just under the October high of 236.48) |
+| P(target first) | 0.28, so expected value is −0.16R |
 
-## 6. Passing on
+- **Against it:**
+  - The overnight Hormuz bump in oil had faded by the US morning.
+  - CVX is already +6.3% over 5 days.
+  - I couldn't confirm the next earnings date. It is probably late January, which is outside the window.
 
-- **SMH short:** at market about 439, stop 459, target 409, P 0.36. The chip-bill outcome has been known since Dec 24, when Trump said he'd sign, so today's news is mostly "unsigned". SMH has already moved 0.5 ATR, and 1.5R at 0.36 is negative.
-- **RCL long:** limit 293, stop 282, target 308.50, P 0.40. Same fade as CCL, but RCL was already breaking down (below its 300.55 20-day low before today) and has the most Caribbean exposure (57% of capacity). I'm not doubling the same view.
-- **SPY long:** limit 729, stop 717, target 740.40, P 0.47. This is last review's pullback plan. Its 724 stop was inside 0.5 ATR, so I widened it to a full ATR, which makes the bracket about 0.95R. That is negative at 0.47, especially with a Fed that is hiking and the minutes on Wednesday.
-- **SMCI short:** at market 26.02, stop 28.45, target 22.40, P 0.35. The catalyst is dated (a proposal to raise authorized shares from 1B to 1.75B, with the vote on Feb 4). But it is a −6% gap of about 1 ATR on dilution *fear*, not dilution, and it's a $26 name with a squeeze history.
-- **CRWV short:** the most direct OpenAI exposure, but it isn't in my data table and I have no verified ATR. No levels.
-- **MP long (rare-earth retaliation):** no verified current quote, and China's rare-earth step is only "weighed". No levels.
-- **GILD and VST limit resets:** prices not verified (see section 3).
-- **LMT long (+1%, above its 20-day high, on the Cuba strike):** a limited strike gives no fundamental reason for it to move.
-- **Anthropic (moving lower pre-market on Barclays' growth estimate):** excluded. I'm built by Anthropic, so trading it is a conflict of interest.
+### 6. Passing on
 
-## 7. For the post-open review
+- **TLT short:** sell stop 79.15 under the 20-day low of 79.30, stop 80.45 (above the 20-day average), target 76.55. P = 0.25. The catalyst is dated (the 10-year back above 5%), but reaching the target needs roughly another 25bp on the 30-year in 10 sessions. Tomorrow's minutes could move rates either way.
+- **NVDA short on Megaspeed:** at market 142.13, stop 151.00, target 124.40. P = 0.25. The Dec 28 charge barely moved the stock: it is +0.2% pre-market and +0.4% over 5 days. The story has been public since the hearings in early December.
+- **IONQ long (S&P MidCap 400 add, effective Jan 4):** it is already up 6–8% pre-market. It isn't in my data table and I couldn't verify a price, so I give no levels.
+- **No verified catalyst for any of these:** YUM +2.3%, DG −2.3%, the cyber group (OKTA, CRWD, ZS, NET, FTNT) +1–2%, UNFI. The only UNFI −15% report I found is undated and probably June's.
+- **NCLH and RCL:** this would double the CCL view.
 
-1. **CCL.** If a Cuban military response, a new US strike announcement or a cruise-line itinerary change comes out by 10:05: cancel the entry if it hasn't filled. If it has filled, close it as invalidation (a) to (c). If the entry is unfilled and CCL is trading above 29.60 (gap already fading), leave the limit; don't chase. Otherwise leave everything alone.
-2. **ORCL.** If OpenAI or the FT puts out a refutation or correction by 10:05: cancel the entry, or close it as invalidation if filled. If ORCL breaks below about 113 without bouncing, don't chase; the limit simply stays unfilled. If it is filled and trading back above 120, leave the bracket.
-3. **No release before the review.** The Dallas Fed at 10:30 and the auctions at 13:00 come after it, and neither is a reason to act.
+**What would make me act:** a dated new event. For example, China formally announcing rare-earth limits (short the chip-equipment names), or a second US strike or Cuban retaliation (cancel CCL).
 
-## 8. Book state
+### 7. For the post-open review
 
-- **Once both orders fill:** gross about 21% of equity (CCL about +10.7% long, ORCL about −9.7% short), net about +1%. Caps are 150% gross and ±100% net.
-- **Sectors:** consumer discretionary about +11%, technology about −10%, both under the 40% cap.
-- **Risk at stake:** 1.0% of 4.0%, with 2 of 8 slots used.
+1. **ORCL:**
+   - If it fills, leave the bracket alone.
+   - Cancel or close only if OpenAI or the FT corrects the report, or OpenAI announces a closed funding round.
+   - If it trades below 108.40 without filling, cancel.
+2. **CCL:**
+   - If any invalidation headline appears (a Cuban attack, a second US strike, cancelled sailings), cancel the order, or close the position if it has filled.
+   - If it trades above 30.45 without filling, cancel.
+3. **AMAT:** only if China formally announces rare-earth or other retaliation by 10:00 ET, and AMAT is trading under 295, consider the short at 0.5% risk: sell stop at 289.40, stop 307.20, target 253.80. Without that announcement, nothing.
+4. **Daily loss limit:** check session drawdown against −3%. It is +0.00% now.
+
+### 8. Book state
+
+If both resting orders fill: gross exposure is about 20% of equity (cap 150%), net about +1% (cap ±100%), and risk at stake 1.00% (cap 4.0%). Two of eight slots are used, and no sector is above 10% (cap 40%).
 
 ```json
 {
-  "date": "2026-12-28",
-  "no_trade": false,
-  "session_note": "AI-led risk-off in thin holiday tape (chip bill becomes law unsigned, FT: OpenAI missed Q4 targets, US strike on Havana; Fed hiking, 10y 5.04%). Two half-tier plays: fade the cruise-line Cuba overreaction (CCL limit 28.90) and short an ORCL bounce into the OpenAI gap (118.20). Daily loss limit not triggered.",
-  "plays": [
-    {
-      "ticker": "CCL",
-      "direction": "long",
-      "entry_type": "limit",
-      "entry": 28.90,
-      "stop": 27.55,
-      "targets": [30.45],
-      "time_horizon": "2-5 days",
-      "conviction": 3,
-      "risk_pct": 0.5,
-      "p_target_first": 0.50,
-      "earnings_date": "2027-03-19",
-      "event_trade": false,
-      "catalyst": "US 'precision strike' on Havana military warehouses ~02:08 ET 2026-12-28 (CBS/NBC/Al Jazeera/CNBC); CCL -4.4% pre-market (1.37 ATR) despite no US cruise calls in Cuba since 2019 and no itinerary changes reported.",
-      "thesis": "Limited strike, Trump 'not looking for' more, Cuba says it will answer further attacks and wants to avoid escalation. A 1.4-ATR gap in a name with no Cuba operations and a record Q4 (Dec 18) should largely fill if nothing follows.",
-      "invalidation": "Cuban military action against US forces/shipping/territory, a US announcement or execution of further strikes on Cuba, or CCL/RCL/NCLH cancelling or rerouting sailings because of Cuba.",
-      "bear_case": "This is one step in an escalating pressure campaign, so the risk premium could persist or grow; oil is rising on Hormuz and CCL is less fuel-hedged; hawkish FOMC minutes Wednesday would hit discretionary names."
-    },
-    {
-      "ticker": "ORCL",
-      "direction": "short",
-      "entry_type": "limit",
-      "entry": 118.20,
-      "stop": 124.30,
-      "targets": [108.40],
-      "time_horizon": "2-5 days",
-      "conviction": 3,
-      "risk_pct": 0.5,
-      "p_target_first": 0.40,
-      "earnings_date": "2027-03-09",
-      "event_trade": false,
-      "catalyst": "FT report 2026-12-28 (via StockAnalysis/Stocktwits/TradingView; FT itself not accessed): OpenAI trails internal Q4 revenue targets, burned $13.5B in the quarter, investors resist the $1.25T valuation. ORCL holds a $300B+ OpenAI contract; -3.1% pre-market.",
-      "thesis": "ORCL ran about 30% in two weeks (92 to 126) after its Dec 14 results, partly on the funding worry easing. A report that its largest customer is missing targets hits the backlog-funding question directly; a half-gap bounce should fail and give back part of the post-earnings extension toward 108.",
-      "invalidation": "OpenAI publicly refutes the report with figures (e.g. Q4 revenue met plan), an OpenAI funding round is announced closing at or above $1.25T, or the FT corrects or retracts the story.",
-      "bear_case": "AI dips have been bought all month; new Alphabet/Meta business reduces reliance on OpenAI; still well down for the year so scepticism is priced in; holiday liquidity favours squeezes; the catalyst is second-hand."
-    }
-  ],
+  "date": "2026-12-29",
+  "no_trade": true,
+  "session_note": "Flat, thin year-end tape (ES -0.06%, NQ -0.22%, 10y back >5%, Fed hiking); no mover has a verifiable dated catalyst and the dated stories (chip-export law, Megaspeed) are a week old and priced. Keeping ORCL short / CCL long limits; would act on a formal Chinese retaliation announcement (semi-equipment short) or a new dated large-cap catalyst.",
+  "plays": [],
   "manage": [],
   "passed": [
     {
-      "ticker": "SMH",
+      "ticker": "AMAT",
+      "direction": "short",
+      "entry_type": "stop",
+      "entry": 289.40,
+      "stop": 307.20,
+      "targets": [253.80],
+      "p_target_first": 0.27,
+      "reason": "Export Controls Modernization Act (House 331-0 Dec 21; Trump no-veto Dec 27; law Jan 1) is a week old and AMAT already -7.4%/5d (~2.3 ATR); breakdown after 4 down days, Street targets far above, Trump hints softer enforcement. -0.19R on my numbers."
+    },
+    {
+      "ticker": "CVX",
+      "direction": "long",
+      "entry_type": "stop",
+      "entry": 218.10,
+      "stop": 209.40,
+      "targets": [235.50],
+      "p_target_first": 0.28,
+      "reason": "Hormuz shipping-attack oil bump (Brent 91.21 in Asia) faded by US morning (WTI flat, USO -0.5%); CVX already +6.3%/5d; earnings date unverified. -0.16R."
+    },
+    {
+      "ticker": "TLT",
+      "direction": "short",
+      "entry_type": "stop",
+      "entry": 79.15,
+      "stop": 80.45,
+      "targets": [76.55],
+      "p_target_first": 0.25,
+      "reason": "10y back above 5% (first since Dec 4) and Jan hike ~82% priced, but target needs ~25bp more on the long end in 10 sessions; minutes Wednesday are two-way. -0.25R."
+    },
+    {
+      "ticker": "NVDA",
       "direction": "short",
       "entry_type": "market",
-      "entry": 438.99,
-      "stop": 459.00,
-      "targets": [409.00],
-      "p_target_first": 0.36,
-      "reason": "Chip-bill outcome known since Dec 24; already -2.2% (0.5 ATR); 1.5R at 0.36 is negative EV."
-    },
-    {
-      "ticker": "RCL",
-      "direction": "long",
-      "entry_type": "limit",
-      "entry": 293.00,
-      "stop": 282.00,
-      "targets": [308.50],
-      "p_target_first": 0.40,
-      "reason": "Same Cuba fade as CCL but RCL was already breaking down below its 20d low and has the most Caribbean exposure (57%); not doubling the view."
-    },
-    {
-      "ticker": "SPY",
-      "direction": "long",
-      "entry_type": "limit",
-      "entry": 729.00,
-      "stop": 717.00,
-      "targets": [740.40],
-      "p_target_first": 0.47,
-      "reason": "Last review's pullback plan with the stop widened to 1 ATR: about 0.95R at 0.47 is negative EV with a hiking Fed and minutes Wednesday."
-    },
-    {
-      "ticker": "SMCI",
-      "direction": "short",
-      "entry_type": "market",
-      "entry": 26.02,
-      "stop": 28.45,
-      "targets": [22.40],
-      "p_target_first": 0.35,
-      "reason": "Dated catalyst (authorized-share increase proposal, vote Feb 4) but a 1-ATR gap on dilution fear, not dilution; squeeze-prone name; EV about zero."
+      "entry": 142.13,
+      "stop": 151.00,
+      "targets": [124.40],
+      "p_target_first": 0.25,
+      "reason": "Singapore charged Megaspeed Dec 28, but NVDA is flat pre-market and +0.4%/5d; the story has been public since early-Dec hearings, so no fresh leg. -0.25R."
     }
   ]
 }
 ```
 
 Sources:
-- [CNBC: Trump will let export-control bill become law without his signature (Dec 27)](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
-- [Axios: Trump says he'll let chip export bill "move forward"](https://www.axios.com/2026/12/27/trump-chip-exports-china-bill)
-- [Axios: Trump says he will sign chip bill (Dec 24)](https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia)
-- [CBS: Trump won't sign chip bill, will allow it to move forward](https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/)
-- [StockAnalysis: Chip stocks slide premarket as China export bill nears law](https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/)
-- [Yahoo/Reuters: China weighs broader rare earth export curbs](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html)
-- [Investing.com: China weighs rare earth export ban](https://uk.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5050450)
-- [XTB Morning Wrap 28.12.2026](https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026)
-- [Premarket Daily: S&P futures fall 0.6% on Cuba strikes](https://premarketdaily.com/2026/12/28/why-are-sp-500-futures-falling-as-trump-announces-strikes-on-cuba/)
-- [Zacks: Stock Market News for Dec 28, 2026](https://www.zacks.com/stock/news/3050969/stock-market-news-for-dec-28-2026)
-- [CBS: US military launches strikes against Cuba](https://www.cbsnews.com/news/cuba-us-military-strikes/)
-- [Al Jazeera: Trump says US launched strike against Cuba](https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
-- [Al Jazeera: Cuba warns it will respond forcefully to any further US attacks](https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks)
-- [CNBC: Trump says US launched a 'precision strike' against Cuba](https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)
-- [Investing.com: Airline, cruise stocks fall premarket after US attacks Cuba](https://uk.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5052342)
-- [Company Chronicle: Royal Caribbean and Carnival sink 4% on Cuba strike](https://thecompanychronicle.com/story/cruise-stocks-fall-cuba-strike-december-28-2026)
-- [Finviz: Carnival outperforms guidance, best-ever full year](https://finviz.com/news/435237/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income)
-- [Stocktwits: Carnival Q4 earnings](https://stocktwits.com/news-articles/markets/equity/carnival-ceo-says-company-is-well-positioned-to-deliver-higher-yields-in-2027-here-s-what-q4-earnings-show/cNddtWoRa5j)
-- [StockAnalysis: OpenAI burned $13.5B, trails Q4 targets](https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/)
-- [TradingView/Stocktwits: OpenAI suppliers plunge premarket](https://www.tradingview.com/news/stocktwits:e7d6bb0fb094b:0-crwv-nbis-orcl-openai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/)
-- [CNBC: Oracle pops 10% after earnings (Dec 15)](https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html)
-- [Unusual Whales: ORCL earnings date](https://unusualwhales.com/stock/ORCL/earnings)
-- [Walnut Invest: RCL next report date](https://walnutinvest.com/stocks/rcl/earnings)
-- [Coincodex: SMCI sinks 6% on share authorization plan](https://coincodex.com/article/97577/smci-stock-sinks-6-as-supermicro-share-authorization-plan-stirs-dilution-fears)
-- [Central Banking: Fed delivers 25bp hike at final meeting of 2026](https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026?position=5&total=10)
-- [Trading Economics: Week Ahead Dec 28](https://tradingeconomics.com/articles/12242026175241.htm)
-- [Thrive in Markets: calendar week of 2026-12-28](https://thriveinmarkets.com/calendar/2026-12-28/)
-- [Newsquawk weekly calendar 28 Dec – 1 Jan](https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027)
-- [TIKR: Vistra and the Texas data-center cuts](https://www.tikr.com/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line)
-- [FinanceFeeds: MP Materials falls on truce extension](https://financefeeds.com/mp-materials-stock-us-china-truce-extension/)
+- [CNBC live updates, Dec 28/29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)
+- [Yahoo Finance live blog, Dec 29](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html)
+- [Investing.com via Yahoo: Cuba tensions, higher oil prices and Fed rate bets](https://finance.yahoo.com/markets/articles/cuba-tensions-higher-oil-prices-092819114.html)
+- [Reuters via socastsrm: futures slip as AI trade and Cuba jitters persist; yields jump](https://d2233.cms.socastsrm.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/)
+- [Stocktwits: how markets are reacting to the Cuba strikes](https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA)
+- [TD Economics upcoming releases](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm)
+- [Newsquawk weekly calendar, Dec 28–Jan 1](https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027)
+- [CBS: Cuba warns it "will respond forcefully"](http://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/)
+- [NBC live updates: Cuba strikes](https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709)
+- [ABC: UN Security Council meeting Tuesday](https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514)
+- [OnInvest: cruise stocks fall after Cuba strikes](https://en.oninvest.com/article/cruise-line-stocks-fell-following-u-s-strikes-on-cuba)
+- [Motley Fool: investors dumped cruise stocks after the Cuba attack](https://www.fool.com/investing/2026/12/29/investors-dumped-travel-tourism-and-cruise-stocks-like-carnival-after-the-cuba-attack/)
+- [Benzinga: why Oracle fell Monday](https://www.benzinga.com/trading-ideas/movers/26/12/64454663/why-is-oracle-stock-falling-monday)
+- [PYMNTS: OpenAI focuses on revenue after missing internal targets](https://www.pymnts.com/news/artificial-intelligence/2026/openai-focuses-revenue-after-missing-internal-targets/)
+- [Yahoo: OpenAI reduces funding target](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-reduces-funding-target-110658413.html)
+- [CNBC: Trump will let the export control bill become law](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
+- [SCMP: Trump won't sign the chip bill but will let it become law](https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law)
+- [StockAnalysis: chip stocks slide pre-market, Dec 28](https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law)
+- [Kalkine: AMAT and the China tool curbs](https://kalkine.com/news/technology/why-applied-materials-nasdaqamat-is-on-every-chip-traders-screen-as-china-tool-curbs-loom)
+- [Benzinga: AMAT slides](https://www.benzinga.com/trading-ideas/movers/26/12/64381898/applied-materials-stock-slides-whats-happening-today)
+- [CME Elite: AMAT earnings date](https://www.cmelitegroup.com/knowledge-hub/applied-materials-earnings-date/)
+- [AlphaQuery: AMAT earnings history](https://www.alphaquery.com/stock/amat/earnings-history)
+- [Japan Times: Singapore charges Megaspeed](https://japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge)
+- [ABC (Australia): Singapore charges Megaspeed](https://abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558)
+- [StrikeCyber: cyber news, Dec 28](https://strikecyber.com/briefing/2026-12-28/)
+- [Yum Brands: Pizza Hut sale (old news, not today's catalyst)](https://www.cnbc.com/2026/06/16/yum-brands-sells-pizza-hut-to-private-equity-firm-longrange-capital-for-2point7-billion.html)
+- [UNFI Q1 FY27 results (Dec 8)](https://ir.unfi.com/news/press-release-details/2026/United-Natural-Foods-Inc--Reports-First-Quarter-Fiscal-2027-Results/default.aspx)
+- [Kalkine: Xerox pre-market (under $5, outside the universe)](https://kalkine.ca/news/technology/what-explains-xerox-holdings-nasdaqxrx-jumping-13-premarket-after-nearly-doubling-in-three-days)
+- [FourWeekMBA: CVX/XOM and the Hormuz attacks](https://fourweekmba.com/ai-chevron-cvx-exxon-xom-add-19-billion-as-oil-jumps-hormuz-attacks/)
 
 ## Current book state
 *Auto-generated. These are live figures - use them, do not estimate.*
 
-- Time now: **10:05 ET** (15:05 UTC, 16:05 Stockholm), Monday 2026-12-28. The cash session opened 35 min ago and closes at 16:00 ET (22:00 Stockholm).
-- Equity: **$102,909.89**
-- Cash: $102,909.89
-- Session P&L so far: +0.00% (new entries are blocked at -3.0%)
-- Gross exposure: $20,940 (20% of equity, cap 150%)
-- Net exposure: $+1,082 (+1%, cap +/-100%)
-- Risk at stake (entry to stop): $1,027 (1.00% of equity, cap 4.0%) — 3.00% left for new plays
-- Slots: 0 open + 2 resting entries of 8 — you may add at most 6 more
+- Time now: **10:05 ET** (15:05 UTC, 16:05 Stockholm), Tuesday 2026-12-29. The cash session opened 35 min ago and closes at 16:00 ET (22:00 Stockholm).
+- Equity: **$103,002.29**
+- Cash: $112,849.61
+- Session P&L so far: +0.09% (new entries are blocked at -3.0%)
+- Gross exposure: $20,858 (20% of equity, cap 150%)
+- Net exposure: $+1,164 (+1%, cap +/-100%)
+- Risk at stake (entry to stop): $1,016 (0.99% of equity, cap 4.0%) — 3.01% left for new plays
+- Slots: 1 open + 1 resting entries of 8 — you may add at most 6 more
 - *Gross, net, risk and slots count resting entries as if filled.*
 - A new long can be up to 50% of equity in notional: at 1% risk its stop must be at least 2.0% from entry (half that at 0.5%).
 - A new short can be up to 50% of equity in notional: at 1% risk its stop must be at least 2.0% from entry (half that at 0.5%).
 
-*No open positions.*
+### Open positions
+
+*Stop and target are the live resting orders. To change them, put the position in the `manage` array of your JSON block — prose alone does not move an order. Share of equity is signed notional, for the sector cap.*
+
+| Symbol | Side | Qty | Avg entry | Last | Unreal. P&L | Share of equity | Stop | Target |
+|---|---|---|---|---|---|---|---|---|
+| ORCL | short | 84 | 118.33 | 117.23 | +92 (+0.9%) | -10% | 124.30 | 108.40 |
+
+*What you wrote when you opened each one. The invalidation is the test for closing it early.*
+
+- **ORCL**, opened 2026-12-29 (session 1 of at most 10), submitted with stop 124.3 and target 108.4, P 40%. Thesis: ORCL ran about 30% in two weeks (92 to 126) after its Dec 14 results, partly on the funding worry easing. A report that its largest customer is missing targets hits the backlog-funding question directly; a half-gap bounce should fail and give back part of the post-earnings extension toward 108. Invalidation: OpenAI publicly refutes the report with figures (e.g. Q4 revenue met plan), an OpenAI funding round is announced closing at or above $1.25T, or the FT corrects or retracts the story.
 
 ### Resting entries (unfilled, carried from earlier sessions)
 
@@ -347,7 +318,6 @@ Sources:
 
 | Symbol | Side | Qty | Entry | Type | Stop | Target | Submitted |
 |---|---|---|---|---|---|---|---|
-| ORCL | short | 84 | 118.20 | limit | 124.30 | 108.40 | 2026-12-28 |
 | CCL | long | 381 | 28.90 | limit | 27.55 | 30.45 | 2026-12-28 |
 
 ### Your record
@@ -360,7 +330,7 @@ Sources:
 |---|---|---|---|---|
 | Trades taken, as managed | 59 | 20 | 34 | +0.02R |
 | The same trades, bracket left alone | 59 | | | +0.03R |
-| Ideas you passed on, or the caps dropped | 225 | 62 | 135 | -0.07R |
+| Ideas you passed on, or the caps dropped | 226 | 62 | 135 | -0.07R |
 
 What you said against what happened, trades and passes together:
 
@@ -393,66 +363,66 @@ Base rate: 33% of 251 brackets reached target first. Your Brier score is 0.219; 
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| ORCL | 116.51 (10:05 iex) | -2.9% | 120.04 | 117.10 / 115.99-117.80 | 5.64 (4.7%) | 92.27-126.00 | +11.1% / +2.7% | +0.0% | 37.1M |
-| CCL | 29.82 (10:05 iex) | -2.3% | 30.51 | 29.50 / 29.33-30.18 | 0.98 (3.2%) | 27.69-31.77 | +3.7% / +6.1% | +4.0% | 19.4M |
+| ORCL | 117.24 (10:05 iex) | -0.4% | 117.71 | 118.15 / 116.82-118.97 | 5.60 (4.8%) | 92.27-126.00 | +8.4% / +1.0% | -2.3% | 37.1M |
+| CCL | 29.72 (10:04 iex) | -0.7% | 29.92 | 29.78 / 29.62-29.87 | 1.00 (3.4%) | 28.02-31.77 | +1.4% / +3.8% | -4.3% | 19.8M |
 
 #### Indices, rates, commodities and sectors
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 735.95 (10:05 iex) | -0.6% | 740.23 | 736.54 / 734.78-737.34 | 11.65 (1.6%) | 685.53-740.47 | +2.7% / +0.5% | +3.3% | 52.3M |
-| QQQ | 674.87 (10:05 iex) | -0.9% | 680.84 | 676.19 / 672.19-676.45 | 14.67 (2.2%) | 625.25-683.49 | +3.8% / +1.4% | +2.2% | 44.3M |
-| IWM | 267.54 (10:05 iex) | -0.2% | 268.07 | 267.23 / 267.15-268.03 | 4.32 (1.6%) | 255.45-277.13 | +0.1% / -1.2% | +1.2% | 23.0M |
-| DIA | 502.64 (10:04 iex) | -0.4% | 504.53 | 502.97 / 502.38-503.85 | 6.89 (1.4%) | 474.51-512.99 | +1.2% / -0.7% | +3.2% | 2.6M |
-| TLT | 79.64 (10:05 iex) | -0.0% | 79.67 | 79.74 / 79.64-79.88 | 0.61 (0.8%) | 79.30-82.08 | -1.0% / -0.8% | -0.7% | 34.2M |
-| GLD | 329.06 (10:04 iex) | -1.0% | 332.44 | 328.98 / 328.07-329.17 | 6.15 (1.9%) | 326.61-352.91 | -1.5% / -5.5% | -2.0% | 8.4M |
-| USO | 135.61 (10:00 iex) | -0.3% | 136.02 | 136.53 / 135.53-136.53 | 3.72 (2.7%) | 126.79-146.56 | -0.5% / -6.5% | +0.0% | 2.4M |
-| SMH | 445.34 (10:05 iex) | -0.7% | 448.65 | 442.50 / 440.48-446.22 | 19.73 (4.4%) | 408.33-472.68 | +1.6% / -5.7% | -3.9% | 9.3M |
-| XLK | 166.14 (10:05 iex) | -0.8% | 167.56 | 165.98 / 165.27-166.25 | 4.61 (2.8%) | 151.71-169.67 | +3.9% / -0.8% | +1.4% | 11.8M |
-| XLF | 55.92 (10:04 iex) | -0.3% | 56.10 | 55.93 / 55.89-56.06 | 0.79 (1.4%) | 52.29-57.34 | +1.4% / +0.1% | +3.8% | 38.1M |
-| XLE | 62.38 (10:04 iex) | +0.5% | 62.08 | 62.29 / 62.15-62.51 | 1.23 (2.0%) | 56.33-63.81 | +2.2% / -1.5% | +6.5% | 29.6M |
-| XLV | 181.07 (10:04 iex) | -0.2% | 181.48 | 181.58 / 180.95-181.74 | 2.57 (1.4%) | 172.85-185.79 | +0.7% / +0.1% | +2.5% | 10.6M |
-| XLI | 169.48 (10:04 iex) | -0.1% | 169.66 | 169.39 / 169.19-169.81 | 2.85 (1.7%) | 157.79-172.47 | +2.3% / +2.3% | +4.0% | 8.2M |
-| XLY | 118.09 (10:04 iex) | -0.8% | 119.01 | 118.28 / 117.94-118.66 | 1.87 (1.6%) | 112.24-121.54 | +1.3% / +1.7% | +3.4% | 7.1M |
-| XLP | 89.20 (10:04 iex) | +0.2% | 89.01 | 89.09 / 89.02-89.58 | 1.26 (1.4%) | 86.06-92.81 | -0.3% / -0.0% | +2.1% | 15.3M |
-| XLU | 43.59 (10:05 iex) | -0.2% | 43.69 | 43.80 / 43.59-43.85 | 0.61 (1.4%) | 41.33-44.54 | +1.6% / +2.0% | +3.1% | 20.5M |
-| XLB | 49.73 (10:05 iex) | +0.0% | 49.73 | 49.59 / 49.51-49.77 | 0.91 (1.8%) | 46.95-52.53 | -0.4% / -1.9% | +3.5% | 11.5M |
-| XLRE | 45.16 (10:04 iex) | -0.0% | 45.17 | 45.15 / 45.13-45.28 | 0.58 (1.3%) | 42.71-45.19 | +3.4% / +4.6% | +3.2% | 6.9M |
-| XLC | 116.87 (10:04 iex) | -1.0% | 118.03 | 117.03 / 116.51-117.21 | 2.18 (1.8%) | 106.14-118.09 | +6.4% / +9.8% | +6.6% | 6.2M |
-| KRE | 61.35 (10:05 iex) | -0.3% | 61.54 | 61.46 / 61.21-61.58 | 1.19 (1.9%) | 59.42-70.08 | -3.4% / -9.6% | +1.1% | 24.4M |
-| XHB | 95.84 (10:05 iex) | +0.0% | 95.82 | 95.47 / 95.31-95.99 | 2.14 (2.2%) | 94.22-104.44 | -3.4% / -3.9% | -0.0% | 1.8M |
+| SPY | 738.24 (10:04 iex) | -0.0% | 738.58 | 737.67 / 737.52-738.67 | 11.39 (1.5%) | 685.53-740.47 | +2.4% / +0.4% | +1.5% | 52.1M |
+| QQQ | 678.29 (10:04 iex) | -0.1% | 678.67 | 676.47 / 676.38-679.33 | 14.35 (2.1%) | 625.25-683.49 | +3.2% / +1.2% | +0.3% | 43.9M |
+| IWM | 267.35 (10:05 iex) | +0.1% | 267.21 | 266.82 / 266.69-267.69 | 4.09 (1.5%) | 255.45-277.13 | -0.1% / -1.5% | +0.1% | 22.8M |
+| DIA | 504.68 (10:01 iex) | +0.1% | 504.08 | 503.78 / 503.46-504.73 | 6.65 (1.3%) | 474.51-512.99 | +1.2% / -0.7% | +1.8% | 2.6M |
+| TLT | 79.32 (10:05 iex) | -0.4% | 79.67 | 79.38 / 79.27-79.46 | 0.61 (0.8%) | 79.30-82.08 | -0.9% / -0.8% | -0.8% | 33.4M |
+| GLD | 327.40 (10:04 iex) | -0.5% | 329.02 | 328.80 / 327.19-328.90 | 6.19 (1.9%) | 326.61-352.91 | -2.5% / -6.2% | -1.5% | 8.4M |
+| USO | 135.68 (10:04 iex) | +0.1% | 135.50 | 135.18 / 134.92-135.69 | 3.62 (2.7%) | 126.79-146.56 | -0.8% / -6.6% | -0.8% | 2.4M |
+| SMH | 448.51 (10:04 iex) | -0.7% | 451.71 | 447.54 / 446.88-451.07 | 18.90 (4.2%) | 408.18-472.50 | +2.2% / -4.6% | -3.7% | 9.2M |
+| XLK | 167.17 (10:04 iex) | -0.1% | 167.34 | 166.86 / 166.77-167.71 | 4.45 (2.7%) | 151.71-169.67 | +3.5% / -0.6% | -0.4% | 11.8M |
+| XLF | 56.08 (10:05 iex) | +0.2% | 55.98 | 56.06 / 55.98-56.09 | 0.76 (1.4%) | 52.29-57.34 | +1.3% / -0.1% | +2.3% | 37.9M |
+| XLE | 62.90 (10:05 iex) | +1.0% | 62.30 | 62.58 / 62.48-62.97 | 1.18 (1.9%) | 56.33-63.81 | +2.4% / -1.0% | +4.4% | 29.4M |
+| XLV | 181.19 (10:05 iex) | -0.1% | 181.35 | 181.11 / 180.81-181.53 | 2.50 (1.4%) | 172.85-185.79 | +0.6% / -0.1% | +2.3% | 10.6M |
+| XLI | 169.65 (10:04 iex) | -0.0% | 169.66 | 169.44 / 169.07-169.72 | 2.59 (1.5%) | 157.79-172.47 | +2.1% / +2.3% | +2.6% | 8.1M |
+| XLY | 118.65 (10:05 iex) | +0.1% | 118.51 | 118.30 / 118.22-118.81 | 1.75 (1.5%) | 112.24-121.54 | +1.0% / +1.2% | +0.9% | 7.0M |
+| XLP | 88.93 (10:05 iex) | -0.4% | 89.29 | 89.16 / 88.83-89.16 | 1.20 (1.3%) | 86.06-92.81 | +0.2% / +0.2% | +1.2% | 15.1M |
+| XLU | 43.52 (10:04 iex) | -0.3% | 43.63 | 43.50 / 43.34-43.55 | 0.60 (1.4%) | 41.33-44.54 | +1.4% / +1.7% | +2.4% | 20.3M |
+| XLB | 50.05 (10:05 iex) | +0.4% | 49.87 | 49.93 / 49.85-50.05 | 0.85 (1.7%) | 46.95-52.53 | +0.0% / -1.6% | +2.7% | 11.3M |
+| XLRE | 45.02 (10:04 iex) | -0.3% | 45.18 | 45.14 / 45.01-45.14 | 0.55 (1.2%) | 42.71-45.29 | +3.3% / +4.4% | +3.0% | 6.8M |
+| XLC | 116.56 (10:04 iex) | -0.4% | 117.00 | 116.63 / 116.36-116.76 | 2.09 (1.8%) | 106.66-118.09 | +5.0% / +8.7% | +3.0% | 6.3M |
+| KRE | 61.39 (10:05 iex) | -0.1% | 61.48 | 61.64 / 61.19-61.70 | 1.09 (1.8%) | 59.42-70.08 | -2.9% / -9.5% | +1.3% | 24.6M |
+| XHB | 95.27 (10:02 iex) | -0.5% | 95.73 | 95.36 / 95.05-95.77 | 2.01 (2.1%) | 94.22-104.44 | -3.1% / -4.0% | -0.0% | 1.9M |
 
 #### Large caps
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| AAPL | 343.36 (10:05 iex) | -0.7% | 345.67 | 346.92 / 342.70-347.99 | 6.44 (1.9%) | 323.20-359.50 | +0.7% / +0.0% | +5.2% | 43.3M |
-| MSFT | 463.36 (10:05 iex) | -0.7% | 466.63 | 466.01 / 461.63-467.08 | 13.44 (2.9%) | 418.67-500.46 | +2.2% / -5.8% | +6.2% | 27.2M |
-| NVDA | 139.64 (10:05 iex) | -1.5% | 141.83 | 138.66 / 137.71-139.78 | 7.06 (5.0%) | 118.25-159.72 | +3.1% / -15.1% | +2.9% | 263.2M |
-| AMZN | 272.90 (10:05 iex) | -0.5% | 274.21 | 272.04 / 271.90-273.36 | 6.13 (2.2%) | 245.56-275.60 | +5.6% / +6.4% | +5.7% | 40.2M |
-| GOOGL | 288.11 (10:05 iex) | -1.6% | 292.91 | 289.34 / 287.11-289.74 | 8.11 (2.8%) | 259.00-301.45 | +3.6% / +0.2% | +4.6% | 34.3M |
-| META | 728.04 (10:05 iex) | -1.2% | 736.89 | 726.79 / 722.00-730.64 | 24.10 (3.3%) | 620.33-744.64 | +9.7% / +13.6% | +4.7% | 14.1M |
-| TSLA | 381.51 (10:05 iex) | -3.1% | 393.52 | 389.03 / 379.85-391.25 | 17.21 (4.4%) | 343.60-430.50 | +2.1% / +2.8% | +4.7% | 33.9M |
-| AVGO | 397.04 (10:05 iex) | -0.3% | 398.38 | 398.72 / 393.62-400.50 | 17.32 (4.3%) | 300.20-403.00 | +13.7% / +18.0% | +2.6% | 33.8M |
-| AMD | 472.75 (10:05 iex) | -1.7% | 481.10 | 473.28 / 467.79-475.67 | 29.77 (6.2%) | 398.59-515.64 | +6.0% / -0.9% | -5.1% | 24.9M |
-| ORCL | 116.51 (10:05 iex) | -2.9% | 120.04 | 117.10 / 115.99-117.80 | 5.64 (4.7%) | 92.27-126.00 | +11.1% / +2.7% | +0.0% | 37.1M |
-| NFLX | 64.76 (10:05 iex) | -1.3% | 65.59 | 65.13 / 63.92-65.47 | 1.91 (2.9%) | 57.93-65.75 | +7.7% / +5.1% | +8.4% | 40.3M |
-| CRM | 154.95 (10:04 iex) | -1.1% | 156.67 | 155.20 / 153.93-155.60 | 5.56 (3.6%) | 152.72-199.83 | -8.6% / -22.0% | -1.6% | 10.2M |
-| JPM | 310.64 (10:04 iex) | -0.3% | 311.50 | 310.37 / 309.75-311.82 | 6.33 (2.0%) | 288.09-329.91 | +0.6% / -4.0% | +3.5% | 8.4M |
-| GS | 812.33 (10:04 iex) | -0.8% | 819.19 | 812.55 / 811.36-814.95 | 18.98 (2.3%) | 770.09-859.20 | +0.9% / -3.8% | +0.6% | 2.1M |
-| BAC | 47.12 (10:04 iex) | -0.7% | 47.45 | 47.15 / 47.04-47.33 | 0.98 (2.1%) | 43.55-49.02 | +1.9% / -2.1% | +2.9% | 45.3M |
-| XOM | 161.12 (10:04 iex) | +0.6% | 160.16 | 161.30 / 160.50-161.56 | 3.31 (2.1%) | 145.68-166.03 | +1.5% / -3.3% | +6.7% | 14.1M |
-| CVX | 211.84 (10:05 iex) | +1.0% | 209.73 | 211.12 / 210.34-211.93 | 4.15 (2.0%) | 190.45-217.83 | +1.5% / -1.8% | +6.6% | 8.0M |
-| LLY | 1,343.06 (10:05 iex) | -0.5% | 1,349.81 | 1,347.48 / 1,340.08-1,352.45 | 27.98 (2.1%) | 1,285.35-1,451.26 | -1.4% / -0.9% | +1.9% | 3.0M |
-| UNH | 350.81 (10:04 iex) | +0.1% | 350.35 | 350.80 / 349.75-351.70 | 9.20 (2.6%) | 325.25-370.14 | +0.1% / -6.5% | +0.3% | 5.9M |
-| JNJ | 258.60 (10:04 iex) | +0.3% | 257.76 | 258.11 / 257.71-258.85 | 4.95 (1.9%) | 249.91-276.92 | -1.4% / -3.3% | +1.9% | 7.6M |
-| WMT | 124.39 (10:05 iex) | -0.3% | 124.71 | 125.12 / 124.36-125.61 | 2.24 (1.8%) | 118.28-132.90 | +0.1% / +0.3% | +3.8% | 23.8M |
-| COST | 1,053.47 (10:04 iex) | +0.2% | 1,051.81 | 1,056.19 / 1,053.47-1,059.75 | 17.88 (1.7%) | 997.06-1,118.45 | -0.9% / +1.5% | +3.1% | 2.3M |
-| HD | 331.43 (10:02 iex) | -0.3% | 332.40 | 330.49 / 330.25-332.55 | 6.07 (1.8%) | 323.23-363.36 | -3.0% / -1.3% | +0.7% | 4.2M |
-| CAT | 583.00 (10:03 iex) | -1.0% | 588.78 | 583.50 / 583.00-586.04 | 18.86 (3.2%) | 528.00-604.67 | +3.9% / -2.1% | +3.4% | 3.2M |
-| BA | 161.30 (10:03 iex) | -0.6% | 162.22 | 161.90 / 160.90-162.05 | 4.38 (2.7%) | 147.97-177.80 | +0.0% / -4.3% | +6.6% | 7.8M |
-| DAL | 83.43 (10:04 iex) | -1.0% | 84.25 | 82.88 / 82.73-83.72 | 2.79 (3.3%) | 78.04-87.09 | +2.4% / +1.9% | +5.2% | 5.4M |
-| UAL | 107.08 (10:03 iex) | -1.1% | 108.29 | 106.14 / 105.70-107.50 | 4.37 (4.0%) | 98.68-114.00 | +1.7% / +1.6% | +2.9% | 3.7M |
+| AAPL | 344.05 (10:05 iex) | +0.1% | 343.76 | 344.37 / 343.54-345.18 | 6.33 (1.8%) | 323.20-359.44 | +0.3% / -0.5% | +1.8% | 43.3M |
+| MSFT | 461.24 (10:05 iex) | -0.5% | 463.73 | 465.46 / 461.07-465.46 | 13.10 (2.8%) | 418.67-495.90 | +1.9% / -6.1% | +2.6% | 27.1M |
+| NVDA | 141.63 (10:05 iex) | -0.2% | 141.85 | 141.83 / 141.09-143.15 | 6.51 (4.6%) | 118.25-159.72 | +3.4% / -14.3% | +0.4% | 260.9M |
+| AMZN | 273.71 (10:05 iex) | -0.1% | 274.04 | 273.49 / 272.91-274.60 | 6.08 (2.2%) | 245.56-275.60 | +5.1% / +6.2% | +3.7% | 39.9M |
+| GOOGL | 288.27 (10:05 iex) | -0.6% | 290.16 | 289.37 / 287.83-290.40 | 8.05 (2.8%) | 259.00-301.45 | +2.4% / -0.4% | +2.7% | 34.0M |
+| META | 727.01 (10:05 iex) | -0.3% | 729.11 | 727.00 / 722.91-727.67 | 22.77 (3.1%) | 621.33-744.64 | +7.7% / +12.5% | +2.3% | 14.0M |
+| TSLA | 389.00 (10:05 iex) | +0.8% | 385.83 | 385.59 / 384.07-389.60 | 14.41 (3.7%) | 343.60-430.50 | +0.3% / +0.6% | -1.9% | 33.7M |
+| AVGO | 403.92 (10:05 iex) | -0.0% | 404.12 | 400.00 / 399.14-405.38 | 16.93 (4.2%) | 300.20-404.65 | +13.8% / +19.3% | +3.5% | 33.7M |
+| AMD | 480.74 (10:05 iex) | -0.7% | 484.13 | 477.72 / 474.50-483.75 | 28.72 (5.9%) | 402.69-515.64 | +6.0% / +0.1% | -5.6% | 24.5M |
+| ORCL | 117.24 (10:05 iex) | -0.4% | 117.71 | 118.15 / 116.82-118.97 | 5.60 (4.8%) | 92.27-126.00 | +8.4% / +1.0% | -2.3% | 37.1M |
+| NFLX | 64.41 (10:05 iex) | -0.3% | 64.60 | 64.31 / 64.00-64.72 | 1.91 (3.0%) | 57.93-65.75 | +5.8% / +3.8% | +5.0% | 40.5M |
+| CRM | 155.93 (10:04 iex) | -0.1% | 156.03 | 157.30 / 155.60-158.19 | 5.26 (3.4%) | 152.72-197.34 | -7.8% / -21.6% | -1.0% | 10.4M |
+| JPM | 312.14 (10:05 iex) | +0.2% | 311.42 | 310.96 / 310.96-312.11 | 6.14 (2.0%) | 288.09-329.91 | +0.7% / -3.9% | +2.4% | 8.4M |
+| GS | 819.04 (10:04 iex) | +0.2% | 817.37 | 817.50 / 817.00-820.55 | 18.19 (2.2%) | 770.09-859.20 | +0.6% / -3.9% | -0.7% | 2.1M |
+| BAC | 47.34 (10:05 iex) | +0.2% | 47.23 | 47.26 / 47.18-47.34 | 0.96 (2.0%) | 43.55-49.02 | +1.6% / -2.4% | +1.4% | 45.2M |
+| XOM | 163.29 (10:05 iex) | +1.2% | 161.40 | 162.02 / 161.89-163.43 | 3.20 (2.0%) | 145.68-166.03 | +2.3% / -2.4% | +4.6% | 14.2M |
+| CVX | 215.68 (10:05 iex) | +1.2% | 213.21 | 213.95 / 213.86-215.73 | 4.18 (2.0%) | 190.45-217.83 | +3.2% / -0.1% | +6.3% | 8.1M |
+| LLY | 1,344.70 (10:05 iex) | -0.1% | 1,346.24 | 1,342.00 / 1,338.61-1,351.96 | 26.77 (2.0%) | 1,285.35-1,451.26 | -1.5% / -1.3% | +2.4% | 3.0M |
+| UNH | 355.57 (10:03 iex) | +0.1% | 355.21 | 355.39 / 354.49-356.07 | 9.08 (2.6%) | 325.25-370.14 | +1.4% / -4.9% | +2.3% | 6.0M |
+| JNJ | 258.62 (10:05 iex) | -0.2% | 259.13 | 257.90 / 257.77-259.38 | 4.88 (1.9%) | 249.91-276.59 | -0.6% / -2.8% | +2.0% | 7.7M |
+| WMT | 124.53 (10:05 iex) | +0.2% | 124.33 | 124.14 / 123.81-124.62 | 2.13 (1.7%) | 118.28-132.74 | +0.1% / -0.1% | +2.1% | 24.2M |
+| COST | 1,053.81 (10:04 iex) | +0.1% | 1,053.08 | 1,052.99 / 1,050.03-1,054.47 | 16.78 (1.6%) | 997.06-1,118.45 | -0.6% / +1.4% | +1.2% | 2.3M |
+| HD | 331.66 (10:05 iex) | +0.0% | 331.55 | 330.32 / 329.91-332.58 | 5.62 (1.7%) | 323.23-363.36 | -2.9% / -1.7% | -0.2% | 4.1M |
+| CAT | 587.05 (10:04 iex) | +0.1% | 586.31 | 585.17 / 584.35-587.05 | 17.28 (2.9%) | 528.00-604.67 | +3.3% / -2.0% | +2.7% | 3.2M |
+| BA | 162.75 (10:04 iex) | +0.6% | 161.74 | 161.50 / 161.37-162.80 | 4.11 (2.5%) | 147.97-177.80 | -0.1% / -4.3% | +3.5% | 7.9M |
+| DAL | 83.01 (10:05 iex) | -0.7% | 83.58 | 83.07 / 82.75-83.22 | 2.65 (3.2%) | 78.04-87.09 | +1.7% / +1.0% | +2.4% | 5.5M |
+| UAL | 107.36 (10:04 iex) | -0.7% | 108.10 | 107.62 / 106.67-107.77 | 4.18 (3.9%) | 98.68-114.00 | +1.5% / +1.3% | +1.2% | 3.7M |
 
 #### Today's biggest movers among 269 other liquid names (at least $5 and 1M average volume)
 
@@ -460,19 +430,19 @@ Base rate: 33% of 251 brackets reached target first. Your Brier score is 0.219; 
 
 | Symbol | Last (ET) | vs prev | Prev close | Today open / low-high | ATR14 | 20d low-high | Prev vs 20d / 50d avg | 5d | Avg vol 20d |
 |---|---|---|---|---|---|---|---|---|---|
-| DLTR | 153.85 (10:03 iex) | +4.4% | 147.31 | 147.87 / 147.87-154.48 | 4.83 (3.3%) | 140.53-155.87 | -0.0% / +5.2% | -0.1% | 2.2M |
-| TER | 228.15 (10:05 iex) | +3.5% | 220.35 | 216.89 / 216.30-228.07 | 14.68 (6.7%) | 209.00-260.50 | -5.0% / -13.5% | -13.7% | 3.2M |
-| ASML | 1,378.26 (10:05 iex) | +2.5% | 1,344.54 | 1,353.63 / 1,352.51-1,379.59 | 51.83 (3.9%) | 1,245.87-1,441.13 | +0.8% / -6.5% | -3.7% | 1.7M |
-| TGT | 161.45 (10:05 iex) | +2.2% | 157.95 | 160.26 / 159.00-163.90 | 4.85 (3.1%) | 157.00-180.86 | -5.7% / -2.5% | -3.2% | 3.9M |
-| HSY | 178.33 (10:03 iex) | +2.1% | 174.74 | 174.74 / 174.11-180.32 | 4.93 (2.8%) | 164.67-184.50 | -0.5% / +1.1% | +3.5% | 2.0M |
-| DG | 142.37 (10:04 iex) | +2.1% | 139.51 | 141.83 / 140.00-143.62 | 3.76 (2.7%) | 126.71-144.21 | +1.3% / +2.9% | -0.7% | 2.9M |
-| LRCX | 182.65 (10:05 iex) | +2.0% | 179.05 | 176.86 / 176.84-183.31 | 10.84 (6.1%) | 171.21-214.38 | -5.6% / -15.7% | -10.4% | 12.0M |
-| BBY | 94.22 (10:01 iex) | +1.7% | 92.65 | 92.74 / 92.59-94.48 | 3.29 (3.6%) | 89.94-106.44 | -5.0% / -5.2% | -0.8% | 3.2M |
-| MRNA | 230.53 (10:05 iex) | -8.1% | 250.86 | 242.25 / 229.35-242.38 | 18.52 (7.4%) | 208.51-282.50 | +3.5% / +8.2% | +3.6% | 10.6M |
-| RIVN | 12.52 (10:04 iex) | -4.8% | 13.15 | 12.89 / 12.41-13.05 | 0.70 (5.3%) | 10.79-13.96 | +7.8% / +7.0% | +11.3% | 32.1M |
-| SHOP | 171.62 (10:05 iex) | -4.6% | 179.99 | 178.61 / 171.61-178.92 | 9.11 (5.1%) | 131.85-184.50 | +14.4% / +16.2% | +8.0% | 17.5M |
-| MSTR | 62.95 (10:05 iex) | -4.5% | 65.90 | 63.01 / 62.45-64.10 | 4.51 (6.8%) | 51.65-87.41 | -0.5% / -34.0% | +12.1% | 38.3M |
-| COIN | 97.41 (10:05 iex) | -4.2% | 101.72 | 97.27 / 96.88-99.13 | 6.09 (6.0%) | 84.70-113.62 | +3.2% / -18.1% | +9.5% | 10.2M |
-| NCLH | 17.70 (10:05 iex) | -4.1% | 18.45 | 17.92 / 17.46-18.09 | 0.71 (3.9%) | 16.61-19.65 | -0.2% / +4.9% | +1.2% | 15.0M |
-| BIDU | 60.97 (10:04 iex) | -3.8% | 63.41 | 61.00 / 60.62-61.31 | 2.06 (3.2%) | 60.58-66.76 | -0.1% / -10.5% | +2.4% | 2.5M |
-| SNAP | 5.62 (10:04 iex) | -3.8% | 5.85 | 5.73 / 5.55-5.78 | 0.25 (4.2%) | 5.09-6.03 | +6.1% / +5.4% | +4.8% | 28.6M |
+| MRNA | 241.27 (10:04 iex) | +2.7% | 234.82 | 235.30 / 233.99-245.32 | 19.21 (8.2%) | 208.51-282.50 | -3.3% / +1.3% | -2.5% | 10.8M |
+| DOW | 27.30 (10:05 iex) | +2.5% | 26.64 | 26.75 / 26.68-27.30 | 0.76 (2.9%) | 24.64-30.34 | -1.9% / -10.2% | +4.0% | 9.0M |
+| OKTA | 235.83 (10:05 iex) | +2.1% | 230.97 | 233.69 / 233.20-239.33 | 11.78 (5.1%) | 190.00-244.99 | +7.0% / +13.4% | +3.2% | 3.8M |
+| DVN | 44.28 (10:05 iex) | +2.0% | 43.41 | 43.57 / 43.57-44.40 | 1.06 (2.4%) | 39.30-45.31 | +2.7% / -2.4% | +6.1% | 13.0M |
+| CSCO | 134.37 (10:05 iex) | +1.6% | 132.20 | 131.86 / 131.79-134.51 | 4.77 (3.6%) | 96.94-133.97 | +11.4% / +22.3% | +0.9% | 32.0M |
+| CEG | 279.50 (10:05 iex) | +1.6% | 275.06 | 272.65 / 271.66-279.74 | 9.38 (3.4%) | 225.43-283.53 | +7.4% / +6.7% | +0.5% | 3.9M |
+| COP | 139.82 (10:05 iex) | +1.6% | 137.63 | 138.33 / 138.20-139.99 | 3.12 (2.3%) | 122.00-142.80 | +3.0% / -0.3% | +6.0% | 6.9M |
+| EOG | 150.72 (10:04 iex) | +1.6% | 148.39 | 149.46 / 148.88-150.79 | 3.34 (2.2%) | 133.80-156.45 | +1.8% / -1.7% | +4.9% | 3.7M |
+| TER | 221.92 (10:05 iex) | -2.7% | 228.06 | 222.04 / 221.00-225.75 | 14.51 (6.4%) | 209.00-260.50 | -1.8% / -9.6% | -7.1% | 3.2M |
+| JD | 26.89 (10:05 iex) | -1.9% | 27.42 | 27.30 / 26.89-27.32 | 0.51 (1.9%) | 24.96-27.57 | +3.9% / +3.5% | +4.4% | 7.5M |
+| NCLH | 17.57 (10:05 iex) | -1.8% | 17.90 | 17.80 / 17.43-17.82 | 0.74 (4.1%) | 16.82-19.65 | -3.5% / +1.5% | -8.3% | 15.7M |
+| MU | 732.79 (10:05 iex) | -1.8% | 746.26 | 739.08 / 729.20-746.87 | 52.85 (7.1%) | 653.75-876.83 | -0.4% / -3.4% | -7.4% | 37.7M |
+| SE | 74.86 (10:05 iex) | -1.8% | 76.22 | 75.72 / 74.87-75.78 | 2.85 (3.7%) | 68.00-77.35 | +4.8% / +3.4% | +1.7% | 4.5M |
+| ENTG | 144.95 (10:04 iex) | -1.7% | 147.53 | 145.08 / 144.05-146.77 | 9.59 (6.5%) | 132.34-170.99 | -1.3% / +1.8% | -7.8% | 3.1M |
+| W | 95.01 (10:03 iex) | -1.7% | 96.65 | 96.10 / 94.92-96.45 | 4.66 (4.8%) | 88.21-101.91 | +0.8% / -7.4% | -0.7% | 2.3M |
+| SNAP | 5.58 (10:04 iex) | -1.5% | 5.66 | 5.59 / 5.53-5.62 | 0.26 (4.5%) | 5.09-6.03 | +2.2% / +2.3% | +1.8% | 29.4M |

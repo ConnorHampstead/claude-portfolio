@@ -1,0 +1,16 @@
+
+====================================================================
+  SESSION 2026-12-29   equity $103,035.89   day P&L +0.12%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . TER    short stop 208.40  stop 226.10  target 173.00  P 25%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

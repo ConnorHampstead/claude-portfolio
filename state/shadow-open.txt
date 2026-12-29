@@ -1,3 +1,4 @@
-  HOOD   long  stop         -1.09R  (passed 2026-12-24)
 
-  1 idea(s) resolved, 28 still pending.
+  0 idea(s) resolved, 31 still pending.
+
+  0 trade bracket(s) replayed.
