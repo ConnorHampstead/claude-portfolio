@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-29   equity $102,909.89   day P&L +0.00%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . AMAT   short stop 289.40  stop 307.20  target 253.80  P 27%
+      . CVX    long  stop 218.10  stop 209.40  target 235.50  P 28%
+      . TLT    short stop 79.15  stop 80.45  target 76.55  P 25%
+      . NVDA   short market 142.13  stop 151.00  target 124.40  P 25%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  4 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

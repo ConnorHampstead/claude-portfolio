@@ -1,2 +1,5 @@
+  BMY    short expired      -0.98R  (passed 2026-12-14)
+  NKE    short never filled   (passed 2026-12-21)
+  GOOGL  long  never filled   (passed 2026-12-21)
 
-  0 idea(s) resolved, 25 still pending.
+  3 idea(s) resolved, 27 still pending.

@@ -1,0 +1,36 @@
+35 lookups in 36 turns, 292 s
+WebSearch: stock market today December 29 2026 futures
+WebSearch: premarket movers December 29, 2026
+WebSearch: economic calendar week December 28 2026 Case-Shiller Chicago PMI FOMC minutes jobless claims
+WebFetch: https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm
+WebFetch: https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027
+WebSearch: Wall Street stocks Monday December 28 2026 close S&P 500 Cuba
+WebFetch: https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html
+WebSearch: stocks futures Tuesday Dow S&P Nasdaq Cuba strike OpenAI Fed minutes
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html
+WebFetch: https://finance.yahoo.com/markets/articles/cuba-tensions-higher-oil-prices-092819114.html
+WebSearch: Carnival cruise stocks Cuba December 29
+WebSearch: Oracle stock OpenAI December 29 2026
+WebSearch: Yum Brands stock December 29 2026
+WebSearch: Dollar General stock falls December 29 2026
+WebSearch: semiconductor equipment stocks Applied Materials Lam KLA premarket December 29 chip export law China retaliation
+WebFetch: https://d2233.cms.socastsrm.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/
+WebFetch: https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA
+WebSearch: Nvidia Jensen Huang Megaspeed report scrutiny China chip exports
+WebSearch: Okta CrowdStrike Zscaler cybersecurity stocks rise December 29
+WebSearch: United Natural Foods UNFI stock plunges
+WebSearch: OpenAI responds Financial Times report revenue targets funding round
+WebSearch: Cuba retaliation news December 29 2026 Havana US strike phase two
+WebSearch: Yum Brands Pizza Hut sale announcement
+WebSearch: Xerox stock surges premarket Tuesday
+WebSearch: cyberattack December 28 2026 cybersecurity stocks
+WebSearch: Dollar General Dollar Tree stocks December 28 2026 rally reason
+WebSearch: Trump chip export bill become law without signature January 2 semiconductor equipment
+WebSearch: UNFI United Natural Foods December 29 2026
+WebSearch: Strait of Hormuz shipping attacks oil prices December 29 2026
+WebSearch: Applied Materials AMAT stock December 28 2026 export law China
+WebSearch: Treasury auction December 29 2026 7-year note 10-year yield 5%
+WebSearch: Applied Materials next earnings date February 2027 fiscal first quarter
+WebSearch: Chevron CVX stock news December 2026 oil Hormuz earnings date January 2027
+WebFetch: https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law
+WebSearch: Case-Shiller home price index October 2026 released December 29
