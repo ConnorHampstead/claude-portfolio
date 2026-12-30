@@ -1,4 +1,5 @@
+  TLT    long  stop         -1.00R  (passed 2026-12-22)
 
-  0 idea(s) resolved, 31 still pending.
+  1 idea(s) resolved, 34 still pending.
 
   0 trade bracket(s) replayed.

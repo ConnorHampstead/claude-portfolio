@@ -36,41 +36,41 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   326 ideas passed on or dropped, 291 resolved
+  SHADOW BOOK   328 ideas passed on or dropped, 292 resolved
 ====================================================================
   Never filled    64
   Target first    62
-  Stop first      136
+  Stop first      137
   Expired         29   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.08R over 227 filled ideas   (trades actually taken: +0.02R)
+  Avg R if taken  -0.08R over 228 filled ideas   (trades actually taken: +0.02R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   198 passed ideas with a stated probability
+  CALIBRATION   199 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%          10        28%       30%
-  30%-35%         93        32%       33%
+  30%-35%         94        32%       33%
   35%-40%         78        36%       24%
   40%-45%         14        40%       64%
   45%-50%          3        45%        0%  <-- overconfident
 
-  Brier score     0.216   (lower is better; always saying the 31% base rate scores 0.215)
+  Brier score     0.216   (lower is better; always saying the 31% base rate scores 0.214)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   252 trades and passed ideas together with a stated probability
+  CALIBRATION   253 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%          10        28%       30%
-  30%-35%         99        32%       33%
+  30%-35%        100        32%       33%
   35%-40%        108        36%       28%
   40%-45%         28        41%       50%
   45%-50%          6        46%       17%  <-- overconfident
   50%-60%          1        52%      100%
 
-  Brier score     0.219   (lower is better; always saying the 33% base rate scores 0.220)
+  Brier score     0.219   (lower is better; always saying the 32% base rate scores 0.219)
 

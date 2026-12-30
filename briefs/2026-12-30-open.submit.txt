@@ -1,0 +1,17 @@
+
+====================================================================
+  SESSION 2026-12-30   equity $103,108.03   day P&L -0.06%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . ABT    long  limit 109.50  stop 106.90  target 114.70  P 28%
+      . OKTA   short limit 263.00  stop 274.50  target 241.00  P 30%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  2 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

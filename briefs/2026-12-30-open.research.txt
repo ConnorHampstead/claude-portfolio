@@ -1,0 +1,15 @@
+14 lookups in 15 turns, 123 s
+WebSearch: Chicago PMI December 2026
+WebSearch: stocks open Wednesday December 30 2026 Dow S&P Nasdaq
+WebSearch: Abbott stock rises December 30
+WebFetch: https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes-5107465
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html
+WebSearch: OpenAI December 30 2026 funding revenue Oracle
+WebSearch: Cuba US strike latest December 30
+WebSearch: Abbott Laboratories shares jump news today Exact Sciences OR FDA OR upgrade
+WebFetch: https://finance.yahoo.com/quote/ABT/news/
+WebSearch: Abbott investigational cardiovascular devices clinical results December 2026
+WebSearch: OpenAI denies Financial Times report missed targets statement
+WebSearch: Oracle stock today December 30 2026
+WebSearch: Moderna stock rises December 30 2026
+WebSearch: Cloudflare Okta shares jump cybersecurity Google Gemini breach Wednesday
