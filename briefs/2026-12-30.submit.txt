@@ -1,0 +1,20 @@
+
+====================================================================
+  SESSION 2026-12-30   equity $103,089.53   day P&L -0.08%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . CRWD   long  stop 279.00  stop 264.00  target 312.00  P 30%
+      . TLT    short stop 78.95  stop 80.15  target 76.55  P 31%
+      . CRM    long  limit 153.00  stop 146.80  target 167.00  P 28%
+      . GLD    short stop 322.50  stop 331.20  target 304.50  P 30%
+      . XOM    short limit 163.80  stop 167.40  target 155.80  P 27%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  5 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

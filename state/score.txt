@@ -36,40 +36,40 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   321 ideas passed on or dropped, 289 resolved
+  SHADOW BOOK   326 ideas passed on or dropped, 291 resolved
 ====================================================================
-  Never filled    63
+  Never filled    64
   Target first    62
-  Stop first      135
+  Stop first      136
   Expired         29   (neither level inside the window)
   Ambiguous       0   (both in one bar - not scored)
-  Avg R if taken  -0.07R over 226 filled ideas   (trades actually taken: +0.02R)
+  Avg R if taken  -0.08R over 227 filled ideas   (trades actually taken: +0.02R)
   A shadow book that out-earns the trades taken says the filter is rejecting
   the better ideas.
 
   ----------------------------------------------------------------
-  CALIBRATION   197 passed ideas with a stated probability
+  CALIBRATION   198 passed ideas with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%          10        28%       30%
   30%-35%         93        32%       33%
   35%-40%         78        36%       24%
   40%-45%         14        40%       64%
-  45%-50%          2        45%        0%  <-- overconfident
+  45%-50%          3        45%        0%  <-- overconfident
 
-  Brier score     0.216   (lower is better; always saying the 31% base rate scores 0.216)
+  Brier score     0.216   (lower is better; always saying the 31% base rate scores 0.215)
   The stated probabilities do not beat the base rate: they are not telling
   the better ideas from the worse ones.
 
   ----------------------------------------------------------------
-  CALIBRATION   251 trades and passed ideas together with a stated probability
+  CALIBRATION   252 trades and passed ideas together with a stated probability
   ----------------------------------------------------------------
   stated           n   mean said    actual
   0%-30%          10        28%       30%
   30%-35%         99        32%       33%
   35%-40%        108        36%       28%
   40%-45%         28        41%       50%
-  45%-50%          5        46%       20%  <-- overconfident
+  45%-50%          6        46%       17%  <-- overconfident
   50%-60%          1        52%      100%
 
   Brier score     0.219   (lower is better; always saying the 33% base rate scores 0.220)

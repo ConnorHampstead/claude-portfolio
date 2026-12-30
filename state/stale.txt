@@ -1,3 +1,6 @@
 
+  1 resting exit order(s) left alone (protecting an open position):
+    ORCL   buy   x84     bracket @108.4
+
   No unfilled entry orders older than 5d.
 

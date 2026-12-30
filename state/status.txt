@@ -1,16 +1,16 @@
 
 ====================================================================
-  BOOK STATE   market OPEN
+  BOOK STATE   market closed
 ====================================================================
-  Equity          $103,036.73
-  Cash            $112,849.61
-  Day P&L         $+126.84  (+0.12%)
-  Gross exposure  $9,812.88  (9.5% of equity)
-  Net exposure    $-9,812.88  (-9.5%)
+  Equity          $103,089.53
+  Cash            $112,849.39
+  Day P&L         $-78.02  (-0.08%)
+  Gross exposure  $9,759.86  (9.5% of equity)
+  Net exposure    $-9,759.86  (-9.5%)
   Positions       1 / 8
-  Loss-limit room 3.12% before the 3.0% kill switch
+  Loss-limit room 2.92% before the 3.0% kill switch
 
   SYM    SIDE      QTY        AVG       LAST       P&L $    P&L %
   ---------------------------------------------------------------
-  ORCL   short      84     118.33     116.82     +126.84   +1.28%
+  ORCL   short      84     118.33     116.19     +179.86   +1.81%
 

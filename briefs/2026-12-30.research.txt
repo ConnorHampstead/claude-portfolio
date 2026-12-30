@@ -1,0 +1,37 @@
+36 lookups in 37 turns, 437 s
+WebSearch: stock futures December 30 2026
+WebSearch: premarket movers December 30, 2026 cybersecurity stocks
+WebSearch: economic calendar week December 29 2026 jobless claims Chicago PMI FOMC minutes
+WebSearch: Wall Street futures Wednesday Fed minutes cybersecurity Cuba oil
+WebFetch: https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027
+WebFetch: https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150
+WebFetch: https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides
+WebSearch: Roper Technologies shares fall premarket December 30
+WebSearch: Northrop Grumman stock falls premarket December 30 2026
+WebSearch: Abbott Laboratories stock rises December 30 2026
+WebSearch: Roper Technologies ROP news announcement
+WebSearch: Northrop Grumman NOC shares drop Wednesday
+WebFetch: https://uk.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5054953
+WebSearch: Oracle Broadcom $16 billion loan Jalapeño chips OpenAI The Information
+WebSearch: Cuba news December 30 2026 Trump strike UN Security Council
+WebSearch: OpenAI response FT report revenue targets missed December 2026
+WebSearch: China Commerce Ministry rare earth countermeasures chip law announcement December 30
+WebSearch: Abbott ABT shares premarket news December 30 2026
+WebSearch: Micron stock falls December 29 2026 why
+WebSearch: Google Gemini code stolen hacker employee credential statement cybersecurity stocks rally Okta CrowdStrike
+WebSearch: stocks close December 29 2026 S&P 500 Nasdaq Dow yields 5.10% seven-year auction
+WebSearch: CrowdStrike next earnings date fiscal Q4 2027 March 2027
+WebSearch: oil prices December 30 2026 API crude build Iran Brent
+WebSearch: Carnival CCL fourth quarter 2026 earnings results December next earnings date
+WebFetch: https://www.chartmill.com/news/ABT/Chartmill-60366-SP-500-Premarket-Gainers-on-Dec-30
+WebSearch: S&P 500 premarket losers Dec 30 2026 Roper Northrop
+WebSearch: Fed minutes preview December 8-9 2026 meeting rate hike 4.00%-4.25% January hike odds
+WebSearch: cybersecurity stocks rally Google breach Okta Zscaler Palo Alto December 29 2026 close
+WebSearch: Okta stock December 29 2026 Google breach identity credential shares
+WebSearch: Salesforce stock December 2026 decline why CRM 52-week low
+WebFetch: https://fourweekmba.com/ai-15-cyber-stocks-added-196b-while-the-nasdaq-100-fell-2-6/
+WebSearch: Trump weighs resuming military operations Iran Vance Alon Axios December 29 2026
+WebSearch: Treasury yields 10-year 5.08% December 30 2026 seven-year note auction tail
+WebSearch: gold price falls December 29 2026 dollar Fed hike
+WebSearch: Chicago PMI December 2026 forecast 56.0 MNI release
+WebSearch: cruise itinerary changes Cuba strike Carnival Royal Caribbean port call cancelled December 30
