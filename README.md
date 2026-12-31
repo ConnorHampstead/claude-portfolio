@@ -6,7 +6,7 @@
 
 | | Desk | SPY buy & hold |
 |---|---|---|
-| Return | +3.32% | -4.84% |
+| Return | +3.32% | -5.19% |
 | Max drawdown | -2.83% | -11.63% |
 | Avg. gross exposure | 29% | 100% |
 

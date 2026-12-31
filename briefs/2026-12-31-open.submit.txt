@@ -1,0 +1,18 @@
+
+====================================================================
+  SESSION 2026-12-31   equity $103,446.85   day P&L +0.12%
+====================================================================
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . FCX    long  already logged or traded today - not counted twice
+      . FCX    long  already logged or traded today - not counted twice
+      . CARR   short market 47.83  stop 49.60  target 44.29  P 28%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 idea(s) for the shadow book.
+
+
+  Logged to journal.csv
+

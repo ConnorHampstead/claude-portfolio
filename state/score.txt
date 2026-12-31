@@ -1,5 +1,5 @@
 
-  Entry fill rate  61%  (59 filled / 96 proposed, 37 never reached)
+  Entry fill rate  61%  (59 filled / 97 proposed, 38 never reached)
 
 ====================================================================
   PERFORMANCE   59 closed trades
@@ -36,7 +36,7 @@
   ! 2 trade(s) marked wrong-thesis/right-outcome. These are the dangerous ones.
 
 ====================================================================
-  SHADOW BOOK   335 ideas passed on or dropped, 294 resolved
+  SHADOW BOOK   336 ideas passed on or dropped, 294 resolved
 ====================================================================
   Never filled    66
   Target first    62

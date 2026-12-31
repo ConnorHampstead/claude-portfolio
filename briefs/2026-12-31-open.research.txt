@@ -1,0 +1,21 @@
+20 lookups in 21 turns, 230 s
+WebSearch: Freeport-McMoRan stock copper tariff December 31 2026
+WebSearch: COMEX copper price today December 31 tariff
+WebSearch: stock market today December 31 2026 open Iran oil
+WebFetch: https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html
+WebFetch: https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+WebFetch: https://tradingeconomics.com/commodity/copper
+WebSearch: Freeport-McMoRan analyst upgrade price target copper tariff COMEX premium
+WebSearch: Iran strikes White House decision oil prices latest Thursday morning
+WebFetch: https://www.benzinga.com/markets/commodities/26/12/64524958/freeport-mcmoran-soars-what-makes-it-a-potential-winner-from-trumps-tariffs
+WebSearch: tankers naval mines Strait of Hormuz Iran military December 31
+WebSearch: Oracle stock ORCL December 31 2026
+WebSearch: Carrier stock falls copper tariff HVAC December 31
+WebSearch: OpenAI news December 31 2026
+WebFetch: https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026
+WebSearch: Freeport FCX analyst note tariff Jefferies OR BMO OR "Morgan Stanley" OR UBS refined copper 15% earnings impact
+WebSearch: copper tariff HVAC Carrier Lennox Trane shares fall refined copper costs
+WebFetch: https://www.tipranks.com/news/freeport-mcmoran-stock-fcx-soars-on-trumps-15-tariff-on-refined-copper-imports
+WebFetch: https://fourweekmba.com/why-is-freeport-mcmoran-fcx-stock-up-today-december-31-2026/
+WebFetch: https://247wallst.com/investing/2026/12/28/freeport-stock-is-36-off-its-high-with-a-15-copper-tariff-hanging-over-new-years/
+WebFetch: https://theinference.org/article/copper-hit-a-one-year-low-and-freeport-still-plans-23-more-sales-in-2027
