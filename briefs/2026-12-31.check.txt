@@ -1,0 +1,30 @@
+
+====================================================================
+  SESSION 2026-12-31   equity $103,405.27   day P&L +0.08%
+====================================================================
+
+  POSITION MANAGEMENT
+
+  [OK] CCL CLOSE x381
+      Cancel resting entry: a fill at 28.90 today would most likely come on an Iran strike/oil spike (new fuel-cost driver outside the Cuba-pullback thesis); level no longer describes the trade wanted. Harness clears it tonight anyway.
+      ! CCL entry is still resting unfilled at 28.90 - cancelling it
+
+  ----------------------------------------------------------------
+
+  ----------------------------------------------------------------
+  PASSED IDEAS   logged to the shadow book and scored later, no orders
+      . FCX    long  market 55.20  stop 51.90  target 61.80  P 30%
+      . TLT    short market 78.48  stop 79.30  target 76.84  P 32%
+      . XLE    long  limit 62.90  stop 61.20  target 66.30  P 30%
+      . UAL    short market 106.91  stop 111.00  target 98.70  P 30%
+      . KRE    short stop 59.30  stop 61.40  target 55.10  P 28%
+      . XHB    short stop 92.40  stop 95.40  target 86.40  P 28%
+      . CCL    long  limit 28.90  stop 27.55  target 30.45  P 40%
+
+  ----------------------------------------------------------------
+  No new positions today.
+  1 position update(s) pending.
+  7 idea(s) for the shadow book.
+
+  Validation only - `check` never sends. `submit --confirm` sends these.
+

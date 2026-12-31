@@ -1,0 +1,28 @@
+27 lookups in 28 turns, 299 s
+WebSearch: stock market today December 31 2026 futures
+WebSearch: jobless claims December 31 2026
+WebSearch: FOMC minutes December 30 2026 market reaction
+WebSearch: Fed minutes stocks Wall Street close December 30 2026
+WebSearch: Freeport-McMoRan stock jumps premarket
+WebSearch: oil prices jump December 31 2026
+WebFetch: https://www.newsbreak.com/benzinga-520061/5100398429544-trump-imposes-15-tariff-on-refined-copper-imports-rate-set-to-double-in-2028-freeport-mcmoran-southern-copper-rally-overnight
+WebSearch: White House proclamation refined copper tariff section 232 December 30 2026
+WebSearch: initial jobless claims week ending December 26 2026
+WebFetch: https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/
+WebSearch: premarket stock futures Thursday New Year's Eve Treasury yields oil Iran copper
+WebFetch: https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/
+WebFetch: https://cnbc.com/2026/12/31/treasury-yields-iran-war.html
+WebSearch: Oracle stock news OpenAI December 31 2026
+WebSearch: Freeport-McMoRan fourth quarter 2026 earnings date January 2027
+WebFetch: https://fourweekmba.com/why-is-freeport-mcmoran-fcx-stock-up-today-december-31-2026/
+WebFetch: https://www.benzinga.com/markets/commodities/26/12/64524958/freeport-mcmoran-soars-what-makes-it-a-potential-winner-from-trumps-tariffs
+WebFetch: https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-will-tariffs-rewrite-coppers-yearly-chart-comex-lme-and-shfe-copper-all-surge-on-the-last-trading-day
+WebSearch: homebuilder stocks mortgage rates 10-year yield 5% December 2026
+WebSearch: Carnival cruise stocks oil Iran Cuba December 31 2026
+WebSearch: OpenAI funding round valuation announced December 2026
+WebSearch: regional bank stocks KRE slide December 2026 why
+WebSearch: FCX Freeport premarket price 8:30 am December 31 2026 copper fades
+WebSearch: energy stocks premarket Exxon Chevron EOG oil Iran strike report December 31
+WebFetch: https://www.tradingkey.com/analysis/stocks/us-stocks/262366644-us-equity-futures-slide-copper-tariffs-effect-domestic-miners-surge-tradingkey
+WebFetch: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/
+WebFetch: https://www.investing.com/equities/freeport-mcm
